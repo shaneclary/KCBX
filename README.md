@@ -20,6 +20,10 @@ never turns up beside the real site.
 - **Local shows on demand.** The newest episodes of six KCBX productions, played in the same player, with
   skip-back, skip-forward and a seek bar.
 - **Community.** Upcoming events from the station's community calendar, and the ways to take part.
+- **Requests and notes.** Under the radio, two buttons reach the station: an email that opens already saying
+  what was on and when, and the phone. While a show whose own page invites listeners to write in is on the
+  air, both go to that show. There is no public chat and no way for listeners to write to each other. A page
+  marked as a sketch shows what could follow (see "Requests and notes: what is real" below).
 - **Since 1975.** A sourced timeline of the station's history, with two recordings to listen to.
 - **The sky.** Colours follow the real sun over the transmitter on Cuesta Peak: fog at first light, blue at
   midday, amber before sunset, stars at night. Add `?at=16:15` to the address to preview another hour.
@@ -30,7 +34,7 @@ No build step and no dependencies. Any static file server works.
 
 ```sh
 npm run serve        # python3 -m http.server 8080, then open http://localhost:8080
-npm test             # 97 tests in under a second, Node 22+
+npm test             # 114 tests in about a second, Node 22+
 npm run sync         # refresh data/feeds.json from kcbx.org
 ```
 
@@ -52,27 +56,43 @@ Read from kcbx.org on 3 December 2026.
 | News, episodes | kcbx.org RSS feeds | Not readable from a browser on another address. Where the host can run `api/feeds.js` (Vercel does), that reads them fresh and the answer is kept for 15 minutes, so the station sees at most one round of requests per quarter hour. Everywhere else, and for anything the fresh read misses, the page shows `data/feeds.json`, which `npm run sync` writes. Headlines, one-line summaries and links only. |
 | Events | kcbx.org/community-calendar | No feed exists; the same two readers parse the page. If its markup changes they keep the last good copy (the sync also exits 1) rather than publish nonsense. Past events are hidden by the page itself. |
 | History | New Times, KCBX's own stories, Wikipedia | `data/history.json`, a source link on every entry. |
+| Where a request goes | kcbx.org's contact page and three show pages, read 4 December 2026 | `STATION` and `REQUEST_LINES` in `src/config.js`. The Morning Cup, Night Train and Central Coast Voices each invite calls or email on their own pages, so they get them while they are on; everything else goes to the general address. Plain `mailto:` and `tel:` links: the listener's own email and phone do the sending, and nothing passes through this site. |
 
 ## What was checked, and how
 
-- `npm test`: 97 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
+- `npm test`: 114 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
   stream, give up after three tries even when each try plays for a moment, episodes, seeking), schedule and
   song-log handling, sunrise and sunset times, lock-screen text, the feed and calendar readers, the fallback
-  from fresh feeds to the snapshot, and three things `index.html` must keep in step with the code: its list of
-  preloaded modules, the hash of its one inline script, and its first-paint guess at day or night.
+  from fresh feeds to the snapshot, where a request goes and what its email says, the rules a note must pass,
+  and three things `index.html` must keep in step with the code: its list of preloaded modules, the hash of
+  its one inline script, and its first-paint guess at day or night. One test reads the code for nine features
+  that the oldest browsers named above lack.
 - In headless Chrome at phone size, against the real station services: tapping **Listen live** starts the real
-  stream; the sound keeps running across five sections; switching to KCBX 2, playing an episode, skipping 30
+  stream; the sound keeps running across six sections; switching to KCBX 2, playing an episode, skipping 30
   seconds and returning to live all work; the lock-screen details are set; the content security policy refuses
   nothing on any page.
 - In WebKit (the engine behind Safari): the same arrival, tap, playback and page checks pass.
-- The axe accessibility engine, on every page in all five skies with both sheets open: no violations.
+- Requests and notes, in headless Chrome with a stand-in for what is on the air, so each case could be put on
+  at will: 65 checks pass. The email goes to the general address during a show with no line of its own and
+  to the show's published address during the three that have one; it says the show, the time and the song,
+  and its time is the moment of the tap. In the sketch, reactions start afresh with each song; a search of
+  the real song log offers up to six different songs; a note with a link, an email address, an @ handle or a
+  phone number is refused; a note that passes is seen only in the studio's list until it is shown. While all
+  of that was done the page made no request but its usual one for what is on and the song search, nothing
+  was left in the browser's storage, and coming back to the page found it empty. With the schedule service
+  unreachable the email and call buttons still work, the sketch says what it is waiting for, and all of it
+  recovers without a reload. A shorter run of the same things passes in WebKit and in Firefox (13 checks
+  each).
+- The axe accessibility engine, on every page in all five skies with both sheets open, and on the Requests
+  page with its lists filled in: no violations.
 - Every page fits at 320, 360 and 390 px wide with nothing overflowing.
 - The front page holds still while it loads. With the schedule service's answers held back 700 ms, so the
   page is drawn before they arrive, the layout shift measured between 0.00 and 0.06 at 412x823, 375x553,
-  768x1024 and 1440x900, depending on the song (0.1 is the most that counts as good; the build before this
-  measured 0.54 to 0.70 at the three smaller sizes). Room is kept for a two-line title and one line each of
+  768x1024 and 1440x900, depending on the song (0.1 is the most that counts as good; before room was kept
+  for what arrives, it measured 0.54 to 0.70 at the three smaller sizes). Room is kept for a two-line title and one line each of
   artist and credit, so the Listen button stays put from song to song; a song that needs more than that
-  still moves it by a line.
+  still moves it by a line. The Requests strip under the radio keeps two lines for saying where an email
+  goes, and holds the same height at 320, 360, 390, 768 and 1280 px whichever show is on.
 - With the station's services blocked, every page says what is wrong and offers a way forward, and recovers
   when they return.
 - On a real phone, by the site's author on 3 December 2026, on the live address: with the screen locked the
@@ -89,8 +109,43 @@ Read from kcbx.org on 3 December 2026.
 - **The history needs the station's review.** Two entries ("Late 1970s", "Early 1980s") have no exact year
   in their sources, and the sources disagree on the sign-on date: Wikipedia and New Times say July 27, 1975,
   which the timeline uses; the San Luis Obispo Chamber says July 25.
-- **No offline mode**, and no listener accounts, comments or requests. Those need a server and moderation.
+- **Requests reach the station by email and phone only.** The reactions, picked requests and notes are a
+  sketch: nothing in them reaches anyone. Making them real is the station's call (see below).
+- **The email and call buttons were checked by reading the links they carry, not by sending.** No email was
+  sent to the station and no call was made in testing.
+- **The list of shows that take requests is three entries read by hand** from kcbx.org. It is the station's
+  to keep. A show goes by its page, so a repeat of one of the three would be treated as live.
+- **On wide screens the two columns of the front page do not start level.** The left one begins 26 px lower
+  (measured at 1024 to 1920 px wide).
+- **No offline mode**, and no listener accounts or comments. Those need a server and moderation.
 - **No licence chosen** for the code. Fonts are under the SIL Open Font License (see `fonts/`).
+
+## Requests and notes: what is real
+
+The aim is a way to talk to the station without building a chat room. Listeners write to the station, never
+to each other.
+
+**Real today.** The two buttons under the radio and on the Requests page. They open the listener's own email
+and phone. The email arrives addressed, with a subject naming the show and a last line saying what was
+playing and when; the listener writes above it.
+
+**A sketch, inside a dashed frame marked "Sketch".** It is there for the station to try, and it lives in the
+page's memory only. A tap or a note reaches nobody, is not counted, is not kept, and is gone when the listener
+leaves the page. No button in it says "send". The one thing in it that leaves the page is the song search,
+which asks the station's own log as the Songs page does.
+
+- *React to what's playing*: three taps (Love this, New to me, More like this) tied to the song or show.
+- *Request a song the station has played*: picked from the station's log, so a request carries no words.
+- *Leave a note for the studio*: 200 characters at most, with no links, email addresses, @ handles or phone
+  numbers. Only the studio sees it unless someone there chooses to show it, and then it carries no name.
+
+The rules in `src/requests.js` are a first filter and easy to get round ("kcbx dot org"). The gate that
+matters is the person who decides what is shown.
+
+**What making it real would need from KCBX.** Someone who owns the inbox (the host during a live show,
+whoever the station names the rest of the time); the list of shows that take requests; a small database and
+a screen for staff, neither of which exists; the rules run again where the notes are kept, with a limit of
+one note per device every ten minutes; and a line in the station's privacy notice.
 
 ## Putting it online
 
@@ -132,7 +187,7 @@ src/player.js         the one audio element and its states
 src/store.js          polls "what is on now"
 src/mediasession.js   lock screen and headphone buttons
 src/cadence.js        calls to the station's schedule service
-src/schedule.js, songs.js, nowplaying.js, feeds.js, time.js, sun.js, format.js, net.js
+src/schedule.js, songs.js, nowplaying.js, feeds.js, requests.js, time.js, sun.js, format.js, net.js
                       plain functions, all tested
 src/sky.js, dock.js, ui.js, dom.js, prefs.js, autostart.js
 src/views/            one file per page
