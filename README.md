@@ -75,11 +75,13 @@ Read from kcbx.org on 3 December 2026.
   still moves it by a line.
 - With the station's services blocked, every page says what is wrong and offers a way forward, and recovers
   when they return.
+- On a real phone, by the site's author on 3 December 2026, on the live address: with the screen locked the
+  sound carried on, and the lock screen showed what was playing with a pause button.
 
 ## What is not done
 
-- **Not tested on a real phone.** Background play and lock-screen controls use standard browser features
-  and the code sets them, but only an iPhone and an Android phone in hand can confirm them.
+- **Tried on one phone only.** Background play and the lock-screen controls worked on the author's phone
+  (see above). The other of iPhone and Android has not been tried.
 - **Sound cannot start by itself on most phones.** Browsers require one tap first. The site asks the browser
   quietly; if the answer is no, it shows what is playing and waits for the tap.
 - **News, episodes and events are only fresh where `api/feeds.js` runs.** On a files-only host they are as
