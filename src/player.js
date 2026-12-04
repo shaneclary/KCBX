@@ -7,6 +7,10 @@
 
 const RECONNECT_DELAYS_MS = [2_000, 5_000, 12_000];
 const STALL_LIMIT_MS = 15_000;
+// A connection counts as good once sound has held this long. Until then each
+// drop uses up one of the retries above, so a stream that starts and dies
+// straight away is given up on instead of being retried for ever.
+const STEADY_SOUND_MS = 30_000;
 // A paused live stream is kept for a minute so the lock-screen play button still
 // works, then dropped: a silent connection costs the listener data and counts
 // as a listener in the station's statistics.
@@ -31,6 +35,7 @@ export class RadioPlayer extends EventTarget {
   #reconnectAttempt = 0;
   #reconnectTimer = null;
   #stallTimer = null;
+  #steadyTimer = null;
   #releaseTimer = null;
   #resumeWhenBackOnline = false;
 
@@ -180,9 +185,12 @@ export class RadioPlayer extends EventTarget {
   }
 
   #onSoundFlowing() {
-    this.#reconnectAttempt = 0;
     this.#clearStallTimer();
     if (this.#state.status !== "playing" || this.#state.message) this.#update({ status: "playing", message: "" });
+    this.#steadyTimer ??= setTimeout(() => {
+      this.#steadyTimer = null;
+      this.#reconnectAttempt = 0;
+    }, STEADY_SOUND_MS);
   }
 
   #onBuffering() {
@@ -281,6 +289,11 @@ export class RadioPlayer extends EventTarget {
 
   #update(changes) {
     this.#state = { ...this.#state, ...changes };
+    if (this.#state.status !== "playing") {
+      // Sound has stopped, so the count towards a steady connection starts over.
+      clearTimeout(this.#steadyTimer);
+      this.#steadyTimer = null;
+    }
     this.dispatchEvent(new CustomEvent("statechange", { detail: this.state }));
   }
 }
