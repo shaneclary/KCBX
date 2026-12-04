@@ -68,8 +68,11 @@ Read from kcbx.org on 3 December 2026.
 - The axe accessibility engine, on every page in all five skies with both sheets open: no violations.
 - Every page fits at 320, 360 and 390 px wide with nothing overflowing.
 - The front page holds still while it loads. With the schedule service's answers held back 700 ms, so the
-  page is drawn before they arrive, the layout shift is 0.01 or less at 412x823, 375x553, 768x1024 and
-  1440x900 (0.1 is the most that counts as good). The Listen button does not move when the song changes.
+  page is drawn before they arrive, the layout shift measured between 0.00 and 0.06 at 412x823, 375x553,
+  768x1024 and 1440x900, depending on the song (0.1 is the most that counts as good; the build before this
+  measured 0.54 to 0.70 at the three smaller sizes). Room is kept for a two-line title and one line each of
+  artist and credit, so the Listen button stays put from song to song; a song that needs more than that
+  still moves it by a line.
 - With the station's services blocked, every page says what is wrong and offers a way forward, and recovers
   when they return.
 
