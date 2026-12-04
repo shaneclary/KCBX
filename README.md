@@ -4,7 +4,8 @@ A listener-made concept for [KCBX 90.1 FM](https://www.kcbx.org/), Central Coast
 It asks one question: what if the station's site were a radio first?
 
 **This is not the station's site and is not affiliated with KCBX.** It is a gift, built to be shown to the station.
-Every page says so, and every "Donate" button goes to kcbx.org.
+Every page says so, every "Donate" button goes to kcbx.org, and search engines are told not to list it, so it
+never turns up beside the real site.
 
 ## What it does
 
@@ -29,9 +30,16 @@ No build step and no dependencies. Any static file server works.
 
 ```sh
 npm run serve        # python3 -m http.server 8080, then open http://localhost:8080
-npm test             # 80 tests, Node 22+
+npm test             # 97 tests in under a second, Node 22+
 npm run sync         # refresh data/feeds.json from kcbx.org
 ```
+
+Served this way the browser console shows one 404, for `api/feeds`: a files-only server cannot run that
+endpoint, and the page falls back to `data/feeds.json` as designed.
+
+Going by the features it relies on (`<dialog>`, `Array.prototype.at`, top-level `await`), it needs Safari or
+iOS 15.4, Firefox 98, or Chrome or Edge 92, all from spring 2022 or earlier. It has only been run in current
+Chrome, WebKit and Firefox.
 
 ## Where everything comes from
 
@@ -41,18 +49,23 @@ Read from kcbx.org on 3 December 2026.
 | --- | --- | --- |
 | Live audio | `kcbx-ice.streamguys1.com/kcbx-hi.mp3` and `/hd2.mp3` | The same streams kcbx.org's player uses. Plain `<audio>`. |
 | On now, schedule, song log | `cadence.nprstations.org/api/cadence/widget/…` | The station's NPR Cadence system, the one behind kcbx.org's own playlist widget. Public, allows any origin, caches 15 seconds. Called from the listener's browser; nothing is stored. |
-| News, episodes | kcbx.org RSS feeds | Not readable from a browser on another address, so `npm run sync` copies headlines, one-line summaries and links into `data/feeds.json`. |
-| Events | kcbx.org/community-calendar | No feed exists; the sync reads the page. If the page's markup changes, the sync keeps the old snapshot and exits 1. Past events are hidden by the page itself. |
+| News, episodes | kcbx.org RSS feeds | Not readable from a browser on another address. Where the host can run `api/feeds.js` (Vercel does), that reads them fresh and the answer is kept for 15 minutes, so the station sees at most one round of requests per quarter hour. Everywhere else, and for anything the fresh read misses, the page shows `data/feeds.json`, which `npm run sync` writes. Headlines, one-line summaries and links only. |
+| Events | kcbx.org/community-calendar | No feed exists; the same two readers parse the page. If its markup changes they keep the last good copy (the sync also exits 1) rather than publish nonsense. Past events are hidden by the page itself. |
 | History | New Times, KCBX's own stories, Wikipedia | `data/history.json`, a source link on every entry. |
 
 ## What was checked, and how
 
-- `npm test`: 80 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
-  stream, give up after three tries, episodes, seeking), schedule and song-log handling, sunrise and sunset
-  times, lock-screen text, and the feed and calendar readers.
+- `npm test`: 97 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
+  stream, give up after three tries even when each try plays for a moment, episodes, seeking), schedule and
+  song-log handling, sunrise and sunset times, lock-screen text, the feed and calendar readers, the fallback
+  from fresh feeds to the snapshot, and three things `index.html` must keep in step with the code: its list of
+  preloaded modules, the hash of its one inline script, and its first-paint guess at day or night.
 - In headless Chrome at phone size, against the real station services: tapping **Listen live** starts the real
   stream; the sound keeps running across five sections; switching to KCBX 2, playing an episode, skipping 30
-  seconds and returning to live all work; the lock-screen details are set.
+  seconds and returning to live all work; the lock-screen details are set; the content security policy refuses
+  nothing on any page.
+- In WebKit (the engine behind Safari): the same arrival, tap, playback and page checks pass.
+- The axe accessibility engine, on every page in all five skies with both sheets open: no violations.
 - Every page fits at 320, 360 and 390 px wide with nothing overflowing.
 - With the station's services blocked, every page says what is wrong and offers a way forward, and recovers
   when they return.
@@ -63,10 +76,11 @@ Read from kcbx.org on 3 December 2026.
   and the code sets them, but only an iPhone and an Android phone in hand can confirm them.
 - **Sound cannot start by itself on most phones.** Browsers require one tap first. The site asks the browser
   quietly; if the answer is no, it shows what is playing and waits for the tap.
-- **The snapshot does not refresh itself.** Someone, or a scheduled job, has to run `npm run sync` and
-  publish the result. Until then news and episodes go stale (events hide themselves once past).
+- **News, episodes and events are only fresh where `api/feeds.js` runs.** On a files-only host they are as
+  old as the last `npm run sync` (events hide themselves once past).
 - **The history needs the station's review.** Two entries ("Late 1970s", "Early 1980s") have no exact year
-  in their sources.
+  in their sources, and the sources disagree on the sign-on date: Wikipedia and New Times say July 27, 1975,
+  which the timeline uses; the San Luis Obispo Chamber says July 25.
 - **No offline mode**, and no listener accounts, comments or requests. Those need a server and moderation.
 - **No licence chosen** for the code. Fonts are under the SIL Open Font License (see `fonts/`).
 
@@ -75,6 +89,21 @@ Read from kcbx.org on 3 December 2026.
 It is a folder of static files with relative paths, so it runs from any address or sub-folder: GitHub Pages
 (Settings, Pages, deploy from the `main` branch root), Vercel or Netlify with no framework and no build
 command. Ask KCBX before pointing listeners at it: it plays their stream and reads their schedule service.
+
+On Vercel three more things happen, all optional elsewhere:
+
+- `api/feeds.js` runs as a function at `/api/feeds` and keeps news, episodes and events fresh.
+- `vercel.json` sends `/schedule`, `/songs` and the other page names to their `#/` addresses, tells search
+  engines not to index anything, and lets browsers keep the fonts for a year and the icons for a day.
+  A font that changes should get a new file name.
+- `.vercelignore` keeps the tests out of the deployment.
+
+Two things in `index.html` name this deployment and need changing on another address or after an edit:
+
+- The share picture (`og:image`) is a full address, because the apps that show link previews require one.
+  It points at `kcbx-psi.vercel.app`.
+- The content security policy lists what the page may load and carries the hash of the one inline script.
+  Edit that script and `npm test` prints the new hash.
 
 ## For KCBX: three things on the current site worth a look
 
@@ -95,11 +124,14 @@ src/player.js         the one audio element and its states
 src/store.js          polls "what is on now"
 src/mediasession.js   lock screen and headphone buttons
 src/cadence.js        calls to the station's schedule service
-src/schedule.js, songs.js, nowplaying.js, feeds.js, time.js, sun.js, format.js
+src/schedule.js, songs.js, nowplaying.js, feeds.js, time.js, sun.js, format.js, net.js
                       plain functions, all tested
 src/sky.js, dock.js, ui.js, dom.js, prefs.js, autostart.js
 src/views/            one file per page
-scripts/sync-feeds.mjs, scripts/lib/parse.mjs
+api/feeds.js          news, episodes and events read fresh, on hosts that can run it
+scripts/sync-feeds.mjs  writes the snapshot    scripts/lib/  the feed readers both of those share
 data/feeds.json       snapshot (generated)   data/history.json  timeline (hand-written)
+icons/, favicon.ico   drawn from icons/favicon.svg; icons/share-card.png is the link-preview picture
+vercel.json, .vercelignore
 tests/                node --test
 ```
