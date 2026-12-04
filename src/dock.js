@@ -168,6 +168,7 @@ export function startDock({ player, nowPlaying }) {
         { class: "sheet-links" },
         el("a", { href: "#/schedule", "data-focus-key": "schedule" }, "Schedule"),
         el("a", { href: "#/songs", "data-focus-key": "songs" }, "What was that song?"),
+        el("a", { href: "#/requests", "data-focus-key": "requests" }, "Send a request"),
       ),
       el("div", { class: "setting" }, autostartBox, el("label", { for: "sheet-autostart" }, "Start the radio when I open this site")),
     ];

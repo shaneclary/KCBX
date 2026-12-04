@@ -238,7 +238,8 @@ a:hover {
 }
 
 button,
-input {
+input,
+textarea {
   font: inherit;
   color: inherit;
 }
@@ -1423,6 +1424,132 @@ html[data-sky="dawn"] .sky-fog {
 
 .link-list li {
   padding: 0.3rem 0;
+}
+
+/* ---------- Requests and notes ---------- */
+.request-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0.7rem;
+}
+/* Where an email goes depends on the show. Two lines are kept for saying so,
+   so the front page does not move when the answer arrives. */
+.request-goes-to {
+  min-height: 3em;
+  margin: 0;
+}
+
+/* The frame round anything that is a proposal and not a working part of the
+   site: a dashed edge, like a pencilled outline on a drawing, with a tag on
+   the line that says so. */
+.sketch {
+  position: relative;
+  padding: 1.9rem clamp(1rem, 4vw, 1.6rem) 1.5rem;
+  border: 1.5px dashed var(--ink-soft);
+  border-radius: 10px;
+}
+.sketch-tag {
+  position: absolute;
+  top: 0;
+  left: clamp(0.8rem, 3vw, 1.3rem);
+  transform: translateY(-50%);
+  margin: 0;
+  padding: 0.28rem 0.55rem;
+  border: 1.5px solid currentColor;
+  border-radius: 4px;
+  background: var(--paper);
+  font: 600 0.9rem/1.1 var(--font-dial);
+  letter-spacing: 0.02em;
+}
+.sketch h2 {
+  font-size: clamp(1.6rem, 6vw, 2rem);
+  margin-bottom: 0.6rem;
+}
+.sketch-part {
+  margin-top: 1.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.sketch-part h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+.sketch-now {
+  margin: 0;
+  font-weight: 500;
+}
+.sketch-subhead {
+  margin: 1.6rem 0 0.3rem;
+  font: 600 1.05rem/1.2 var(--font-dial);
+  letter-spacing: 0.02em;
+}
+.pick-results {
+  margin-top: 0.9rem;
+}
+.pick-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+}
+.pick-row .chip,
+.pick-when {
+  flex: none;
+}
+.pick-when {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.note-form {
+  margin-top: 1.2rem;
+}
+.note-input {
+  display: block;
+  min-height: 5.5rem;
+  line-height: 1.45;
+  resize: vertical;
+}
+.field-count {
+  margin: 0.35rem 0 0.2rem;
+  font-size: 0.95rem;
+}
+.field-problem {
+  margin: 0.7rem 0;
+  padding-left: 0.75rem;
+  border-left: 4px solid var(--poppy);
+  font-weight: 600;
+}
+.field-problem:empty {
+  display: none;
+}
+.held-note {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+}
+.held-text {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.held-context {
+  margin: 0.2rem 0 0;
+  font-size: 0.95rem;
+}
+.held-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.7rem 0 0;
+}
+.rule-list {
+  max-width: 60ch;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.rule-list li + li {
+  margin-top: 0.55rem;
 }
 
 /* ---------- Footer ---------- */

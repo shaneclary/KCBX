@@ -5,6 +5,7 @@ import { progressThrough } from "./schedule.js";
 import { firstSentence } from "./format.js";
 import { formatClock, formatClockExact, formatClockRange, formatDuration, formatDayLabel, stationDateKey } from "./time.js";
 import { STATION, LINKS } from "./config.js";
+import { requestLineFor, requestEmailLink, phoneLink } from "./requests.js";
 
 const TEN_MINUTES_MS = 10 * 60_000;
 const MOST_TICKS = 36;
@@ -206,6 +207,33 @@ export function airingRow(episode, { isOnAir = false, nowMs = Date.now(), onList
   );
 }
 
+/**
+ * The two real ways to reach the station about what is on: an email that opens
+ * already saying what was playing, and the phone. Both go to the show when its
+ * own page invites listeners to write in, otherwise to the station.
+ * @param {() => {channelName: string, program: object|null, song: object|null}} readWhatIsOn
+ * @returns {{emailButton: HTMLElement, callButton: HTMLElement, refresh: () => object}}
+ *   Call `refresh` whenever what is on may have changed; it returns where things now go.
+ */
+export function requestButtons(readWhatIsOn) {
+  const emailButton = el("a", { class: "button-link is-strong" }, "Send an email");
+  const callButton = el("a", { class: "button-link" });
+
+  function refresh() {
+    const whatIsOn = readWhatIsOn();
+    const line = requestLineFor(whatIsOn.program);
+    emailButton.setAttribute("href", requestEmailLink({ line, ...whatIsOn, heardAtMs: Date.now() }));
+    const callLabel = `Call ${line.phone}`;
+    if (callButton.textContent !== callLabel) callButton.textContent = callLabel;
+    callButton.setAttribute("href", phoneLink(line.phone));
+    return line;
+  }
+
+  // The email says when it was written, so it is made afresh at the moment of the tap.
+  emailButton.addEventListener("click", refresh);
+  return { emailButton, callButton, refresh };
+}
+
 /** The foot of every page: what this site is, and how to reach the real station. */
 export function siteFooter() {
   return el(
@@ -230,6 +258,7 @@ export function siteFooter() {
       { class: "footer-links" },
       outboundLink(STATION.donateUrl, "Donate"),
       outboundLink(LINKS.contact, "Contact the station"),
+      el("a", { href: "#/requests" }, "Requests and notes"),
       el("a", { href: "#/about" }, "About this concept"),
     ),
   );

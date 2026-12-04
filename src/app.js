@@ -17,6 +17,7 @@ import { renderSchedule } from "./views/schedule.js";
 import { renderSongs } from "./views/songs.js";
 import { renderEpisodes } from "./views/episodes.js";
 import { renderCommunity } from "./views/community.js";
+import { renderRequests } from "./views/requests.js";
 import { renderHistory } from "./views/history.js";
 import { renderListen } from "./views/listen.js";
 import { renderAbout } from "./views/about.js";
@@ -27,6 +28,7 @@ const PAGES = {
   "/songs": { render: renderSongs, title: "What was that song?" },
   "/episodes": { render: renderEpisodes, title: "Local shows, on demand" },
   "/community": { render: renderCommunity, title: "Community" },
+  "/requests": { render: renderRequests, title: "Requests and notes" },
   "/history": { render: renderHistory, title: "On the air since 1975" },
   "/listen": { render: renderListen, title: "Ways to listen" },
   "/about": { render: renderAbout, title: "About this concept" },

@@ -7,7 +7,7 @@ import { normalizeEpisodes } from "../schedule.js";
 import { normalizeSongs } from "../songs.js";
 import { firstSentence } from "../format.js";
 import { formatClock, shiftDateKey, stationDateKey, stationLocalIso } from "../time.js";
-import { dialScale, sectionHead, songRow, episodeRow, redrawEpisodeRows, eventRow, storyRow, siteFooter, note } from "../ui.js";
+import { dialScale, sectionHead, songRow, episodeRow, redrawEpisodeRows, eventRow, storyRow, siteFooter, note, requestButtons } from "../ui.js";
 import { upcomingEvents, newestEpisodes } from "../feeds.js";
 
 const NEEDLE_MOVES_EVERY_MS = 15_000;
@@ -64,6 +64,23 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   );
 
   // ---- Sections under the hero ----
+  // Requests and notes: the station's own email and phone, with what is on
+  // filled in. Its size never depends on what is playing, so nothing under it moves.
+  const { emailButton: requestEmail, callButton: requestCall, refresh: refreshRequestButtons } = requestButtons(() => {
+    const channel = selectedChannel();
+    const current = nowPlaying.current(channel.key);
+    return { channelName: channel.name, program: current?.program ?? null, song: current?.song ?? null };
+  });
+  const requestGoesTo = el("p", { class: "note note-quiet request-goes-to" });
+  const requests = el(
+    "section",
+    { class: "block" },
+    sectionHead("Requests and notes", el("a", { href: "#/requests" }, "How it works")),
+    el("p", { class: "prose" }, "Have a request, or something to say about what's on? It goes to the station by email or phone. There is no public chat."),
+    el("p", { class: "request-actions" }, requestEmail, requestCall),
+    requestGoesTo,
+  );
+
   // On the page from the start, holding the room its list will need, so the
   // sections under it are not pushed down the screen when the schedule arrives.
   const comingUpList = el("ol", { class: "plain-list airing-list" });
@@ -89,7 +106,7 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   const episodesList = el("ul", { class: "plain-list episode-list is-brief" });
   const thisWeek = el("section", { class: "block", hidden: true });
 
-  container.append(hero, el("div", { class: "page is-columns" }, comingUp, justPlayed, newsroom, episodes, thisWeek, dialSection(), sinceSection()), siteFooter());
+  container.append(hero, el("div", { class: "page is-columns" }, requests, comingUp, justPlayed, newsroom, episodes, thisWeek, dialSection(), sinceSection()), siteFooter());
 
   // ---- State this page keeps ----
   let shownChannelKey = null;
@@ -170,6 +187,10 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
 
     heroMessage.textContent = state.mode === "live" && state.status !== "playing" ? state.message : "";
     heroMessage.hidden = heroMessage.textContent === "";
+
+    const requestLine = refreshRequestButtons();
+    const goesTo = requestLine.goesTo === "show" ? `${requestLine.showName} takes ${requestLine.invites} while it's on the air.` : "During most shows your email goes to the station's general inbox.";
+    if (requestGoesTo.textContent !== goesTo) requestGoesTo.textContent = goesTo;
 
     if (channel.key !== shownChannelKey) {
       shownChannelKey = channel.key;

@@ -64,5 +64,33 @@ export const LINKS = {
   waysToListen: "https://www.kcbx.org/streaming-kcbx",
 };
 
+/**
+ * Shows whose own page on kcbx.org invites listeners to call or write in while
+ * the show is on the air, with the contact that page gives. Read on 4 Dec 2026.
+ * Keyed by the last part of the show page's address. A show not listed here
+ * goes to the station's general contact above. This is the station's list to
+ * keep: all three air live, once, and a repeat would need leaving out.
+ */
+export const REQUEST_LINES = {
+  "morning-cup": {
+    invites: "requests and comments",
+    email: "neal@kcbx.org",
+    phone: "(805) 549-8855",
+    source: "https://www.kcbx.org/show/morning-cup",
+  },
+  "night-train": {
+    invites: "requests",
+    email: "neal@kcbx.org",
+    phone: "(800) 549-8855",
+    source: "https://www.kcbx.org/show/night-train",
+  },
+  "central-coast-voices": {
+    invites: "calls and emails",
+    email: "voices@kcbx.org",
+    phone: "(805) 781-3875",
+    source: "https://www.kcbx.org/podcast/central-coast-voices",
+  },
+};
+
 /** How often to ask what is on the air. Cadence caches its answer for 15 seconds. */
 export const NOW_PLAYING_REFRESH_MS = 20_000;
