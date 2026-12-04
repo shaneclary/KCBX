@@ -67,6 +67,9 @@ Read from kcbx.org on 3 December 2026.
 - In WebKit (the engine behind Safari): the same arrival, tap, playback and page checks pass.
 - The axe accessibility engine, on every page in all five skies with both sheets open: no violations.
 - Every page fits at 320, 360 and 390 px wide with nothing overflowing.
+- The front page holds still while it loads. With the schedule service's answers held back 700 ms, so the
+  page is drawn before they arrive, the layout shift is 0.002 or less at 412x823, 375x553, 768x1024 and
+  1440x900 (0.1 is the most that counts as good). The Listen button does not move when the song changes.
 - With the station's services blocked, every page says what is wrong and offers a way forward, and recovers
   when they return.
 
