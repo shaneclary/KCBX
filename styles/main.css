@@ -525,10 +525,20 @@ html[data-sky="dawn"] .sky-fog {
   border-radius: 50%;
   background: var(--poppy);
 }
+/* What is playing arrives a moment after the page, and changes length with
+   every song. This box keeps room for the usual case, a two-line title, one
+   line of artist, one of credit and the show's dial, so the play button under
+   it holds still. The sizes are named because the reserved height is worked
+   out from them. */
+.onair-now {
+  --title-size: clamp(2.55rem, 11.6vw, 5.75rem);
+  --byline-size: clamp(1.25rem, 5vw, 1.75rem);
+  min-height: calc(2 * 0.99 * var(--title-size) + 1.22 * var(--byline-size) + 7rem);
+}
 .onair-title {
   max-width: 17ch;
   margin: 0.7rem 0 0.6rem;
-  font-size: clamp(2.55rem, 11.6vw, 5.75rem);
+  font-size: var(--title-size);
   line-height: 0.99;
   letter-spacing: -0.012em;
   overflow-wrap: break-word;
@@ -546,7 +556,7 @@ html[data-sky="dawn"] .sky-fog {
 .onair-byline {
   max-width: 34ch;
   margin: 0;
-  font: 500 clamp(1.25rem, 5vw, 1.75rem)/1.22 var(--font-text);
+  font: 500 var(--byline-size) / 1.22 var(--font-text);
 }
 .onair-credit {
   max-width: 44ch;
@@ -719,6 +729,11 @@ html[data-sky="dawn"] .sky-fog {
 .block.is-first,
 .page > .block:first-child {
   margin-top: 1.75rem;
+}
+/* While the schedule is on its way, "Coming up" keeps the room its list will
+   need, so the sections under it are not pushed down the screen when it lands. */
+.coming-up.is-waiting {
+  min-height: 24rem;
 }
 .section-head {
   display: flex;
@@ -1506,7 +1521,11 @@ main {
 }
 .dock-info {
   display: grid;
+  align-content: center;
   min-width: 0;
+  /* Room for all three lines whether or not the third is showing, so the dock
+     keeps one height and nothing above it moves when the artist's name arrives. */
+  min-height: 3.82rem;
   text-align: left;
   padding: 0.1rem 0;
 }

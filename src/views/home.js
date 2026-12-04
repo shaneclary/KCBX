@@ -36,6 +36,10 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   const showName = el("p", { class: "onair-show-name" }, showLink, showPlainName);
   const dialHolder = el("div", {});
   const showLine = el("div", { class: "onair-show" }, showName, dialHolder);
+  // What is playing arrives a moment after the page and changes length with
+  // every song. Its box keeps room for the usual case (see .onair-now in the
+  // stylesheet) so the play button below it stays where the listener's thumb is.
+  const nowBlock = el("div", { class: "onair-now" }, title, byline, credit, showLine);
   const listenLabel = el("span", {});
   const listenIcon = el("span", { class: "listen-icon" });
   const listenButton = el("button", { class: "listen-button", type: "button", onclick: onListenPressed }, listenIcon, listenLabel);
@@ -53,21 +57,22 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
       "div",
       { class: "onair-body" },
       el("p", { class: "onair-status" }, el("span", { class: "live-dot", "aria-hidden": "true" }), statusText),
-      title,
-      byline,
-      credit,
-      showLine,
+      nowBlock,
       el("div", { class: "onair-actions" }, listenButton, bandSwitch),
       heroMessage,
     ),
   );
 
   // ---- Sections under the hero ----
+  // On the page from the start, holding the room its list will need, so the
+  // sections under it are not pushed down the screen when the schedule arrives.
   const comingUpList = el("ol", { class: "plain-list airing-list" });
+  const comingUpWaiting = note("Getting the schedule…");
   const comingUp = el(
     "section",
-    { class: "block", hidden: true },
+    { class: "block coming-up" },
     sectionHead("Coming up", el("a", { href: "#/schedule" }, "Full schedule")),
+    comingUpWaiting,
     comingUpList,
   );
 
@@ -91,6 +96,7 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   let recentSongs = []; // newest first
   let upcomingAirings = [];
   let scheduleDayKey = null; // the station day the listed schedule was loaded for
+  let scheduleIsOnItsWay = false;
   let scheduleAskedAtMs = 0;
   let latestFeeds = null;
   let isGone = false;
@@ -182,6 +188,7 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
     if (!keepWhatIsShown) {
       upcomingAirings = [];
       scheduleDayKey = null;
+      scheduleIsOnItsWay = true;
       drawComingUp();
     }
     scheduleAskedAtMs = Date.now();
@@ -195,6 +202,7 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
       // Whatever is already listed stays, and scheduleNeedsAsking() tries again later.
       if (isGone || channel.key !== shownChannelKey) return;
     }
+    scheduleIsOnItsWay = false;
     drawComingUp();
   }
 
@@ -212,7 +220,9 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
       const upNext = nowPlaying.current(selectedChannel().key)?.upNext;
       nextAirings = upNext && upNext.startMs > nowMs ? [upNext] : [];
     }
-    comingUp.hidden = nextAirings.length === 0;
+    comingUp.hidden = nextAirings.length === 0 && !scheduleIsOnItsWay;
+    comingUp.classList.toggle("is-waiting", scheduleIsOnItsWay);
+    comingUpWaiting.hidden = nextAirings.length > 0;
     replaceChildren(
       comingUpList,
       nextAirings.map((airing, position) =>
