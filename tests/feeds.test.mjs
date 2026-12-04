@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { upcomingEvents, newestEpisodes } from "../src/feeds.js";
+import { upcomingEvents, newestEpisodes, withSnapshotFallback, readFeeds } from "../src/feeds.js";
 
 test("upcomingEvents drops events that are over, so an old snapshot never advertises last week", () => {
   const events = [
@@ -39,4 +39,76 @@ test("newestEpisodes mixes shows by date and can leave a show out", () => {
   );
   assert.equal(newestEpisodes(shows, { count: 10 }).length, 4);
   assert.deepEqual(newestEpisodes(undefined, { count: 3 }), []);
+});
+
+const LIVE = {
+  syncedAt: "2026-12-10T18:00:00.000Z",
+  news: [{ title: "This morning's story" }],
+  shows: [
+    { slug: "kcbx-news", episodes: [{ title: "Today's newscast" }] },
+    { slug: "issues-ideas", episodes: [{ title: "This week's ideas" }] },
+  ],
+  events: [{ title: "Saturday concert", dateKey: "2026-12-12" }],
+  failed: [],
+};
+const SNAPSHOT = {
+  syncedAt: "2026-12-04T04:54:21.887Z",
+  news: [{ title: "Last week's story" }],
+  shows: [
+    { slug: "kcbx-news", episodes: [{ title: "Last week's newscast" }] },
+    { slug: "issues-ideas", episodes: [{ title: "Last week's ideas" }] },
+  ],
+  events: [{ title: "Last week's market", dateKey: "2026-12-05" }],
+};
+
+test("withSnapshotFallback leaves a whole live answer alone", () => {
+  assert.deepEqual(withSnapshotFallback(LIVE, SNAPSHOT), LIVE);
+});
+
+test("withSnapshotFallback fills only what the live answer could not read, and dates the result by its oldest part", () => {
+  const liveWithGaps = { ...LIVE, shows: [LIVE.shows[0]], events: [], failed: ["show issues-ideas", "community calendar"] };
+  const merged = withSnapshotFallback(liveWithGaps, SNAPSHOT);
+  assert.deepEqual(merged.news, LIVE.news);
+  assert.deepEqual(
+    merged.shows.map((show) => `${show.slug}: ${show.episodes[0].title}`),
+    ["kcbx-news: Today's newscast", "issues-ideas: Last week's ideas"],
+  );
+  assert.deepEqual(merged.events, SNAPSHOT.events);
+  assert.equal(merged.syncedAt, SNAPSHOT.syncedAt, "part of this is as old as the snapshot, so it must not claim to be fresh");
+});
+
+test("withSnapshotFallback returns whichever of the two exists", () => {
+  assert.deepEqual(withSnapshotFallback(null, SNAPSHOT), SNAPSHOT);
+  assert.deepEqual(withSnapshotFallback(LIVE, null), LIVE);
+  assert.equal(withSnapshotFallback(null, null), null);
+});
+
+test("readFeeds asks for the snapshot file only when the live answer is missing or has gaps", async () => {
+  const answering = (answers) => {
+    const asked = [];
+    const readJson = async (path) => {
+      asked.push(path);
+      return answers[path] ?? null;
+    };
+    return { asked, readJson };
+  };
+
+  const whole = answering({ "api/feeds": LIVE, "data/feeds.json": SNAPSHOT });
+  assert.deepEqual(await readFeeds(whole.readJson), LIVE);
+  assert.deepEqual(whole.asked, ["api/feeds"]);
+
+  const noEndpoint = answering({ "data/feeds.json": SNAPSHOT }); // a host that only serves files
+  assert.deepEqual(await readFeeds(noEndpoint.readJson), SNAPSHOT);
+  assert.deepEqual(noEndpoint.asked, ["api/feeds", "data/feeds.json"]);
+
+  const gaps = answering({ "api/feeds": { ...LIVE, events: [], failed: ["community calendar"] }, "data/feeds.json": SNAPSHOT });
+  assert.deepEqual((await readFeeds(gaps.readJson)).events, SNAPSHOT.events);
+
+  const nothing = answering({});
+  assert.equal(await readFeeds(nothing.readJson), null);
+});
+
+test("readFeeds ignores an answer that is not a feeds object (a host that serves its home page for every address)", async () => {
+  const readJson = async (path) => (path === "api/feeds" ? "<!doctype html>" : SNAPSHOT);
+  assert.deepEqual(await readFeeds(readJson), SNAPSHOT);
 });

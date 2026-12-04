@@ -41,7 +41,7 @@ export function renderAbout(container) {
           el("dt", {}, "What's on, the schedule and the song log"),
           el("dd", {}, "Read live from the station's scheduling system each time you look. Nothing is copied or stored here."),
           el("dt", {}, "News, episodes and events"),
-          el("dd", {}, "A snapshot of the station's public feeds, taken when this site was last updated. Every item links back to kcbx.org."),
+          el("dd", {}, "The station's public feeds. Where this site's host can fetch them they are at most about fifteen minutes old; otherwise you see the copy saved when the site was last updated. Every item links back to kcbx.org."),
           el("dt", {}, "The history"),
           el("dd", {}, "Compiled from published sources, linked entry by entry. It needs the station's review."),
         ),

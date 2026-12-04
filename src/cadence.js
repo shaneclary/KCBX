@@ -2,6 +2,7 @@
 // the listener's browser. These are the same public endpoints kcbx.org's player
 // and playlist widget call; they allow any origin and cache for 15 seconds.
 import { CADENCE_API } from "./config.js";
+import { timeoutSignal } from "./net.js";
 
 const REQUEST_TIMEOUT_MS = 12_000;
 
@@ -9,7 +10,7 @@ async function requestJson(url, requestBody) {
   const options = requestBody
     ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(requestBody) }
     : {};
-  const response = await fetch(url, { ...options, signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) });
+  const response = await fetch(url, { ...options, signal: timeoutSignal(REQUEST_TIMEOUT_MS) });
   if (!response.ok) throw new Error(`The station's schedule service answered ${response.status}`);
   return response.json();
 }

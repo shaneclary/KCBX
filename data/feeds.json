@@ -1,6 +1,6 @@
 {
   "about": "Snapshot of public kcbx.org feeds, written by scripts/sync-feeds.mjs. Do not edit by hand.",
-  "syncedAt": "2026-12-04T04:54:21.887Z",
+  "syncedAt": "2026-12-04T05:56:29.876Z",
   "news": [
     {
       "title": "New e-bike crash data could help with safety plans",
@@ -1202,51 +1202,6 @@
   ],
   "events": [
     {
-      "title": "The Island of Misfit Art: Holiday Art and Gifts from Local Artists",
-      "link": "https://www.kcbx.org/community-calendar/event/the-island-of-misfit-art-holiday-art-and-gifts-from-local-artists-12-10-2026-18-29-02",
-      "dateKey": "2026-12-03",
-      "dateLabel": "Dec 03",
-      "weekday": "Thursday",
-      "venue": "Cypress Gallery",
-      "price": "",
-      "when": "Every week through Nov 29, 2026. Sunday: 11:00 AM - 04:00 PM Thursday: 11:00 AM - 04:00 PM Friday: 11:00 AM - 04:00 PM Saturday: 11:00 AM - 04:00 PM",
-      "categories": [
-        "Art & Museum Exhibits",
-        "Kids & Family",
-        "Community Events"
-      ],
-      "summary": "Discover one-of-a-kind artwork and unique gifts created by local artists at The Island of Misfit Art, a special holiday show at Cypress Gallery in downtown Lompoc. From unexpected treasures to handmade gifts, this exhibition celebrates the creativity and individuality of our local art community.…"
-    },
-    {
-      "title": "Handcrafted for the Holidays 2026",
-      "link": "https://www.kcbx.org/community-calendar/event/handcrafted-for-the-holidays-2026-28-10-2026-15-25-59",
-      "dateKey": "2026-12-03",
-      "dateLabel": "Dec 03",
-      "weekday": "Thursday",
-      "venue": "Studios on the Park",
-      "price": "",
-      "when": "12:00 PM - 04:00 PM, every day through Dec 27, 2026.",
-      "categories": [
-        "Art & Museum Exhibits",
-        "Community Events"
-      ],
-      "summary": "Handcrafted for the Holidays is back! This annual showcase celebrates talented craftspeople and their one-of-a-kind creations. From returning artists to exciting new pieces, there’s something special for everyone, no matter your taste or budget."
-    },
-    {
-      "title": "Deck the Barn!",
-      "link": "https://www.kcbx.org/community-calendar/event/deck-the-barn-29-10-2026-18-24-57",
-      "dateKey": "2026-12-03",
-      "dateLabel": "Dec 03",
-      "weekday": "Thursday",
-      "venue": "Octagon Barn",
-      "price": "Free",
-      "when": "04:00 PM - 08:00 PM on Thu, 3 Dec 2026",
-      "categories": [
-        "Community Events"
-      ],
-      "summary": "Join The Land Conservancy of San Luis Obispo County for our annual Holiday Market and Barn Lighting. Kick off the season with an evening of twinkling lights and small-town cheer. Browse California-made hand goods for everyone on your list, grab dinner from local food trucks, enjoy a glass of wine…"
-    },
-    {
       "title": "Art of Tea: History, Culture, Tasting and More",
       "link": "https://www.kcbx.org/community-calendar/event/art-of-tea-history-culture-tasting-and-more-25-11-2026-01-31-22",
       "dateKey": "2026-12-04",
@@ -1261,6 +1216,37 @@
         "General"
       ],
       "summary": "Join us on an informative and illuminating journey to discover tea, the second most consumed beverage in the world after water. The world of tea is vaster and more beautiful than you can imagine…full of history, legend, culture, and mysticism. In this class you will dive into fascinating myths and…"
+    },
+    {
+      "title": "The Island of Misfit Art: Holiday Art and Gifts from Local Artists",
+      "link": "https://www.kcbx.org/community-calendar/event/the-island-of-misfit-art-holiday-art-and-gifts-from-local-artists-12-10-2026-18-29-02",
+      "dateKey": "2026-12-04",
+      "dateLabel": "Dec 04",
+      "weekday": "Friday",
+      "venue": "Cypress Gallery",
+      "price": "",
+      "when": "Every week through Nov 29, 2026. Sunday: 11:00 AM - 04:00 PM Thursday: 11:00 AM - 04:00 PM Friday: 11:00 AM - 04:00 PM Saturday: 11:00 AM - 04:00 PM",
+      "categories": [
+        "Art & Museum Exhibits",
+        "Kids & Family",
+        "Community Events"
+      ],
+      "summary": "Discover one-of-a-kind artwork and unique gifts created by local artists at The Island of Misfit Art, a special holiday show at Cypress Gallery in downtown Lompoc. From unexpected treasures to handmade gifts, this exhibition celebrates the creativity and individuality of our local art community.…"
+    },
+    {
+      "title": "Handcrafted for the Holidays 2026",
+      "link": "https://www.kcbx.org/community-calendar/event/handcrafted-for-the-holidays-2026-28-10-2026-15-25-59",
+      "dateKey": "2026-12-04",
+      "dateLabel": "Dec 04",
+      "weekday": "Friday",
+      "venue": "Studios on the Park",
+      "price": "",
+      "when": "12:00 PM - 04:00 PM, every day through Dec 27, 2026.",
+      "categories": [
+        "Art & Museum Exhibits",
+        "Community Events"
+      ],
+      "summary": "Handcrafted for the Holidays is back! This annual showcase celebrates talented craftspeople and their one-of-a-kind creations. From returning artists to exciting new pieces, there’s something special for everyone, no matter your taste or budget."
     },
     {
       "title": "Nature Lights",
@@ -1589,6 +1575,51 @@
         "Fairs & Festivals"
       ],
       "summary": "We're starting a new tradition, and we'd love for you to join us for our first annual Cuesta Inlet Community Celebration! Bring your family, invite your neighbors, and come enjoy an afternoon of birthday festivities, fun, and community spirit."
+    },
+    {
+      "title": "The Nutcracker: 30th Anniversary",
+      "link": "https://www.kcbx.org/community-calendar/event/the-nutcracker-30th-anniversary-22-10-2026-15-06-50",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "Spanos Theatre",
+      "price": "$33–$73",
+      "when": "02:00 PM - 04:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Theater & Dance: Dance",
+        "Community Events",
+        "Kids & Family"
+      ],
+      "summary": "Celebrate 30 years of holiday magic with North County Dance Foundation’s beloved production of The Nutcracker. Follow Clara on an enchanting journey featuring dancing dolls, a thrilling battle, swirling snowflakes, the Land of Sweets, beautiful choreography, colorful characters, and generations of…"
+    },
+    {
+      "title": "Cuesta Concord Chorus",
+      "link": "https://www.kcbx.org/community-calendar/event/cuesta-concord-chorus-12-11-2026-16-34-01",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "Harold J. Miossi CPAC at Cuesta College",
+      "price": "$0-$25",
+      "when": "03:00 PM - 05:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Live Music: Classical",
+        "Live Music: All"
+      ],
+      "summary": "Cuesta Concord Chorus and Orchestra presents: \"Silver Screen Winter Dreams\" featuring favorite holiday movie songs, Beethoven's \"Ode to Joy,\" and Tchaikovsky's \"Nutcracker Suite.\" Featuring soloists Kaitrin Cunningham, Jennifer Freye, Lorenzo Johnson, and Colin Toohey. Admission is…"
+    },
+    {
+      "title": "Pismo Parita",
+      "link": "https://www.kcbx.org/community-calendar/event/pismo-parita-02-11-2026-13-29-36",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "North SLO County Concert Association",
+      "price": "$30.00",
+      "when": "03:00 PM - 05:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Live Music: Classical"
+      ],
+      "summary": "Pusmo Partita is a trio of Central Coast Musicians, Susan Davies on piano, Jessica Hoffman on oboe and Grace Seng on violin. They perform trio sonatas, light classics and a few holiday favorites. They perform frequently with SLO Symphony and SLO Master Chorale and are active in local music…"
     }
   ]
 }

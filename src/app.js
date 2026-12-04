@@ -10,6 +10,8 @@ import { startDock } from "./dock.js";
 import { browserAllowsSoundOnArrival } from "./autostart.js";
 import { wantsAutostart, lastChannelKey, rememberChannelKey } from "./prefs.js";
 import { announce } from "./dom.js";
+import { readFeeds } from "./feeds.js";
+import { timeoutSignal } from "./net.js";
 import { renderHome } from "./views/home.js";
 import { renderSchedule } from "./views/schedule.js";
 import { renderSongs } from "./views/songs.js";
@@ -42,12 +44,23 @@ const nowPlaying = new NowPlayingStore({
   keepsRefreshingInBackground: () => player.state.mode === "live" && player.state.status === "playing",
 });
 
-// News, episodes and events are a snapshot file; fetch it once, share it between pages.
+// News, episodes and events (see feeds.js for where they come from). Read once
+// and shared between pages. Long enough for the host to fetch them afresh from
+// the station; after that the saved copy is shown instead.
+const FEEDS_TIME_LIMIT_MS = 8_000;
+
+async function readJson(path) {
+  try {
+    const response = await fetch(path, { signal: timeoutSignal(FEEDS_TIME_LIMIT_MS) });
+    return response.ok ? await response.json() : null;
+  } catch {
+    return null;
+  }
+}
+
 let feedsRequest = null;
 function loadFeeds() {
-  feedsRequest ??= fetch("data/feeds.json")
-    .then((response) => (response.ok ? response.json() : null))
-    .catch(() => null);
+  feedsRequest ??= readFeeds(readJson);
   return feedsRequest;
 }
 
