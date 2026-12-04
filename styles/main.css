@@ -604,6 +604,7 @@ html[data-sky="dawn"] .sky-fog {
   height: 1.7rem;
 }
 .listen-button.is-sounding {
+  background: transparent; /* for browsers without color-mix */
   background: color-mix(in srgb, currentColor 14%, transparent);
   color: inherit;
   box-shadow: inset 0 0 0 2px currentColor;
@@ -1268,9 +1269,13 @@ html[data-sky="dawn"] .sky-fog {
 
 /* ---------- Episodes, community, history, listen, about ---------- */
 
+.show-heading {
+  margin-top: 1.6rem;
+  font-size: 1.5rem;
+}
 .show-about-text {
   max-width: 60ch;
-  margin: 0.9rem 0 0;
+  margin: 0.6rem 0 0;
 }
 .episode-listing {
   margin-top: 1.2rem;
@@ -1575,6 +1580,7 @@ main {
 dialog.sheet {
   width: 100%;
   max-width: 100%;
+  max-height: 92vh; /* for browsers without dvh */
   max-height: 92dvh;
   margin: auto 0 0;
   padding: 0;

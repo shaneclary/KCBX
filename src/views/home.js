@@ -14,6 +14,13 @@ const NEEDLE_MOVES_EVERY_MS = 15_000;
 const HALF_AN_HOUR_MS = 30 * 60_000;
 const JUST_PLAYED_COUNT = 5;
 const COMING_UP_COUNT = 5;
+// A page left open (a kitchen tablet, say) outlives the schedule it loaded, so
+// the schedule is asked for again each new day, and after a failed attempt, but
+// never more often than this.
+const SCHEDULE_ASKED_AT_MOST_EVERY_MS = 10 * 60_000;
+// Songs kept for "Just played". More than the list shows, so one can drop out
+// (the song now playing) and the list stays full.
+const RECENT_SONGS_KEPT = 20;
 
 export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   // ---- The hero: built once, then updated in place so focus is never lost ----
@@ -21,7 +28,14 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   const title = el("h1", { class: "onair-title" });
   const byline = el("p", { class: "onair-byline" });
   const credit = el("p", { class: "onair-credit" });
-  const showLine = el("div", { class: "onair-show" });
+  // The show's name under a song: a link when the station gives the show a page,
+  // plain text when it does not. Both are kept and one is hidden, so a link that
+  // has keyboard focus is never thrown away and rebuilt under the listener.
+  const showLink = outboundLink(STATION.officialSite, "");
+  const showPlainName = el("span", {});
+  const showName = el("p", { class: "onair-show-name" }, showLink, showPlainName);
+  const dialHolder = el("div", {});
+  const showLine = el("div", { class: "onair-show" }, showName, dialHolder);
   const listenLabel = el("span", {});
   const listenIcon = el("span", { class: "listen-icon" });
   const listenButton = el("button", { class: "listen-button", type: "button", onclick: onListenPressed }, listenIcon, listenLabel);
@@ -76,6 +90,8 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   let shownChannelKey = null;
   let recentSongs = []; // newest first
   let upcomingAirings = [];
+  let scheduleDayKey = null; // the station day the listed schedule was loaded for
+  let scheduleAskedAtMs = 0;
   let latestFeeds = null;
   let isGone = false;
 
@@ -127,15 +143,18 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
     byline.hidden = byline.textContent === "";
     credit.hidden = credit.textContent === "";
 
+    showLine.hidden = !current;
+    // While a song is the headline, the show is named under it; otherwise the show is the headline.
+    showName.hidden = !current?.song;
     if (current) {
-      const programName = current.program.link ? outboundLink(current.program.link, current.program.name) : current.program.name;
-      replaceChildren(
-        showLine,
-        current.song && el("p", { class: "onair-show-name" }, programName),
-        dialScale({ startMs: current.program.startMs, endMs: current.program.endMs, label: current.program.name }),
-      );
-    } else {
-      replaceChildren(showLine);
+      const programLink = current.program.link;
+      showLink.hidden = !programLink;
+      showPlainName.hidden = Boolean(programLink);
+      // The address was checked where it was read (nowplaying.js); only a changed one is written.
+      if (programLink && showLink.getAttribute("href") !== programLink) showLink.setAttribute("href", programLink);
+      const shownName = programLink ? showLink : showPlainName;
+      if (shownName.textContent !== current.program.name) shownName.textContent = current.program.name;
+      replaceChildren(dialHolder, dialScale({ startMs: current.program.startMs, endMs: current.program.endMs, label: current.program.name }));
     }
 
     listenLabel.textContent = sounding ? (state.status === "connecting" ? "Connecting…" : "Pause") : "Listen live";
@@ -152,23 +171,37 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
       loadJustPlayed(channel);
     } else {
       noteSongChange(current);
+      if (scheduleNeedsAsking()) loadComingUp(channel, { keepWhatIsShown: true });
       drawComingUp();
     }
   }
 
   // ---- Coming up ----
-  async function loadComingUp(channel) {
-    upcomingAirings = [];
-    drawComingUp();
-    const todayKey = stationDateKey(Date.now());
+  /** `keepWhatIsShown` is for refreshing the same channel's list; a change of channel starts empty. */
+  async function loadComingUp(channel, { keepWhatIsShown = false } = {}) {
+    if (!keepWhatIsShown) {
+      upcomingAirings = [];
+      scheduleDayKey = null;
+      drawComingUp();
+    }
+    scheduleAskedAtMs = Date.now();
+    const todayKey = stationDateKey(scheduleAskedAtMs);
     try {
       const schedulePayload = await fetchSchedule(channel.channelId, todayKey, shiftDateKey(todayKey, 1));
       if (isGone || channel.key !== shownChannelKey) return;
       upcomingAirings = normalizeEpisodes(schedulePayload);
+      scheduleDayKey = todayKey;
     } catch {
-      upcomingAirings = [];
+      // Whatever is already listed stays, and scheduleNeedsAsking() tries again later.
+      if (isGone || channel.key !== shownChannelKey) return;
     }
     drawComingUp();
+  }
+
+  /** True when the listed schedule was loaded for an earlier day, or never arrived. */
+  function scheduleNeedsAsking() {
+    const nowMs = Date.now();
+    return nowMs - scheduleAskedAtMs >= SCHEDULE_ASKED_AT_MOST_EVERY_MS && stationDateKey(nowMs) !== scheduleDayKey;
   }
 
   function drawComingUp() {
@@ -205,7 +238,7 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
     try {
       const playlistPayload = await fetchSongsFrom(channel.channelId, stationLocalIso(Date.now() - HALF_AN_HOUR_MS));
       if (isGone || channel.key !== shownChannelKey) return;
-      recentSongs = normalizeSongs(playlistPayload).reverse();
+      recentSongs = normalizeSongs(playlistPayload).reverse().slice(0, RECENT_SONGS_KEPT);
     } catch {
       recentSongs = [];
     }
@@ -216,7 +249,8 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
   function noteSongChange(current) {
     const latest = current?.lastSong;
     if (!latest || recentSongs.some((song) => song.startMs === latest.startMs)) return;
-    recentSongs = [{ ...latest, dayKey: stationDateKey(latest.startMs), programName: current.program.name, programLink: current.program.link }, ...recentSongs];
+    const newestSong = { ...latest, dayKey: stationDateKey(latest.startMs), programName: current.program.name, programLink: current.program.link };
+    recentSongs = [newestSong, ...recentSongs].slice(0, RECENT_SONGS_KEPT);
     drawJustPlayed();
   }
 
@@ -227,7 +261,7 @@ export function renderHome(container, { player, nowPlaying, loadFeeds }) {
     replaceChildren(justPlayedList, finishedSongs.map((song) => songRow(song)));
   }
 
-  // ---- Newsroom, episodes and events, from the snapshot in data/feeds.json ----
+  // ---- Newsroom, episodes and events, from kcbx.org's feeds (see feeds.js) ----
   function drawFeeds() {
     if (!latestFeeds) return;
     const stories = latestFeeds.news.slice(0, 4);

@@ -22,11 +22,14 @@ export function renderSchedule(container, { player }) {
   const channelButtons = Object.values(CHANNELS).map((channel) =>
     el("button", { class: "band-option", type: "button", "data-channel": channel.key, onclick: () => chooseChannel(channel.key) }, channel.shortName),
   );
+  // Each button is named by what it shows ("Thu 4"), so asking for it by voice
+  // works; choosing one moves to the heading below, which gives the date in full.
   const dayButtons = weekDayKeys.map((dayKey) =>
     el(
       "button",
-      { class: "day-tab", type: "button", "data-day": dayKey, "aria-label": formatLongDate(dayKey), onclick: () => chooseDay(dayKey) },
+      { class: "day-tab", type: "button", "data-day": dayKey, onclick: () => chooseDay(dayKey) },
       el("span", { class: "day-tab-name" }, dayKey === todayKey ? "Today" : formatWeekdayName(dayKey)),
+      " ",
       el("span", { class: "day-tab-date" }, String(dayOfMonth(dayKey))),
     ),
   );

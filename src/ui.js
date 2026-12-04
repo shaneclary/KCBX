@@ -27,6 +27,12 @@ export function dialScale({ startMs, endMs, nowMs = Date.now(), label }) {
   const fraction = progressThrough(startMs, endMs, nowMs);
   const tickCount = Math.min(MOST_TICKS, Math.max(1, Math.round((endMs - startMs) / TEN_MINUTES_MS)));
   const minutesLeft = Math.max(0, Math.round((endMs - nowMs) / 60_000));
+  // Set through the style object, not a style attribute: the page's content
+  // security policy (index.html) allows no inline styles.
+  const needle = el("span", { class: "dial-needle" });
+  needle.style.left = `${(fraction * 100).toFixed(2)}%`;
+  const track = el("span", { class: "dial-track" }, needle);
+  track.style.setProperty("--ticks", String(tickCount));
   return el(
     "div",
     {
@@ -35,7 +41,7 @@ export function dialScale({ startMs, endMs, nowMs = Date.now(), label }) {
       "aria-label": `${label}, ${formatClock(startMs)} to ${formatClock(endMs)}. ${minutesLeft} minutes left.`,
     },
     el("span", { class: "dial-end" }, formatClock(startMs)),
-    el("span", { class: "dial-track", style: `--ticks:${tickCount}` }, el("span", { class: "dial-needle", style: `left:${(fraction * 100).toFixed(2)}%` })),
+    track,
     el("span", { class: "dial-end" }, formatClock(endMs)),
   );
 }
@@ -91,7 +97,7 @@ export function songRow(song, { showDate = false, todayKey = stationDateKey(Date
   );
 }
 
-/** Shapes an episode from the feed snapshot into what the player needs. */
+/** Shapes an episode from the station's feeds into what the player needs. */
 function playableEpisode(show, episode) {
   return {
     id: episode.audioUrl,
@@ -131,7 +137,7 @@ export function episodeRow(show, episode, { player, todayKey = stationDateKey(Da
       el("h3", { class: "episode-title" }, episode.title),
       el("p", { class: "episode-meta" }, [airedOn, formatDuration(episode.durationSeconds), episode.host && `with ${episode.host}`].filter(Boolean).join(", ")),
       episode.summary && el("p", { class: "episode-summary" }, episode.summary),
-      el("p", { class: "episode-links" }, outboundLink(episode.link, "Episode page on kcbx.org")),
+      el("p", { class: "episode-links" }, outboundLink(episode.link, "Episode page on kcbx.org", { "aria-label": `Episode page on kcbx.org: ${episode.title}` })),
     ),
   );
 }
@@ -194,7 +200,7 @@ export function airingRow(episode, { isOnAir = false, nowMs = Date.now(), onList
         { class: "airing-links" },
         isOnAir && onListen && el("button", { class: "text-button", type: "button", onclick: onListen }, "Listen live"),
         !isOnAir && el("span", { class: "airing-range" }, formatClockRange(episode.startMs, episode.endMs)),
-        episode.link && outboundLink(episode.link, "About the show"),
+        episode.link && outboundLink(episode.link, "About the show", { "aria-label": `About the show: ${episode.name}` }),
       ),
     ),
   );

@@ -1,5 +1,6 @@
 // A small element builder. Station data only ever reaches the page as text
 // nodes or checked attributes, never as markup.
+import { safeHttpUrl } from "./format.js";
 
 const SVG_NAMESPACE = "http://www.w3.org/2000/svg";
 
@@ -37,9 +38,15 @@ export function icon(iconName) {
   return svg;
 }
 
-/** A link that leaves this site. Opens in a new tab and says where it goes. */
+/**
+ * A link that leaves this site, opening in a new tab. Most of these addresses
+ * come from the station's feeds, so each is checked here, whatever checked it
+ * before: one that is not a plain web address is shown as text, not as a link.
+ */
 export function outboundLink(href, label, attributes = {}) {
-  return el("a", { href, target: "_blank", rel: "noopener", ...attributes }, label);
+  const address = safeHttpUrl(href);
+  if (!address) return el("span", {}, label);
+  return el("a", { href: address, target: "_blank", rel: "noopener", ...attributes }, label);
 }
 
 export function replaceChildren(parent, ...children) {

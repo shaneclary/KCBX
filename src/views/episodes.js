@@ -51,6 +51,7 @@ export function renderEpisodes(container, { player, loadFeeds, query }) {
     const show = chosenShow();
     replaceChildren(
       showAbout,
+      el("h2", { class: "show-heading" }, show ? show.title : "Newest from every show"),
       show && el("p", { class: "show-about-text" }, show.about),
       show?.link && el("p", { class: "aside-link" }, outboundLink(show.link, `Every ${show.title} episode at kcbx.org`)),
     );

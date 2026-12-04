@@ -31,9 +31,11 @@ export function startDock({ player, nowPlaying }) {
   document.querySelector("[data-open-menu]").addEventListener("click", () => menuSheet.showModal());
   for (const closer of document.querySelectorAll("[data-close-sheet]")) closer.addEventListener("click", () => closer.closest("dialog").close());
   for (const sheet of [playerSheet, menuSheet]) {
-    // A tap on the dimmed area outside the sheet closes it.
     sheet.addEventListener("click", (clickEvent) => {
-      if (clickEvent.target === sheet) sheet.close();
+      // A tap on the dimmed area outside the sheet closes it. So does a link to
+      // one of this site's pages: going to another page closes every sheet
+      // anyway, but a link to the page already showing would leave it open.
+      if (clickEvent.target === sheet || clickEvent.target.closest('a[href^="#/"]')) sheet.close();
     });
   }
 
@@ -155,7 +157,7 @@ export function startDock({ player, nowPlaying }) {
           current.song && el("p", { class: "sheet-show-name" }, current.program.name),
           dialScale({ startMs: current.program.startMs, endMs: current.program.endMs, label: current.program.name }),
           current.program.description && el("p", { class: "sheet-about" }, firstSentence(current.program.description, 220)),
-          current.program.link && el("p", {}, outboundLink(current.program.link, "About the show", { "data-focus-key": "show-link" })),
+          current.program.link && el("p", {}, outboundLink(current.program.link, "About the show", { "data-focus-key": "show-link", "aria-label": `About the show: ${current.program.name}` })),
         ),
       el("div", { class: "sheet-controls" }, bigToggle(state, "Listen live")),
       state.mode === "live" && state.message && el("p", { class: "sheet-message", role: "status" }, state.message),
@@ -212,7 +214,7 @@ export function startDock({ player, nowPlaying }) {
         "p",
         { class: "sheet-links" },
         el("button", { class: "button-link", type: "button", "data-focus-key": "live", onclick: () => player.playLive(state.channelKey) }, "Back to live radio"),
-        episode.link && outboundLink(episode.link, "Episode page on kcbx.org", { "data-focus-key": "episode-link" }),
+        episode.link && outboundLink(episode.link, "Episode page on kcbx.org", { "data-focus-key": "episode-link", "aria-label": `Episode page on kcbx.org: ${episode.title}` }),
       ),
     ];
   }
