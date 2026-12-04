@@ -1,0 +1,100 @@
+{
+  "currentlyPlayingSong": {
+    "title": "Don't Talk to Strangers",
+    "artist": [
+      "Kimmi Bitter"
+    ],
+    "soloists": [],
+    "album": "Bittersweet",
+    "label": "",
+    "catalogNumber": "",
+    "composer": "",
+    "conductor": [],
+    "duration": 271000,
+    "ensemble": [],
+    "instruments": [],
+    "artworkUrl": "",
+    "start": {
+      "utc": "2026-12-04T04:03:39Z",
+      "local": "2026-12-03T20:03:39-08:00",
+      "timezone": "America/Los_Angeles"
+    },
+    "end": {
+      "utc": "2026-12-04T04:08:10Z",
+      "local": "2026-12-03T20:08:10-08:00",
+      "timezone": "America/Los_Angeles"
+    }
+  },
+  "onNow": {
+    "programId": "992238bc-93a6-474e-90f3-7ed9cf2555ad",
+    "episodeId": "7c2529b4-89d4-508d-a230-54c9076f2ad0",
+    "programName": "Across the Tracks",
+    "program": {
+      "name": "Across the Tracks",
+      "programName": "Across the Tracks",
+      "format": "Country"
+    },
+    "startTime": "8:00 PM",
+    "endTime": "10:00 PM",
+    "programLink": "https://www.kcbx.org/show/across-the-tracks",
+    "programDescription": "You'll hear country -- whether honky-tonk or outlaw -- Western Swing, rockabilly, bluegrass and whatever category Wayne Hancock, Shooter Jennings and Jamey Johnson might fall in. Ameripolitan, maybe?",
+    "start": {
+      "utc": "2026-12-04T04:00:00Z",
+      "local": "2026-12-03T20:00:00-08:00",
+      "timezone": "America/Los_Angeles"
+    },
+    "end": {
+      "utc": "2026-12-04T06:00:00Z",
+      "local": "2026-12-03T22:00:00-08:00",
+      "timezone": "America/Los_Angeles"
+    }
+  },
+  "upNext": {
+    "programId": "d40a3526-561f-48b2-8ab0-ab1074228394",
+    "episodeId": "e93c5b39-5ccf-5129-8852-4135f48be45b",
+    "programName": "Jazz Liner Notes",
+    "program": {
+      "programName": "Jazz Liner Notes",
+      "format": "Jazz"
+    },
+    "startTime": "10:00 PM",
+    "endTime": "11:59 PM",
+    "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+    "programDescription": "Fred Friedman shares a wide variety of jazz from the '50s to the present, sprinkled with blues, R&B, pop and other styles.",
+    "start": {
+      "utc": "2026-12-04T06:00:00Z",
+      "local": "2026-12-03T22:00:00-08:00",
+      "timezone": "America/Los_Angeles"
+    },
+    "end": {
+      "utc": "2026-12-04T07:59:00Z",
+      "local": "2026-12-03T23:59:00-08:00",
+      "timezone": "America/Los_Angeles"
+    }
+  },
+  "upcoming": [
+    {
+      "programId": "d40a3526-561f-48b2-8ab0-ab1074228394",
+      "episodeId": "e93c5b39-5ccf-5129-8852-4135f48be45b",
+      "programName": "Jazz Liner Notes",
+      "program": {
+        "programName": "Jazz Liner Notes",
+        "format": "Jazz"
+      },
+      "startTime": "10:00 PM",
+      "endTime": "11:59 PM",
+      "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+      "programDescription": "Fred Friedman shares a wide variety of jazz from the '50s to the present, sprinkled with blues, R&B, pop and other styles.",
+      "start": {
+        "utc": "2026-12-04T06:00:00Z",
+        "local": "2026-12-03T22:00:00-08:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2026-12-04T07:59:00Z",
+        "local": "2026-12-03T23:59:00-08:00",
+        "timezone": "America/Los_Angeles"
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "note": "Compiled 3 Dec 2026 from the sources linked on each entry. Wording is this site's own. Entries marked approximate have no exact year in their source. KCBX should review before anyone treats this as the station's official history.",
+  "entries": [
+    {
+      "when": "1973",
+      "title": "Two Steves apply for a license",
+      "text": "Steve Urbani and Steve Burrell, who met at Foothill College's station KFJC, form a nonprofit and ask the FCC for a broadcast license. The answer takes about two years.",
+      "sources": [{ "label": "New Times, July 2025", "url": "https://www.newtimesslo.com/?p=3032" }]
+    },
+    {
+      "when": "July 27, 1975",
+      "title": "KCBX signs on",
+      "text": "The founders pay for the station themselves and build it from used tube equipment. The studio is upstairs in the Warden Building on Higuera Street, the one downtown calls the Tower Building. The transmitter goes in a corner of the KSBY television building on Cuesta Peak, and it is still there.",
+      "sources": [
+        { "label": "New Times, July 2025", "url": "https://www.newtimesslo.com/?p=3032" },
+        { "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/KCBX" }
+      ]
+    },
+    {
+      "when": "Late 1970s",
+      "approximate": true,
+      "title": "Joining the network",
+      "text": "A grant from the Corporation for Public Broadcasting pays for better equipment, and KCBX becomes an NPR station. Over the years its power grows from 38 watts to more than 5,000.",
+      "sources": [{ "label": "New Times, July 2025", "url": "https://www.newtimesslo.com/?p=3032" }]
+    },
+    {
+      "when": "April 1980",
+      "title": "Frank Lanzone arrives",
+      "text": "Frank Lanzone leaves KCSM in the Bay Area to manage KCBX, by then in its second home on Chorro Street. He stays for 45 years.",
+      "sources": [
+        { "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" },
+        { "label": "New Times, July 2025", "url": "https://www.newtimesslo.com/?p=3032" }
+      ]
+    },
+    {
+      "when": "Early 1980s",
+      "approximate": true,
+      "title": "Paying its own way",
+      "text": "With federal support under threat, the station leans on the people who listen: pledge drives, big band concerts, an auction in Mission Plaza, an art auction and a wine tasting.",
+      "sources": [{ "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" }]
+    },
+    {
+      "when": "1985",
+      "title": "The wine tasting becomes the Wine Classic",
+      "text": "That wine tasting grows into the Central Coast Wine Classic, which runs until 2003.",
+      "sources": [{ "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" }]
+    },
+    {
+      "when": "1989",
+      "title": "The first Live Oak",
+      "text": "The Live Oak Folk Festival is held for the first time, at Biddle Park in Arroyo Grande. As the Live Oak Music Festival it is still the station's annual fundraiser.",
+      "sources": [{ "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" }]
+    },
+    {
+      "when": "January 21, 2001",
+      "title": "Up the Salinas Valley",
+      "text": "KNBX signs on at 91.7 from San Ardo, carrying KCBX to Paso Robles and north toward Salinas.",
+      "sources": [{ "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/KCBX" }]
+    },
+    {
+      "when": "April 1, 2003",
+      "title": "Santa Barbara",
+      "text": "KSBX begins repeating KCBX at 89.5 in Santa Barbara.",
+      "sources": [{ "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/KCBX" }]
+    },
+    {
+      "when": "2012",
+      "title": "The supervisors leave the air",
+      "text": "Since the 1970s KCBX had carried San Luis Obispo County Board of Supervisors meetings live. The broadcasts end once residents can stream the meetings online.",
+      "sources": [{ "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/KCBX" }]
+    },
+    {
+      "when": "June 2013",
+      "title": "Every song, written down",
+      "text": "The station's digital playlist log begins. Every song logged since can be looked up on this site, by day or by artist.",
+      "internalLink": { "label": "Open the log at its first month", "href": "#/songs?date=2013-06-12" },
+      "sources": []
+    },
+    {
+      "when": "2014",
+      "title": "A newsroom of its own",
+      "text": "KCBX sets up a newsroom for local reporting.",
+      "sources": [{ "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" }]
+    },
+    {
+      "when": "December 31, 2022",
+      "title": "Santa Barbara goes quiet",
+      "text": "KSBX leaves the air; the station cites growing atmospheric interference with the signal. News coverage of Santa Barbara County continues.",
+      "sources": [{ "label": "Wikipedia", "url": "https://en.wikipedia.org/wiki/KCBX" }]
+    },
+    {
+      "when": "August 11, 2023",
+      "title": "Steve Burrell",
+      "text": "Co-founder Steve Burrell dies at 80.",
+      "sources": [{ "label": "New Times, July 2025", "url": "https://www.newtimesslo.com/?p=3032" }]
+    },
+    {
+      "when": "July 26, 2025",
+      "title": "Fifty years",
+      "text": "KCBX marks its 50th at the Octagon Barn: a free afternoon of music, food and trivia, a ceremony for the founders and volunteers, and an evening concert by Damon Castillo & Friends.",
+      "listen": {
+        "title": "KCBX 50th Anniversary Special",
+        "showTitle": "Issues & Ideas",
+        "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/09/issues-ideas-09.22.2025.mp3",
+        "durationSeconds": 3387,
+        "link": "https://www.kcbx.org/podcast/issues-ideas/2025-09-26/kcbx-50th-anniversary-special"
+      },
+      "sources": [
+        { "label": "New Times, July 2025", "url": "https://www.newtimesslo.com/?p=3032" },
+        { "label": "SLO Chamber", "url": "https://slochamber.org/?p=115393" }
+      ]
+    },
+    {
+      "when": "2025 to 2026",
+      "title": "Federal funding ends",
+      "text": "Federal funding for public media ends, and the Corporation for Public Broadcasting closes.",
+      "sources": [{ "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" }]
+    },
+    {
+      "when": "February 2026",
+      "title": "A new general manager",
+      "text": "Chris McBride becomes president and general manager. Frank Lanzone retires after 45 years.",
+      "sources": [{ "label": "KCBX, February 2026", "url": "https://www.kcbx.org/kcbx-stories/2026-02-02/lanzone-announces-retirement" }]
+    },
+    {
+      "when": "Late summer 2026",
+      "title": "Frank Lanzone and Hank Hadley",
+      "text": "Frank Lanzone and Hank Hadley, the station's operations manager and its local voice on All Things Considered, die at the end of the summer. KCBX remembers them both on the air.",
+      "listen": {
+        "title": "Remembering Hank Hadley and Frank Lanzone",
+        "showTitle": "Issues & Ideas",
+        "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/10-05-026-issues-and-ideas-show-30-v1.mp3",
+        "durationSeconds": 3540,
+        "link": "https://www.kcbx.org/podcast/issues-ideas/2026-10-06/hank-hadley-frank-lanzone"
+      },
+      "sources": [{ "label": "KCBX, October 2026", "url": "https://www.kcbx.org/podcast/issues-ideas/2026-10-06/hank-hadley-frank-lanzone" }]
+    }
+  ]
+}

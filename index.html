@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" data-sky="day" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>KCBX 90.1 FM, on the air (listener-made concept)</title>
+    <meta
+      name="description"
+      content="Hear KCBX live, see what is playing, look up any song since 2013, and catch up on local shows. A listener-made concept for Central Coast Public Radio; the official site is kcbx.org."
+    />
+    <meta name="theme-color" content="#86bfe8" />
+    <script>
+      // First paint only: a rough guess at day or night at the station, so the page
+      // does not flash the wrong colours while the real sky (src/sky.js) loads.
+      (function () {
+        var hour = Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", hour: "numeric", hourCycle: "h23" }).format(new Date()));
+        if (hour < 6 || hour >= 18) {
+          document.documentElement.dataset.sky = "night";
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <meta property="og:title" content="KCBX 90.1 FM, on the air (listener-made concept)" />
+    <meta property="og:description" content="Live radio, the full schedule, every song since 2013 and local shows on demand." />
+    <meta property="og:type" content="website" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="KCBX" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://cadence.nprstations.org" crossorigin />
+    <link rel="preload" href="fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="modulepreload" href="src/app.js" />
+    <link rel="modulepreload" href="src/sky.js" />
+    <link rel="modulepreload" href="src/sun.js" />
+    <link rel="modulepreload" href="src/time.js" />
+    <link rel="modulepreload" href="src/views/home.js" />
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z" /></symbol>
+      <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M6.5 4h3A1.5 1.5 0 0 1 11 5.5v13A1.5 1.5 0 0 1 9.5 20h-3A1.5 1.5 0 0 1 5 18.5v-13A1.5 1.5 0 0 1 6.5 4Zm8 0h3A1.5 1.5 0 0 1 19 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-13A1.5 1.5 0 0 1 14.5 4Z" /></symbol>
+      <symbol id="icon-back" viewBox="0 0 24 24"><path d="M12 5V2.2a.6.6 0 0 0-1-.45L6.6 5.6a.6.6 0 0 0 0 .9L11 10.3a.6.6 0 0 0 1-.45V7a6 6 0 1 1-6 6 1 1 0 1 0-2 0 8 8 0 1 0 8-8Z" /></symbol>
+      <symbol id="icon-forward" viewBox="0 0 24 24"><path d="M12 5V2.2a.6.6 0 0 1 1-.45l4.4 3.85a.6.6 0 0 1 0 .9L13 10.3a.6.6 0 0 1-1-.45V7a6 6 0 1 0 6 6 1 1 0 1 1 2 0 8 8 0 1 1-8-8Z" /></symbol>
+      <symbol id="icon-up" viewBox="0 0 24 24"><path d="M5.3 14.7a1 1 0 0 0 1.4 0L12 9.4l5.3 5.3a1 1 0 0 0 1.4-1.4l-6-6a1 1 0 0 0-1.4 0l-6 6a1 1 0 0 0 0 1.4Z" /></symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="M5.3 9.3a1 1 0 0 1 1.4 0L12 14.6l5.3-5.3a1 1 0 1 1 1.4 1.4l-6 6a1 1 0 0 1-1.4 0l-6-6a1 1 0 0 1 0-1.4Z" /></symbol>
+      <symbol id="icon-left" viewBox="0 0 24 24"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 0 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0Z" /></symbol>
+      <symbol id="icon-right" viewBox="0 0 24 24"><path d="M9.3 5.3a1 1 0 0 0 0 1.4l5.3 5.3-5.3 5.3a1 1 0 1 0 1.4 1.4l6-6a1 1 0 0 0 0-1.4l-6-6a1 1 0 0 0-1.4 0Z" /></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6.5a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Zm0 5.5a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1Zm1 4.5a1 1 0 1 0 0 2h14a1 1 0 1 0 0-2H5Z" /></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="M6.3 6.3a1 1 0 0 1 1.4 0l4.3 4.3 4.3-4.3a1 1 0 1 1 1.4 1.4L13.4 12l4.3 4.3a1 1 0 0 1-1.4 1.4L12 13.4l-4.3 4.3a1 1 0 0 1-1.4-1.4l4.3-4.3-4.3-4.3a1 1 0 0 1 0-1.4Z" /></symbol>
+      <symbol id="icon-search" viewBox="0 0 24 24"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.05l4.25 4.24a1 1 0 0 1-1.42 1.42l-4.24-4.25A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z" /></symbol>
+    </svg>
+
+    <a class="skip-link" href="#view">Skip to content</a>
+
+    <header class="topbar">
+      <a class="wordmark" href="#/" aria-label="KCBX 90.1, on the air">
+        <span class="wordmark-call">KCBX</span>
+        <span class="wordmark-dial">90.1</span>
+      </a>
+      <a class="concept-tag" href="#/about" title="What this site is">Listener-made concept</a>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#/" data-route="/">On air</a>
+        <a href="#/schedule" data-route="/schedule">Schedule</a>
+        <a href="#/songs" data-route="/songs">Songs</a>
+        <a href="#/episodes" data-route="/episodes">Episodes</a>
+        <a href="#/community" data-route="/community">Community</a>
+        <a href="#/history" data-route="/history">Since 1975</a>
+      </nav>
+      <a class="donate-link" href="https://www.kcbx.org/pledge-your-support" target="_blank" rel="noopener">Donate</a>
+      <button class="icon-button menu-button" type="button" aria-label="Open menu" aria-haspopup="dialog" data-open-menu>
+        <svg aria-hidden="true"><use href="#icon-menu" /></svg>
+      </button>
+    </header>
+
+    <main id="view" tabindex="-1">
+      <noscript>
+        <div class="page">
+          <h1>KCBX 90.1 FM</h1>
+          <p>
+            This page needs JavaScript to show what is on the air. You can still
+            <a href="https://kcbx-ice.streamguys1.com/kcbx-hi.mp3">open the live stream</a> or visit
+            <a href="https://www.kcbx.org/">kcbx.org</a>.
+          </p>
+        </div>
+      </noscript>
+    </main>
+
+    <div class="deck">
+      <section class="dock" aria-label="Player">
+        <button class="dock-toggle" type="button" data-toggle-play aria-label="Listen live">
+          <svg class="when-paused" aria-hidden="true"><use href="#icon-play" /></svg>
+          <svg class="when-playing" aria-hidden="true"><use href="#icon-pause" /></svg>
+          <span class="dock-spinner" aria-hidden="true"></span>
+        </button>
+        <button class="dock-info" type="button" data-open-player aria-haspopup="dialog">
+          <span class="dock-kicker" data-dock-kicker>KCBX 90.1 FM</span>
+          <span class="dock-title" data-dock-title>Tap play to listen live</span>
+          <span class="dock-subtitle" data-dock-subtitle></span>
+        </button>
+        <button class="icon-button dock-expand" type="button" data-open-player aria-label="Open player" aria-haspopup="dialog">
+          <svg aria-hidden="true"><use href="#icon-up" /></svg>
+        </button>
+        <div class="dock-progress" data-dock-progress hidden><span></span></div>
+      </section>
+
+      <nav class="presets" aria-label="Sections">
+        <a href="#/" data-route="/">On air</a>
+        <a href="#/schedule" data-route="/schedule">Schedule</a>
+        <a href="#/songs" data-route="/songs">Songs</a>
+        <a href="#/episodes" data-route="/episodes">Episodes</a>
+        <a href="#/community" data-route="/community">Community</a>
+      </nav>
+    </div>
+
+    <dialog class="sheet player-sheet" data-player-sheet aria-label="Player">
+      <div class="sheet-inner" data-player-sheet-body></div>
+    </dialog>
+
+    <dialog class="sheet menu-sheet" data-menu-sheet aria-label="Menu">
+      <div class="sheet-inner">
+        <div class="sheet-head">
+          <h2>KCBX 90.1</h2>
+          <button class="icon-button" type="button" data-close-sheet aria-label="Close menu">
+            <svg aria-hidden="true"><use href="#icon-close" /></svg>
+          </button>
+        </div>
+        <nav class="menu-list" aria-label="All sections">
+          <a href="#/">On air</a>
+          <a href="#/schedule">Schedule</a>
+          <a href="#/songs">Songs, back to 2013</a>
+          <a href="#/episodes">Local shows, on demand</a>
+          <a href="#/community">Community</a>
+          <a href="#/history">On the air since 1975</a>
+          <a href="#/listen">Ways to listen</a>
+          <a href="#/about">About this concept</a>
+          <a href="https://www.kcbx.org/pledge-your-support" target="_blank" rel="noopener">Donate at kcbx.org</a>
+        </nav>
+      </div>
+    </dialog>
+
+    <p class="visually-hidden" role="status" aria-live="polite" data-announcer></p>
+    <audio data-audio preload="none"></audio>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>

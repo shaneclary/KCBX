@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Central Coast Voices</title>
+        <description><![CDATA[Conversations with people who make the Central Coast work.]]></description>
+        <language>en</language>
+        <link>https://www.kcbx.org/podcast/central-coast-voices</link>
+        <itunes:owner>
+            <itunes:email>station@example.org</itunes:email>
+            <itunes:name>KCBX </itunes:name>
+        </itunes:owner>
+        <atom:link rel="self" type="application/rss+xml" href="https://www.kcbx.org/podcast/central-coast-voices/rss.xml" />
+        <item>
+    <title>How the Central Coast Prepares for Emergencies</title>
+    <enclosure url="https://cpa.ds.npr.org/s27/audio/2026/11/ccv-11-12-26.mp3" length="53047767" type="audio/mpeg"/>
+    <description><![CDATA[<p>Host Kris Kington-Barker speaks with guests about wildfire &amp; flood readiness.</p><p>Air date 11-12-2026</p>]]></description>
+    <pubDate>Thu, 12 Nov 2026 13:00:00 -0800</pubDate>
+    <link>https://www.kcbx.org/podcast/central-coast-voices/2026-11-12/how-the-central-coast-prepares-for-emergencies</link>
+    <guid isPermaLink="false">000001a1-0000-0000-0000-000000000001</guid>
+    <author>host@example.org (Kris Kington-Barker)</author>
+    <itunes:author>Kris Kington-Barker</itunes:author>
+    <itunes:duration>3535</itunes:duration>
+</item>
+        <item>
+    <title>Infinite Music &#8211; music education for community youth</title>
+    <enclosure url="https://cpa.ds.npr.org/s27/audio/2026/07/ccv-07-09-26.mp3" length="52000000" type="audio/mpeg"/>
+    <description>A non-profit supporting musical education. It&apos;s &quot;free&quot; for families.</description>
+    <pubDate>Thu, 09 Jul 2026 14:29:47 -0700</pubDate>
+    <link>https://www.kcbx.org/podcast/central-coast-voices/2026-07-09/infinite-music</link>
+    <guid isPermaLink="false">000001a1-0000-0000-0000-000000000002</guid>
+    <author>Kris Kington-Barker</author>
+    <itunes:duration>58:55</itunes:duration>
+</item>
+        <item>
+    <title>Episode with no audio is skipped</title>
+    <description>No enclosure on this one.</description>
+    <pubDate>Thu, 02 Jul 2026 14:29:47 -0700</pubDate>
+    <link>https://www.kcbx.org/podcast/central-coast-voices/2026-07-02/no-audio</link>
+</item>
+  </channel>
+</rss>

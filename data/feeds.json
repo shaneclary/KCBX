@@ -1,0 +1,1594 @@
+{
+  "about": "Snapshot of public kcbx.org feeds, written by scripts/sync-feeds.mjs. Do not edit by hand.",
+  "syncedAt": "2026-12-04T04:54:21.887Z",
+  "news": [
+    {
+      "title": "New e-bike crash data could help with safety plans",
+      "link": "https://www.kcbx.org/government-and-politics/2026-12-03/new-e-bike-crash-data-could-help-with-safety-plans",
+      "publishedAt": "2026-12-04T01:59:57.000Z",
+      "summary": "Initial data for e-bike collisions in SLO County is from January to August of this year.",
+      "reporter": "Myriam-Fernanda Alcala"
+    },
+    {
+      "title": "SLO County voters used drop boxes ‘more than any other election’",
+      "link": "https://www.kcbx.org/government-and-politics/2026-12-03/slo-county-voters-used-drop-boxes-more-than-any-other-election",
+      "publishedAt": "2026-12-04T01:19:02.000Z",
+      "summary": "“Every single day that we were checking drop boxes, there were ballots — lots of ballots,” Clerk-Recorder Elaina Cano said.",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "Central Coast farms cope with flooded fields",
+      "link": "https://www.kcbx.org/flood-watch/2026-12-02/central-coast-farms-cope-with-flooded-fields",
+      "publishedAt": "2026-12-03T00:13:48.000Z",
+      "summary": "Recent storms and flooding have left some local farms drenched. All that water can be a curse, or a blessing.",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "New model predicts where landslide debris could fall",
+      "link": "https://www.kcbx.org/health-science-and-technology/2026-12-02/new-model-predicts-where-landslide-debris-could-fall",
+      "publishedAt": "2026-12-03T00:11:43.000Z",
+      "summary": "The new model measuring landslide risk could help communities prepare for natural disasters and the effects of climate change.",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "Man rescued during storm in San Luis Obispo",
+      "link": "https://www.kcbx.org/flood-watch/2026-12-01/man-rescued-during-storm-in-san-luis-obispo",
+      "publishedAt": "2026-12-02T01:42:35.000Z",
+      "summary": "Greg Baranek, a captain for San Luis Obispo County Fire, said the area near San Luis Bay Drive is “notorious” for flooding.",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "Food pantry gets ready to unveil new, larger location",
+      "link": "https://www.kcbx.org/infrastructure-housing-and-development/2026-11-27/food-pantry-gets-ready-to-unveil-new-larger-location",
+      "publishedAt": "2026-11-27T21:00:05.000Z",
+      "summary": "ALF Food Pantry president Tim Eckles said they’ve experienced a surge in new clients over the last several years.",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "This week’s king tide could be a glimpse into our coastal future",
+      "link": "https://www.kcbx.org/environment-and-energy/2026-11-25/this-weeks-king-tide-could-be-a-glimpse-into-our-coastal-future",
+      "publishedAt": "2026-11-26T02:46:00.000Z",
+      "summary": "Cal Poly professor Stefan Talke said the high tide and powerful waves were “something of a preview of what climate change and sea level rise will be like in 20 or 40 years.”",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "Port officials around SLO say high tides caused minimal damage so far",
+      "link": "https://www.kcbx.org/flood-watch/2026-11-25/port-officials-around-slo-say-high-tides-caused-minimal-damage-so-far",
+      "publishedAt": "2026-11-26T02:44:02.000Z",
+      "summary": "A break between king tides and high swells may have saved the ports from greater impact.",
+      "reporter": "Myriam-Fernanda Alcala"
+    },
+    {
+      "title": "Astronomical cycles are exacerbating this week’s king tides",
+      "link": "https://www.kcbx.org/flood-watch/2026-11-25/astronomical-cycles-are-exacerbating-this-weeks-king-tides",
+      "publishedAt": "2026-11-25T15:48:38.000Z",
+      "summary": "King tides could cause coastal flooding across California this week, and two natural cycles are contributing to higher-than-normal water levels, according to a professor at Cal Poly.",
+      "reporter": "Kendra Hanna"
+    },
+    {
+      "title": "High tides force SLO Food Bank’s 5K to change plans",
+      "link": "https://www.kcbx.org/flood-watch/2026-11-25/high-tides-force-slo-food-banks-5k-to-change-plans",
+      "publishedAt": "2026-11-25T15:43:03.000Z",
+      "summary": "The change of plan encourages people to run the five kilometer race on their own time, wherever they are.",
+      "reporter": "Myriam-Fernanda Alcala"
+    }
+  ],
+  "shows": [
+    {
+      "slug": "kcbx-news",
+      "title": "KCBX News Podcast",
+      "shortTitle": "KCBX News",
+      "link": "https://www.kcbx.org/podcast/kcbx-news",
+      "about": "The award-winning KCBX Newsroom works to bring you local stories that represent our Central Coast listeners and supporters.",
+      "episodes": [
+        {
+          "title": "New e-bike crash data could help with safety plans",
+          "link": "https://www.kcbx.org/government-and-politics/2026-12-03/new-e-bike-crash-data-could-help-with-safety-plans",
+          "publishedAt": "2026-12-04T01:59:10.000Z",
+          "durationSeconds": 69,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/ebikestory-mixdown.mp3",
+          "summary": "Initial data for e-bike collisions in SLO County is from January to August of this year.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "Seabirds across the Central Coast are feeling the effects of winter storms",
+          "link": "https://www.kcbx.org/environment-and-energy/2026-12-04/seabirds-across-the-central-coast-are-feeling-the-effects-of-winter-storms",
+          "publishedAt": "2026-12-04T01:21:16.000Z",
+          "durationSeconds": 104,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/seabirdcarestory-mixdown.mp3",
+          "summary": "A Morro Bay wildlife rescue center has taken in 64 birds in November, high intake numbers have continued.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "SLO County voters used drop boxes ‘more than any other election’",
+          "link": "https://www.kcbx.org/government-and-politics/2026-12-03/slo-county-voters-used-drop-boxes-more-than-any-other-election",
+          "publishedAt": "2026-12-04T01:18:45.000Z",
+          "durationSeconds": 61,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/vote-cert-s-podcast.mp3",
+          "summary": "“Every single day that we were checking drop boxes, there were ballots — lots of ballots,” Clerk-Recorder Elaina Cano said.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "Central Coast farms cope with flooded fields",
+          "link": "https://www.kcbx.org/flood-watch/2026-12-02/central-coast-farms-cope-with-flooded-fields",
+          "publishedAt": "2026-12-03T00:13:38.000Z",
+          "durationSeconds": 86,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/farm-flood-ss-podcast.mp3",
+          "summary": "Recent storms and flooding have left some local farms drenched. All that water can be a curse, or a blessing.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "New model predicts where landslide debris could fall",
+          "link": "https://www.kcbx.org/health-science-and-technology/2026-12-02/new-model-predicts-where-landslide-debris-could-fall",
+          "publishedAt": "2026-12-03T00:11:27.000Z",
+          "durationSeconds": 64,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/landslide-s-podcast.mp3",
+          "summary": "The new model measuring landslide risk could help communities prepare for natural disasters and the effects of climate change.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "Man rescued during storm in San Luis Obispo",
+          "link": "https://www.kcbx.org/flood-watch/2026-12-01/man-rescued-during-storm-in-san-luis-obispo",
+          "publishedAt": "2026-12-02T01:42:23.000Z",
+          "durationSeconds": 59,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/dec-1-storm-s-podcast.mp3",
+          "summary": "Greg Baranek, a captain for San Luis Obispo County Fire, said the area near San Luis Bay Drive is “notorious” for flooding.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "Food pantry gets ready to unveil new, larger location",
+          "link": "https://www.kcbx.org/infrastructure-housing-and-development/2026-11-27/food-pantry-gets-ready-to-unveil-new-larger-location",
+          "publishedAt": "2026-11-27T20:59:35.000Z",
+          "durationSeconds": 102,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/new-alf-ss-podcast.mp3",
+          "summary": "ALF Food Pantry president Tim Eckles said they’ve experienced a surge in new clients over the last several years.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "This week’s king tide could be a glimpse into our coastal future",
+          "link": "https://www.kcbx.org/environment-and-energy/2026-11-25/this-weeks-king-tide-could-be-a-glimpse-into-our-coastal-future",
+          "publishedAt": "2026-11-26T02:45:45.000Z",
+          "durationSeconds": 79,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/high-tide-ss-podcast.mp3",
+          "summary": "Cal Poly professor Stefan Talke said the high tide and powerful waves were “something of a preview of what climate change and sea level rise will be like in 20 or 40 years.”",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "Port officials around SLO say high tides caused minimal damage so far",
+          "link": "https://www.kcbx.org/flood-watch/2026-11-25/port-officials-around-slo-say-high-tides-caused-minimal-damage-so-far",
+          "publishedAt": "2026-11-26T02:43:49.000Z",
+          "durationSeconds": 87,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/story-harborroundup-mixdown.mp3",
+          "summary": "A break between king tides and high swells may have saved the ports from greater impact.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "Astronomical cycles are exacerbating this week’s king tides",
+          "link": "https://www.kcbx.org/flood-watch/2026-11-25/astronomical-cycles-are-exacerbating-this-weeks-king-tides",
+          "publishedAt": "2026-11-25T15:48:18.000Z",
+          "durationSeconds": 88,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/moon-tides-ss-podcast.mp3",
+          "summary": "King tides could cause coastal flooding across California this week, and two natural cycles are contributing to higher-than-normal water levels, according to a professor at Cal Poly.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "High tides force SLO Food Bank’s 5K to change plans",
+          "link": "https://www.kcbx.org/flood-watch/2026-11-25/high-tides-force-slo-food-banks-5k-to-change-plans",
+          "publishedAt": "2026-11-25T15:42:50.000Z",
+          "durationSeconds": 77,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/turkeytrotstory-mixdown.mp3",
+          "summary": "The change of plan encourages people to run the five kilometer race on their own time, wherever they are.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "After flooding, SLO confirms local emergency",
+          "link": "https://www.kcbx.org/flood-watch/2026-11-23/after-flooding-slo-confirms-local-emergency",
+          "publishedAt": "2026-11-23T17:26:07.000Z",
+          "durationSeconds": 59,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/emergency-s-podcast.mp3",
+          "summary": "The San Luis Obispo City Council confirmed a local emergency proclamation late last week, after a storm flooded homes and shut down multiple roads.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "Highway 1 reopens in Big Sur, though risks remain",
+          "link": "https://www.kcbx.org/flood-watch/2026-11-21/highway-1-reopens-in-big-sur-though-risks-remain",
+          "publishedAt": "2026-11-21T17:54:08.000Z",
+          "durationSeconds": 62,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/story-big-sur-mixdown.mp3",
+          "summary": "Forecasted rainfall may cause more closures for the recently re-opened highway.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "Body of missing teen found in San Luis Obispo after 21-hour search",
+          "link": "https://www.kcbx.org/trending-news-stories/2026-11-20/body-of-missing-teen-found-in-san-luis-obispo-after-21-hour-search",
+          "publishedAt": "2026-11-20T13:22:08.000Z",
+          "durationSeconds": 64,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/lost-teen-s-podcast.mp3",
+          "summary": "After an overnight search through heavy rain and a flash flood warning, the body of 16-year-old David Bennett was found around noon on Thursday in San Luis Obispo.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "Cesar E. Chavez Drive in Santa Maria has a new name",
+          "link": "https://www.kcbx.org/government-and-politics/2026-11-19/cesar-e-chavez-drive-in-santa-maria-has-a-new-name",
+          "publishedAt": "2026-11-20T01:16:24.000Z",
+          "durationSeconds": 68,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/namechange-story-mixdown.mp3",
+          "summary": "City Council approved Ontiveros Drive while some community members opposed the change.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "Buggy business plummets after Oceano Dunes restrictions",
+          "link": "https://www.kcbx.org/business-and-economy/2026-11-19/buggy-business-plummets-after-oceano-dunes-restrictions",
+          "publishedAt": "2026-11-20T01:08:07.000Z",
+          "durationSeconds": 93,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/oceanoclosures-story-mixdown.mp3",
+          "summary": "The park’s camping and vehicle closures continue until Friday.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "San Luis Obispo council hears law on swimming in drinking water",
+          "link": "https://www.kcbx.org/government-and-politics/2026-11-18/san-luis-obispo-council-hears-law-on-swimming-in-drinking-water",
+          "publishedAt": "2026-11-19T02:22:19.000Z",
+          "durationSeconds": 103,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/salinasres-spotedit-mixdown.mp3",
+          "summary": "Bodily-contact recreational use may be permitted at Santa Margarita Lake, councilmember Jan Marx appointed to follow progress.",
+          "host": "Myriam-Fernanda Alcala"
+        },
+        {
+          "title": "DHS won’t use former Cal Poly ship for deportations",
+          "link": "https://www.kcbx.org/immigration/2026-11-18/dhs-wont-use-former-cal-poly-ship-for-deportations",
+          "publishedAt": "2026-11-19T00:04:53.000Z",
+          "durationSeconds": 61,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/boat-dhs-s-podcast.mp3",
+          "summary": "The New York Times reported last month that the administration was considering using the Golden Bear to deport migrants to South and Central America.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "UC Davis report looks at potential for flood damage in SLO County",
+          "link": "https://www.kcbx.org/environment-and-energy/2026-11-17/uc-davis-report-looks-at-potential-for-flood-damage-in-slo-county",
+          "publishedAt": "2026-11-18T01:24:14.000Z",
+          "durationSeconds": 78,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/uc-davis-ss-podcast.mp3",
+          "summary": "A record breaking El Niño event this year means there’s a higher risk of storms this winter, but on top of that, climate change has led to higher sea levels.",
+          "host": "Kendra Hanna"
+        },
+        {
+          "title": "UCSB wants to save its lagoon from this year’s Super El Niño",
+          "link": "https://www.kcbx.org/education/2026-11-17/ucsb-wants-to-save-its-lagoon-from-this-years-super-el-nino",
+          "publishedAt": "2026-11-18T01:21:58.000Z",
+          "durationSeconds": 56,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/ucsb-berm-v-podcast.mp3",
+          "summary": "A record-breaking El Niño event has triggered preparations across the Central Coast, and UC Santa Barbara is rushing to protect a water source that supplies marine laboratories.",
+          "host": "Kendra Hanna"
+        }
+      ]
+    },
+    {
+      "slug": "issues-ideas",
+      "title": "Issues & Ideas",
+      "shortTitle": "Issues & Ideas",
+      "link": "https://www.kcbx.org/podcast/issues-ideas",
+      "about": "\"Issues and Ideas\" is a weekly magazine program exploring news, arts, and culture in California and on the Central Coast.",
+      "episodes": [
+        {
+          "title": "Remembering Hank Hadley and Frank Lanzone",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-10-06/hank-hadley-frank-lanzone",
+          "publishedAt": "2026-10-06T23:50:58.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/10-05-026-issues-and-ideas-show-30-v1.mp3",
+          "summary": "This week, KCBX presents a special program honoring and remembering two of our own who passed away at the end of the summer: former General Manager Frank Lanzone and Operations Manager Hank Hadley.",
+          "host": "Monica Lopez"
+        },
+        {
+          "title": "SLO City Council Candidate Forum",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-10-02/slo-city-council-candidate-forum",
+          "publishedAt": "2026-09-28T17:43:00.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/09-28-026-issues-and-ideas-show-29-v2.mp3",
+          "summary": "This week, KCBX News presents a pre-election forum with three candidates running for San Luis Obispo City Council: Brett Cross, Emily Francis, and Michelle Shoresman.",
+          "host": "Monica Lopez"
+        },
+        {
+          "title": "Is California overdue for the next ‘Big One’?",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-08-17/is-california-overdue-for-the-next-big-one",
+          "publishedAt": "2026-08-18T00:21:07.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/issues-ideas-show-23-08172026-final-01.mp3",
+          "summary": "Referred to as the “Big One,” the 1906 earthquake left an indelible mark in the minds of Californians and has left many wondering about the next one. Vicki Gonzalez of CapRadio's Insight speaks with UC Davis Geology Professor Mike Oskin about his research on earthquakes. Then KCBX’s Gabriela…",
+          "host": "Gabriela Fernandez, Tom Wilmer"
+        },
+        {
+          "title": "The Costs of Offshore Drilling in California",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-08-17/the-costs-of-offshore-drilling-in-california",
+          "publishedAt": "2026-08-10T23:20:00.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/issues-ideas-show-22-08102026.mp3",
+          "summary": "The restart of offshore oil production along the Central Coast has sparked a growing legal and political battle over whose authority it is to regulate the project. KCBX’s Gabriela Fernandez spoke with UC Santa Barbara political science professor Paasha Mahdavi about his research on the matter. Then…",
+          "host": "Gabriela Fernandez, Mira Advani Honeycutt"
+        },
+        {
+          "title": "Water and Power on the Central Coast",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-08-07/water-and-power-on-the-central-coast",
+          "publishedAt": "2026-08-07T19:34:40.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/issues-ideas-show-19-07202026-final-web-post.mp3",
+          "summary": "Communities like SLO County are studying the feasibility of desalination given ongoing climate impacts. Dr. David Jassby a UCLA civil and environmental engineering professor discusses the potential of desalination. Then, State Senator John Laird talks about a bill that would bring back local…",
+          "host": "Kendra Hanna, Monica Lopez"
+        },
+        {
+          "title": "From competing to campus: Chef Arthur Dulin brings his award winning culinary talent to Cal Poly",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-07-31/from-competing-to-campus-chef-arthur-dulin-brings-his-award-winning-culinary-talent-to-cal-poly",
+          "publishedAt": "2026-08-01T00:44:28.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/issues-ideas-show-19-07202026-final-web-post.mp3",
+          "summary": "Cal Poly Dining Services Chef Arthur Dulin talks about his recent award and going for gold at next year's National Association of College & University Food Services Challenge. From bagels to cookies, San Luis Obispo baker Michael Milch talks about baking the foods he loves– gluten free. And John…",
+          "host": "Monica Lopez, Fr. Ian Delinger, Gianna Patchen"
+        },
+        {
+          "title": "Teddy’s Juke Joint, a legendary home for the blues and community",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-07-23/teddys-juke-joint-a-legendary-home-for-the-blues-and-community",
+          "publishedAt": "2026-07-23T23:34:55.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/issues-ideas-show-19-07202026-final-web-post.mp3",
+          "summary": "We hear about one of the last standing Juke Joints in the country, Teddy’s Juke Joint near Baton Rouge, Louisiana. We revisit two interviews, one from BookWaves producer Brian Reynolds with award winning author Susan Straight on her latest book Sacrament. Then RaiseUp Radio producer Julie Lynem…",
+          "host": "Tom Wilmer, Brian Reynolds, Julie Lynem"
+        },
+        {
+          "title": "Festival Mozaic's SLO Music and Arts Festival kicks off",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-07-15/festival-mozaics-slo-music-and-arts-festival-kicks-off",
+          "publishedAt": "2026-07-15T19:36:32.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/issues-ideas-show-18-07132026-final.mp3",
+          "summary": "El Niño is poised to impact the climate globally and potentially along the Central Coast. The San Luis Obispo Music and Arts Festival by Festival Mozaic is set to return this week. And, the Santa Barbara News-Press is back! We’ll hear how the paper has been rebuilding its newsroom.",
+          "host": "Kendra Hanna, Monica Lopez, Marisa Waddell"
+        },
+        {
+          "title": "SLO’s Citywide Single Vote: How did we get here?",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-07-06/slos-citywide-single-vote-how-did-we-get-here",
+          "publishedAt": "2026-06-01T21:00:00.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/issues-ideas-show-12-06012026-final.wav",
+          "summary": "San Luis Obispo is changing the way it elects city council members. A whitepaper out of UCSB argues PG&E is overcharging ratepayers. We wrap up with winemakers from Turley Cellars and Radial Estate.",
+          "host": "Mira Advani Honeycutt, Kendra Hanna, Monica Lopez"
+        },
+        {
+          "title": "From food insecurity to abundant tables",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2026-03-17/from-food-insecurity-to-abundant-tables",
+          "publishedAt": "2026-03-18T00:36:56.000Z",
+          "durationSeconds": 3537,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/03/issues-ideas-03-16-2026-show-1-v3.wav",
+          "summary": "On today’s program, we hear from the new head of a local group that works to address food insecurity on the Central Coast… Wine Country producer Mira Honeycutt sits down with Alma Rosa Winery's Samra Morris to talk about winemaking on the Central Coast... and Father Ian takes listeners to a…",
+          "host": "Katy Clark, Mira Advani Honeycutt, Fr. Ian Delinger, Monica Lopez"
+        },
+        {
+          "title": "The power of choral music, Author Chris Blake, and a Zero Foodprint program",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-11-26/the-power-of-choral-music-author-chris-blake-and-a-zero-foodprint-program",
+          "publishedAt": "2025-11-26T23:16:25.000Z",
+          "durationSeconds": 3512,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/11/issues-and-ideas-11-24-25.mp3",
+          "summary": "This week, we explore how music, storytelling, and environmental leadership are bringing our communities together. First, we’ll hear from the Master Chorale’s Outreach Committee about the power of choral music to connect people and inspire participation. Next, local author Chris Blake shares his…",
+          "host": ""
+        },
+        {
+          "title": "Independent bookstores and wine from Cambria",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-11-21/independent-bookstores-and-wine-from-cambria",
+          "publishedAt": "2025-11-22T02:42:07.000Z",
+          "durationSeconds": 2360,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/11/issues-and-ideas-11-17-25-edit.mp3",
+          "summary": "Brian Reynolds chats with Carroll Leslie, owner of Volumes of Pleasure, about the rich history of the independent bookstore that has been serving Los Osos for over 50 years. Then, for Wine Country, Mira Honeycutt visits with vintner Rajat Parr at his Parr Collective winery in Cambria.",
+          "host": ""
+        },
+        {
+          "title": "Diablo Canyon, Morro Bay Bird Festival and the SLO Food Bank",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-11-03/diablo-canyon-morro-bay-bird-festival-and-the-slo-food-bank",
+          "publishedAt": "2025-11-03T23:05:31.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/11/issuesandideas-11.03.25_mixdown.mp3",
+          "summary": "Gianna Patchen is back with People and the Planet. This week she speaks with Kara Woodruff, a member of the Diablo Canyon decommissioning panel and the policy advisor to Senator John Laird.Then Carol Tangeman meets with Bob Revel of the Morro Bay Bird Festival.And our news correspondent, Natalia…",
+          "host": ""
+        },
+        {
+          "title": "Horror flicks, the magical world of legumes, and happy animals",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-10-28/horror-flicks-the-magical-world-of-legumes-and-happy-animals",
+          "publishedAt": "2025-10-28T18:34:45.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/10/issues-ideas-10.27.2025_mixdown.mp3",
+          "summary": "Halloween’s around the corner, and things are getting spooky at the SLO Film Center. David McAbee talks with Skye McLennan about what’s creeping onto the screen at The Palm Theater, just in time for Halloween.Then, Father Ian’s back with Playing with Food. This week, he’s going nuts for beans as he…",
+          "host": ""
+        },
+        {
+          "title": "Film, community libraries, and the power of teaching people to read",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-10-21/film-community-libraries-and-the-power-of-teaching-people-to-read",
+          "publishedAt": "2025-10-21T18:56:46.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/10/issues-ideas-10.20.2025_mixdown1.mp3",
+          "summary": "David McAbee sits down with Carlos and Kyle Plummer of the SLO Film Society. With the Film Expo coming up in November and a fundraising night at The Bay Theater, they’ve got a lot happening, both on screen and behind the scenes.Then, Dr. Consuelo Meux is back with The Nonprofit Story. This week,…",
+          "host": "David McAbee"
+        },
+        {
+          "title": "Secret cinemas, marine protection & an author's local family history.",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-10-17/secret-cinemas-marine-protection-an-authors-local-family-history",
+          "publishedAt": "2025-10-17T16:15:26.000Z",
+          "durationSeconds": 3525,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/10/issues-ideas-10.13.2025_mixdown.mp3",
+          "summary": "David McAbee sits with Bob Whiteford, one of the owners of Insomniac Video, to talk about the rise, and eventual fall, of the beloved video store and how he’s now teaming up with The Palm Theatre to bring back a little movie magic through Insomniac Secret Cinema.Then, Gianna Patchen returns with…",
+          "host": "David McAbee"
+        },
+        {
+          "title": "Arts, advocacy, and a little wine country flair",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-10-08/arts-advocacy-and-a-little-wine-country-flair",
+          "publishedAt": "2025-10-08T19:26:34.000Z",
+          "durationSeconds": 3540,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/10/issues-ideas-10.06.2025_mixdown.mp3",
+          "summary": "David McAbee sits down with Jordan Chesnut, executive director of the SLO County Arts Council, to talk about National Arts and Humanities Month. She also shares the data from the 2025 Arts and Culture Economic Impact Report. It’s art, passion, and data, all coming together.Then Rosie Boultman has a…",
+          "host": "David McAbee"
+        },
+        {
+          "title": "Permaculture, climate solutions, and fresh ideas for a sustainable future",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-09-30/permaculture-climate-solutions-and-fresh-ideas-for-a-sustainable-future",
+          "publishedAt": "2025-09-30T21:30:46.000Z",
+          "durationSeconds": 3418,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/09/issues-ideas-09.29.2025.mp3",
+          "summary": "Father Ian plays with permaculture. Gianna Patchen speaks with the SLO Climate Coalition about local climate solutions and how you can save money by electrifying your home. Author Tom Bowman talks about his new book, \"What if Solving the Climate Crisis is Simple?\"",
+          "host": "David McAbee"
+        },
+        {
+          "title": "KCBX 50th Anniversary Special",
+          "link": "https://www.kcbx.org/podcast/issues-ideas/2025-09-26/kcbx-50th-anniversary-special",
+          "publishedAt": "2025-09-26T21:41:55.000Z",
+          "durationSeconds": 3387,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/09/issues-ideas-09.22.2025.mp3",
+          "summary": "This week on Issues and Ideas, we celebrate the 50th anniversary of KCBX. Hear from the Waddell Family, KCBX leaders Frank Lanzone Jr. and Chris McBride, journalist Ailsa Chang, and Linnaea, the beloved longtime café owner on the Central Coast.",
+          "host": "David McAbee"
+        }
+      ]
+    },
+    {
+      "slug": "central-coast-voices",
+      "title": "Central Coast Voices",
+      "shortTitle": "Central Coast Voices",
+      "link": "https://www.kcbx.org/podcast/central-coast-voices",
+      "about": "How is the Central Coast evolving, and what does it mean for your community?",
+      "episodes": [
+        {
+          "title": "Best of-The Pacific Legal Foundation",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-12-03/best-of-the-pacific-legal-foundation",
+          "publishedAt": "2026-12-03T20:23:07.000Z",
+          "durationSeconds": 3535,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/ccv-12-03-26-was-05-21-26.mp3",
+          "summary": "This week on Central Coast Voices, we revisit a conversation host Kris Kington Barker had with guests from the Pacific Legal Foundation (PFL), a public interest law firm that defends Americans’ liberties when threatened by government overreach and abuse. They'll be discussing how every year, they…",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "Working Conditions In Local Hospitals Part II",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-11-19/working-conditions-in-local-hospitals-part-ii",
+          "publishedAt": "2026-11-19T21:16:22.000Z",
+          "durationSeconds": 3261,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/ccv-11-19-26.mp3",
+          "summary": "Join host Kris Kington Barker for a conversation with nurses from Cottage Health in Santa Barbara who are against efforts to unionize.Air date: 11-19-2026",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "How the Central Coast Prepares for Emergencies",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-11-12/how-the-central-coast-prepares-for-emergencies",
+          "publishedAt": "2026-11-12T22:18:53.000Z",
+          "durationSeconds": 3520,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/ccv-11-12-26.mp3",
+          "summary": "With a Super El Nino coming this winter, how can we best prepare for weather and other emergencies? Host Bettina Swigger will talk to the people in charge of providing emergency services about ways every resident, business, and organization can prepare. Scott Jalbert from the San Luis Obispo County…",
+          "host": "Bettina Swigger"
+        },
+        {
+          "title": "Cottage Hospital Nurses Organize to Improve Working Conditions and Patient Care",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-11-05/cottage-hospital-nurses-organize-to-improve-working-conditions-and-patient-care",
+          "publishedAt": "2026-11-05T22:36:32.000Z",
+          "durationSeconds": 3440,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/ccv-11-05-26.mp3",
+          "summary": "Join host Dr. Mario Espinoza-Kulick for a conversation with nurses from Cottage Health in Santa Barbara about their efforts to unionize and advocate for improved working conditions and patient care. They will discuss the challenges facing healthcare workers, including safe staffing, burnout, nurse…",
+          "host": "Mario Espinoza-Kulick"
+        },
+        {
+          "title": "CenCal’s New Member Navigation Hub Helps Maintain Local Health Coverage",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-10-29/cencals-new-member-navigation-hub-helps-maintain-local-health-coverage",
+          "publishedAt": "2026-10-29T20:00:00.000Z",
+          "durationSeconds": 3511,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/ccv-10-29-26.mp3",
+          "summary": "CenCal Health, serving more than 220,000 Medi-Cal members in San Luis Obispo and Santa Barbara Counties, recently launched Central Coast Coverage. The member navigation hub helps members understand Medi-Cal renewal and eligibility changes by providing education and support with submitting forms and…",
+          "host": "Lata Murti"
+        },
+        {
+          "title": "What the future holds for the senior center in Paso Robles",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-10-22/what-the-future-holds-for-the-senior-center-in-paso-robles",
+          "publishedAt": "2026-10-22T18:56:00.000Z",
+          "durationSeconds": 3588,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/ccv-10-22-26.mp3",
+          "summary": "Paso Robles has more residents over 65 than the statewide and national averages. The Senior Center, established in 2002, provides vital services for many. In June 2026, the city awarded oversight of operations of the Paso Robles Senior Center to CAPSLO. Host Kris Kington Barker talks with Lawren…",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "Arts and Humanities Unite Us",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-10-15/arts-and-humanities-unite-us",
+          "publishedAt": "2026-10-15T19:50:28.000Z",
+          "durationSeconds": 3547,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/ccv-10-8-26.mp3",
+          "summary": "October is National Arts and Humanities Month, and this year’s theme is “Stories Unite Us.\" Host Bettina Swigger will talk with SLO Museum of Art Executive Director Leann Standish about the Museum's plans for expansion and their arts education efforts. Then Roberto de Leon, Advanced English Teacher…",
+          "host": "Bettina Swigger"
+        },
+        {
+          "title": "Corazón del Pueblo Youth and Latine/x Heritage Month",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-10-15/corazon-del-pueblo-youth-and-latine-x-heritage-month",
+          "publishedAt": "2026-10-15T09:10:00.000Z",
+          "durationSeconds": 3522,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/ccv-10-15-26.mp3",
+          "summary": "Executive Director Esmeralda Garcia and a member of Corazón del Pueblo Cultural and Creative Arts Center of the Santa Maria Valley join host Lata Murti to talk about the organization, its recent and upcoming projects, and what Latine/x Heritage Month means to Latine/x and Indigenous Mixteco youth…",
+          "host": "Lata Murti"
+        },
+        {
+          "title": "Local Sustainability Efforts and the Bioneers Conference",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-10-01/local-sustainability-efforts-and-the-bioneers-conference",
+          "publishedAt": "2026-10-01T21:45:20.000Z",
+          "durationSeconds": 3465,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/ccv-10-01-26.mp3",
+          "summary": "Join host Dr. Mario Espinoza-Kulick for a conversation about the 2026 Central Coast Bioneers Conference and the local leaders working to create more environmentally sustainable and socially just communities. Guests will discuss how this year’s conference is centered around innovative approaches to…",
+          "host": "Mario Espinoza-Kulick"
+        },
+        {
+          "title": "2026/27 Cal Poly Arts Season",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-09-23/2026-27-cal-poly-arts-season",
+          "publishedAt": "2026-09-23T21:52:13.000Z",
+          "durationSeconds": 3471,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/ccv-9-24-2026.mp3",
+          "summary": "Cal Poly Arts Director Molly Clark and Programming and Development Manager Coralee Wagenhurst join host Lata Murti to talk about the season's upcoming performances, including Ballet Folklorico de Mexico and musicals Beetlejuice and SIX.",
+          "host": "Lata Murti"
+        },
+        {
+          "title": "Your life. Your death. Your choice.",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-09-17/your-life-your-death-your-choice",
+          "publishedAt": "2026-09-17T21:18:44.000Z",
+          "durationSeconds": 3565,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/ccv-09-17-26.mp3",
+          "summary": "Mark Greenburg, Executive Director of End of Life Choice California, will join host Kris Kington Barker to discuss the nonprofit and the services it offers related to legal end-of-life choices in California. They will explore why these choices matter and how individuals can communicate their…",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "Best of: Different types of grief and where to find support",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-09-02/best-of-different-types-of-grief-and-where-to-find-support",
+          "publishedAt": "2026-09-03T04:10:00.000Z",
+          "durationSeconds": 3351,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/ccv-09-03-26-was-ccv-02-19-26.mp3",
+          "summary": "In this best of presentation, Kris Kington Barker talks with Jamie Metzger, Director of Grief Support and Education for Hospice SLO County. Loss, especially the death of a loved one, is among life's greatest stressors. It can affect us in physical, cognitive, emotional, behavioral, social,…",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "Best of Central Coast Voices-Family Care Network",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-08-27/best-of-central-coast-voices-family-care-network",
+          "publishedAt": "2026-08-27T09:26:00.000Z",
+          "durationSeconds": 3320,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/ccv-08-27-26.mp3",
+          "summary": "Today on this Best of Central Coast Voices, host Fred Munroe will be talking with the folks from the Family Care Network. Join Fred as we learn more about the role of the Family Care Network and it’s work supporting the efforts of parents within our community .Listen Thursday from 1-2pm on KCBX and…",
+          "host": "Fred Munroe"
+        },
+        {
+          "title": "Hospice SLO County -A History and Its Mission",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-08-20/hospice-slo-county-a-history-and-its-mission",
+          "publishedAt": "2026-08-20T21:48:39.000Z",
+          "durationSeconds": 3543,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/ccv-08-20-26.mp3",
+          "summary": "Abe Lincoln recently moved from board chair to Executive Director for Hospice SLO. He joins host Kris Kington Barker to talk about how the first hospice in San Luis Obispo, created as a non-medical volunteer hospice, has continued to serve the community since 1977, when the modern healthcare…",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "Positive Ride",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-08-13/positive-ride",
+          "publishedAt": "2026-08-13T21:47:39.000Z",
+          "durationSeconds": 3461,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/ccv-08-13-26.mp3",
+          "summary": "Joining us this week on Central Coast Voices are staff and clients from Positive Ride. This is one of the most community connected groups, working to make outdoor adventure accessible to everyone. Positive Ride was founded on the belief that everyone deserves the chance to explore outdoor…",
+          "host": "Fred Munroe"
+        },
+        {
+          "title": "Protecting and Preserving the Central Coast Coastline",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-08-06/protecting-and-preserving-the-central-coast-coastline",
+          "publishedAt": "2026-08-06T22:00:29.000Z",
+          "durationSeconds": 3391,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/ccv-08-06-26.mp3",
+          "summary": "Dr. Mario Espinoza-Kulick speaks with volunteers from the Surfrider Foundation San Luis Obispo Chapter about what beach cleanups reveal about the health of our coastline. we will explore how community volunteers, local businesses, public agencies, and residents all play a role in protecting the…",
+          "host": "Mario Espinoza-Kulick"
+        },
+        {
+          "title": "What about Guadalupe’s Royal Theatre?",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-07-30/what-about-guadalupes-royal-theatre",
+          "publishedAt": "2026-07-30T23:48:54.000Z",
+          "durationSeconds": 3488,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/ccv-07-30-26.mp3",
+          "summary": "On Tuesday, July 28, Guadalupe’s City Council unanimously voted to end renovations to the city’s historical Royal Theatre. Mira Beyeler-Ramierez, Vice President of The Guadalupe Visual and Performing Arts Collective, and Stephanie Krouse, Guadalupe resident, artist, and co-owner of the Yellow House…",
+          "host": "Lata Murti"
+        },
+        {
+          "title": "Fighting for Our Local Youth",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-07-23/fighting-for-our-local-youth",
+          "publishedAt": "2026-07-23T21:36:12.000Z",
+          "durationSeconds": 3410,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/ccv-07-23-26.mp3",
+          "summary": "Representatives from Fighting Back Santa Maria Valley join host Lata Murti to discuss a new Navigation Center for youth, opening in August. Listen and join the conversation Thursday at 1pm on KCBX",
+          "host": "Lata Murti"
+        },
+        {
+          "title": "LGBTQ+ older adults: child-free aging and advanced care options.",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-07-16/lgbtq-older-adults-child-free-aging-and-advanced-care-options",
+          "publishedAt": "2026-07-16T21:14:54.000Z",
+          "durationSeconds": 3471,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/ccv-07-16-26.mp3",
+          "summary": "Host Kris Kington Barker and Sherrill Wayland, Senior Partner of Special Initiatives and Partnerships at SAGE, dedicated to improving the lives of LGBTQ+ older adults discuss the unique set of aging challenges faced by this underserved community.Join the conversation live Thursdays at 1 on KCBX.",
+          "host": "Kris Kington-Barker"
+        },
+        {
+          "title": "Infinite Music- A non-profit supporting musical education for community youth",
+          "link": "https://www.kcbx.org/podcast/central-coast-voices/2026-07-09/infinite-music-a-non-profit-supporting-musical-education-for-community-youth",
+          "publishedAt": "2026-07-09T21:29:47.000Z",
+          "durationSeconds": 3492,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/ccv-07-09-26.mp3",
+          "summary": "Host Fred Munroe's guest is Sarah Mason, founder of Infinite Music, exposing young people to a variety of musical genres.Listen live Thursdays from 1-2pm on KCBX",
+          "host": "Fred Munroe"
+        }
+      ]
+    },
+    {
+      "slug": "journeys-of-discovery-with-tom-wilmer",
+      "title": "Journeys of Discovery with Tom Wilmer",
+      "shortTitle": "Journeys of Discovery",
+      "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer",
+      "about": "Tom Wilmer’s Lowell Thomas Award-winning travel podcast, \"Journeys of Discovery,\" is a regular segment on the weekly KCBX program \"Issues & Ideas.\"",
+      "episodes": [
+        {
+          "title": "A visit with the Space ISAC Cybersecurity executive director",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-12-01/a-visit-with-space-isac-cybersecurity-center-executive-director",
+          "publishedAt": "2026-12-02T05:03:37.000Z",
+          "durationSeconds": 1393,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/cybersecurity-center-colorado-springs-pod.mp3",
+          "summary": "Executive Director Erin Miller shares insights about the Space ISAC Cybersecurity Center’s partnerships and missions",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Museum of Pacific War with General Michael Hagee, USMC Ret.",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-11-04/museum-of-pacific-war-with-general-michael-hagee-usmc-ret",
+          "publishedAt": "2026-11-04T21:40:46.000Z",
+          "durationSeconds": 1954,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/museum-of-the-pacific-war-pod-2.mp3",
+          "summary": "Join Correspondent Tom Wilmer for a conversation with Four Star General Michael Hagee, USMC, Ret.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "An insider’s look at Vomo Island Fiji, a South Pacific paradise",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-10-29/an-insiders-look-at-vomo-island-fiji-a-south-pacific-paradise",
+          "publishedAt": "2026-10-29T19:53:46.000Z",
+          "durationSeconds": 2520,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/vomo-island-pod.mp3",
+          "summary": "Come along and join Associate Producer, Jillian Parks as she visits with Leon Pink, General manager at Vomo Island Resort, situated in the heart of Fiji.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Franklin Tennessee—the Civil War’s last battle",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-10-18/franklin-tennessee-the-civil-wars-last-battle",
+          "publishedAt": "2026-10-19T01:47:30.000Z",
+          "durationSeconds": 988,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/battle-of-frankin-pod-rev.mp3",
+          "summary": "Historian Eric Jacobson shares fascinating insights about the Battle of Franklin and subsequent post Civil War insights.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "New Wildlife Center in San Luis Obispo to open in December",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-10-12/new-wildlife-center-in-san-luis-obispo-to-open-in-december",
+          "publishedAt": "2026-10-12T19:20:18.000Z",
+          "durationSeconds": 983,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/pacific-wildlife-pod-final.mp3",
+          "summary": "Correspondent Tom Wilmer met with Kristen Howland, Director of Pacific Wildlife Care (PWC) at the KCBX Studios",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Central Coast connection to WWII Monuments Men mission in Germany",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-10-09/central-coast-connection-to-wwii-monuments-men-mission-in-germany",
+          "publishedAt": "2026-10-09T18:45:03.000Z",
+          "durationSeconds": 855,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/monuments-men-pod.mp3",
+          "summary": "A graduate of Cal Lutheran and Cal State Northridge, Huchthausen's uncle was a member of the illustrious WW II U.S. Army soldiers assigned to the Monuments Men (MFAA) program to reclaim stolen Nazi art pieces and preserve them for future generations.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Christian Nationalism--from Christopher Columbus to the KKK",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-10-01/christian-nationalism-from-christopher-columbus-to-the-kkk",
+          "publishedAt": "2026-10-02T03:14:45.000Z",
+          "durationSeconds": 1210,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/christian-nationalism-pod.mp3",
+          "summary": "A graduate of Cal Lutheran and Cal State Northridge, Jim Huchthausen has spent his academic career teaching history with a longtime interest in Christian Nationalism.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "NASA & Mayo Clinic Jet lag recommendations",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-09-26/nasa-mayo-clinic-jet-lag-recommendations",
+          "publishedAt": "2026-09-27T01:52:21.000Z",
+          "durationSeconds": 525,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/jet-lag-pod.mp3",
+          "summary": "Correspondent Tom Wilmer interviewed NASA and Mayo Clinic scientists who specialize in jet lag research. Come along and discover some surgical recommendations to minimize the negative effects of jet lag.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Singing Revolution; 19th Century campaign songs & Johnny Appleseed",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-09-20/singing-revolution-19th-century-campaign-songs-johnny-appleseed",
+          "publishedAt": "2026-09-21T02:40:23.000Z",
+          "durationSeconds": 1018,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/singing-revolution-music-as-propaganda-apples-pod-rev.mp3",
+          "summary": "Come along and join journeys of discovery where we revisit the Singing Revolution in Estonia in the days leading up to the collapse of Russia’s rule over the Baltic States. Next up, reporting from Little Rock, Arkansas at the State Museum we visit with the musical duo Suzanne and Jim as they share…",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Finnish “Pesäpallo” is similar to American baseball, but not quite",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-09-07/finnish-pesapallo-is-similar-to-american-baseball-but-not-quite",
+          "publishedAt": "2026-09-07T22:40:38.000Z",
+          "durationSeconds": 585,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/finnish-baseball-pod.mp3",
+          "summary": "Join correspondent Simo Nylander as he shares insights about Finland’s national pastime, Pesäpallo, reporting about a game in progress in Siilinjärvi, Finland",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Nashville Songwriter/musician Jim Lauderdale shares his journey",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-08-25/nashville-songwriter-musician-jim-lauderdale-shares-his-journey",
+          "publishedAt": "2026-08-26T04:00:35.000Z",
+          "durationSeconds": 1259,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/jim-lauderdale-best-of-best-pod-final.mp3",
+          "summary": "Come along and join Nashville-based Jim Lauderdale as he shares his incredible music journey that commenced when he was a kid in choir in North Carolina.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Young Maui filmmakers share the big Screen with Spider-Man",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-08-18/young-maui-filmmakers-share-the-big-screen-with-spider-man",
+          "publishedAt": "2026-08-18T18:14:57.000Z",
+          "durationSeconds": 2843,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/hisak-pod-final.mp3",
+          "summary": "Join correspondent Tom Wilmer as he visits with some incredible Hisako Film Lab student filmmakers on the island of Maui.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Conversation with California State Guard Commanding General",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-08-17/conversation-with-california-state-guard-commanding-general",
+          "publishedAt": "2026-08-17T20:03:35.000Z",
+          "durationSeconds": 626,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/commanding-general-adams-pod.mp3",
+          "summary": "Join correspondent Tom Wilmer at Camp San Luis Obispo for a conversation with Brigadier General (CA) Larry K. Adams, Commanding General of the California State Guard, where they met up at the Camp San Luis Obispo ceremony honoring the officer Candidate graduates.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Living history at the Autry Museum of the American West",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-08-02/living-history-at-the-autry-museum-of-the-american-west",
+          "publishedAt": "2026-08-03T03:32:50.000Z",
+          "durationSeconds": 1079,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/the-autry-national-center-pod-final.mp3",
+          "summary": "The Autry Museum of the American West is a distinctive museum dedicated American history. Join Correspondent Tom Wilmer for a fascinating exploration at the Autry Museum in Los Angeles.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Nevis Sun Tours offers award-winning immersive cultural experiences",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-07-30/nevis-sun-tours-offers-award-winning-immersive-cultural-experiences",
+          "publishedAt": "2026-07-30T17:53:16.000Z",
+          "durationSeconds": 3231,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/nevis-pod-rev.mp3",
+          "summary": "Correspondent Tom Wilmer visits with Greg Phillip based on the island of Nevis as he shares the diverse cultural, culinary and historical immersive experiences offered on the island in the heart of the Caribbean via Nevis Sun Tours.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Memphis--Sun Studio revered as birthplace of Rock & Roll",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-07-20/memphis-sun-studio-revered-as-birthplace-of-rock-roll",
+          "publishedAt": "2026-07-21T03:51:56.000Z",
+          "durationSeconds": 639,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/sun-studios-pod.mp3",
+          "summary": "Come along and join correspondent Tom Wilmer for an exploration of Sun Studio in Memphis, Tennessee.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Sheffield Alabama’s legendary Muscle Shoals Sound Studio",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-07-12/sheffield-alabamas-legendary-muscle-shoals-sound-studio",
+          "publishedAt": "2026-07-12T22:56:34.000Z",
+          "durationSeconds": 1001,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/muscle-shoals-pod-rev-3.mp3",
+          "summary": "Birthplace of the legendary and timeless Muscle Shoals Rhythm Section—revered as the Swampers in Muscle Shoals, Alabama",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "The Hunt for Red October’s Morro Bay connection",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-07-04/the-hunt-for-red-octobers-morro-bay-connection",
+          "publishedAt": "2026-07-05T04:10:30.000Z",
+          "durationSeconds": 2280,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/maritime-museum-dsrv-pod-rev.mp3",
+          "summary": "A visit with Larry Newland at the Morro Bay Maritime Museum where he shares insights about the Navy rescue submarine and other nautical artifacts on display. We’ll also visit with four former Naval crew members who served aboard the rescue submarine DSRV Avalon.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Teddy’s—one of America’s last Chitlin Circuit Juke Joints",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-06-27/teddys-one-of-americas-last-chitlin-circuit-juke-joints",
+          "publishedAt": "2026-06-28T01:32:07.000Z",
+          "durationSeconds": 1571,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/06/teddys-juke-joint-pod-rev-2.mp3",
+          "summary": "Correspondent Tom Wilmer reports from Louisiana's East Baton Rouge Parish, in the outback near the village of Zachary at the legendary Teddy’s Juke Joint.",
+          "host": "Tom Wilmer"
+        },
+        {
+          "title": "Showcasing locally produced culinary offerings at Paso Robles’ Ava Hotel",
+          "link": "https://www.kcbx.org/podcast/journeys-of-discovery-with-tom-wilmer/2026-06-22/showcasing-locally-produced-culinary-offerings-at-paso-robles-ava-hotel",
+          "publishedAt": "2026-06-22T22:19:57.000Z",
+          "durationSeconds": 1535,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/06/ava-cuisine-pod-final.mp3",
+          "summary": "Join correspondent Tom Wilmer at the Ava Hotel in downtown Paso Robles for a conversation with Consulting Chef Julien Asseo and Executive Chef Casey.",
+          "host": "Tom Wilmer"
+        }
+      ]
+    },
+    {
+      "slug": "a-conversation-with-the-reluctant-therapist",
+      "title": "A Conversation with the Reluctant Therapist",
+      "shortTitle": "The Reluctant Therapist",
+      "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist",
+      "about": "The Reluctant Therapist, Elizabeth Barrett, leads a conversation about the state of our collective mental health and the ways in which our helping professions are either aiding or getting in the way of our cultural well-being.",
+      "episodes": [
+        {
+          "title": "Is it Collecting or Hoarding or Living in Squalor?",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-12-01/is-it-collecting-or-hoarding-or-living-in-squalor",
+          "publishedAt": "2026-12-01T23:23:07.000Z",
+          "durationSeconds": 3467,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/12/trt-12-1-2026.mp3",
+          "summary": "Tune in for a conversation with Claryce Knupper of Central Coast Transitions about the her work with seniors dealing with the challenges of chronic disorganization and hoarding issues and managing the process of potential necessary moves, including home to market preparations or making residence…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Graceful Gratitude is Essential for Mental Wellness",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-11-23/graceful-gratitude-is-essential-for-mental-wellness",
+          "publishedAt": "2026-11-23T23:13:29.000Z",
+          "durationSeconds": 3519,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/trt-11-24-26.mp3",
+          "summary": "Tune in for a conversation about the Art of Gratitude and its role in maintaining our personal and collective mental health and well-being. The importance of feeling and expressing gratitude is a common theme in the cultural narrative, but allowing oneself to receive gratitude from others is often…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Celebrating Poetry with Caleb Nichols",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-11-17/celebrating-poetry-with-caleb-nichols",
+          "publishedAt": "2026-11-17T20:11:32.000Z",
+          "durationSeconds": 3545,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/trt-11-17-2026.mp3",
+          "summary": "Tune in for a conversation with Caleb Nichols the first queer poet laureate of San Luis Obispo County about his tenure sharing his prose and inspirations. Caleb's poems have appeared in the New England Review, Poetry Wales, and many other places. Caleb is the author of Lithic: A Hyperballad, winner…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Honoring Military Veterans",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-11-10/honoring-military-veterans",
+          "publishedAt": "2026-11-10T22:09:51.000Z",
+          "durationSeconds": 3496,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/trt-11-10-26.mp3",
+          "summary": "Tune in for a conversation military veterans Chas and Liz Ruth about their years of service and the lives of military families who pass down their legacy and dedication to country from generation to generation. Although only 7% of the American population serves in the military, according to Army…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Wilderness is the Way Home to Self - Find Your Wild in \"The Bob\"",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-11-03/wilderness-is-the-way-home-to-self-find-your-wild-in-the-bob",
+          "publishedAt": "2026-11-03T22:18:34.000Z",
+          "durationSeconds": 3479,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/11/trt-11-03-26.mp3",
+          "summary": "Tune in for a conversation with Clifford Kipp, Executive Director of the Bob Marshall Wilderness Foundation and former Senior Regional Director of the Montana Conservation Corps, about his 20+ years of service to the natural world and creating a life that supports the collective good and personal…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Retirement Health Plans are Complex - HICAP counselors are Magic",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-10-27/retirement-health-plans-are-complex-hicap-counselors-are-magic",
+          "publishedAt": "2026-10-27T21:13:36.000Z",
+          "durationSeconds": 3537,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/trt-10-27-26.mp3",
+          "summary": "Tune in for a conversation with Scott Smith-Cooke, volunteer with Health Insurance Counseling and Advocacy Program (HICAP) about the many options for health care plans and the secrets for navigating through the system successfully. HICAP is a free program available to all as part of the Area Agency…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Marriage in the 21st Century with American Historian and Author Stephanie Coontz",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-10-20/marriage-in-the-21st-century-with-american-historian-and-author-stephanie-coontz",
+          "publishedAt": "2026-10-20T20:00:00.000Z",
+          "durationSeconds": 3580,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/trt-10-20-26.mp3",
+          "summary": "Tune in for a Conversation with Author, Researcher and Historian Stephanie Coontz about the role of marriage in society and where we are today based on her latest book- For Better and Worse: The ComplicAted Past and Challenging Future for Marriage, and her most recent article, The Surprising…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "The Challenge to finding Good Mental Health Care",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-10-13/the-challenge-to-finding-good-mental-health-care",
+          "publishedAt": "2026-10-13T21:17:14.000Z",
+          "durationSeconds": 3451,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/trt-10-13-26.mp3",
+          "summary": "Tune in for a conversation about the current state of different mental health care modalities and why finding relief and healing can be so challenging. Guest Dr. Kelly Moreno, will share his insights over decades as a practicing clinician in a variety of settings, as well as his work at Cal Poly,…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "How to Share Difficult Feelings",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-10-06/how-to-share-difficult-feelings",
+          "publishedAt": "2026-10-06T14:00:00.000Z",
+          "durationSeconds": 3406,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/10/trt-10-06-26.mp3",
+          "summary": "Tune in for a conversation about the power of opening up during difficult times, and the communication skills that can help you to create more meaningful connections. Being able to share your personal struggles can ease emotional stress, bring you closer to your loved ones and might even save your…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Service as the Antidote for Despair",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-09-29/service-as-the-antidote-for-despair",
+          "publishedAt": "2026-09-29T21:26:17.000Z",
+          "durationSeconds": 3495,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/trt-09-29-26.mp3",
+          "summary": "Tune in for a A Conversation with Kristen Bennett, CEO of Service Year Alliance about their mission to make a year of paid, voluntary domestic service an expectation and opportunity for young Americans and why this opportunity to serve is even more critical today than ever before. Parents,…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Assessing your Mental Load with Zach Watson",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-09-22/assessing-your-mental-load-with-zach-watson",
+          "publishedAt": "2026-09-22T18:52:35.000Z",
+          "durationSeconds": 3547,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/trt-9-22-26.mp3",
+          "summary": "Tune in for a conversation with Zach Watson, coach, content creator and educator specializing in helping couples balance family labor, improve relationships and reduce the mental load of invisible labor usually carried by wives. Zach found his path through his own marriage and a separation that…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "The Music is Community",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-09-17/the-music-is-community",
+          "publishedAt": "2026-09-17T21:24:56.000Z",
+          "durationSeconds": 3509,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/trt-09-15-26.mp3",
+          "summary": "Tune in for a lively and heartfelt Conversation with Ben Morrison of The Brothers Comatose backstage at Live Oak Music Festival. Celebrating the community and 37 years of what has become the Live Oak way.Listen live Tuesdays from 1-2 p.m. on KCBX",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "The Grief of Good-Byes",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-09-08/the-grief-of-good-byes",
+          "publishedAt": "2026-09-08T21:55:30.000Z",
+          "durationSeconds": 3505,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/trt-09-08-26.mp3",
+          "summary": "Tune in for a conversation about the personal, private and public ways that we respond to grief. It seems that we are in times of mourning, more than ever before. Although the inevitability of loss is universal, the experience of losing someone or something dear is unique to each of us. Let's talk…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Family Estrangement Busting",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-09-01/family-estrangement-busting",
+          "publishedAt": "2026-09-01T21:25:26.000Z",
+          "durationSeconds": 3538,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/trt-09-01-26.mp3",
+          "summary": "Tune in for a conversation with clinician and author of the marriage saving and Best-Selling Divorce Busting, Michele Weiner-Davis about the current epidemic of families being torn apart by estrangement that is often encouraged and supported by mental health professionals, who may not ever meet the…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Family Stories Build Legacy",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-08-25/family-stories-build-legacy",
+          "publishedAt": "2026-08-25T21:18:16.000Z",
+          "durationSeconds": 3509,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/trt-08-25-26.mp3",
+          "summary": "Tune in for a conversation about the stories we tell about our families and how they can help support and inspire future generations. Our oral traditions are key to creating a legacy of connection and pride and there's never been a more important time to model and practice social skills and…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "A Visit with Jackie Venson",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-08-18/a-visit-with-jackie-venson",
+          "publishedAt": "2026-08-18T07:07:00.000Z",
+          "durationSeconds": 3808,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/trt-08-18-26.mp3",
+          "summary": "Tune in for a conversation at our new time - Tuesday 1-2 p.m. - with Austin, Texas born and raised, Berklee College of Music graduate and guitar virtuoso, Jackie Venson. Jackie is a great performer and an honest interview with a lot to share straight from her heart. Her music has garnered praise…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Backstage Banter with Sam Chase and Emily Nenni",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-08-11/backstage-banter-with-sam-chase-and-emily-nenni",
+          "publishedAt": "2026-08-11T20:00:00.000Z",
+          "durationSeconds": 3765,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/trt-08-11-26-for-web.mp3",
+          "summary": "Tune in at our new time - 1 p.m. for a conversation with two California born Singer/Songwriters backstage at Live Oak Music Festival. Emily Nenni found her way to Nashville and the honky-tonk sounds of the local bar scene that welcomed her in and encouraged her writing and performing style - which…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Kiss the Ground - Save the Planet",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-06-30/kiss-the-ground-save-the-planet",
+          "publishedAt": "2026-06-30T22:22:54.000Z",
+          "durationSeconds": 3532,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/06/trt-06-30-26.mp3",
+          "summary": "Tune in for a conversation with Evan Harrison, CEO of Kiss the Ground, on a mission to promote regenerative agriculture and healthy soil as viable solutions for human health, water crises and climate change. Awakening people to the possibilities of regeneration and inspiring participation in the…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Music is Medicine with Brynn Albanese",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-06-23/music-is-medicine-with-brynn-albanese",
+          "publishedAt": "2026-06-23T22:22:44.000Z",
+          "durationSeconds": 3529,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/06/trt-06-23-26.mp3",
+          "summary": "Tune in for a conversation with Brynn Albanese - Certified Music Practitioner and End of Life Doula, about her work providing support, comfort and companionship for the terminally ill and their families; and her far reaching 40 year career as a concert violinist playing with prestigious groups…",
+          "host": "Elizabeth Barrett"
+        },
+        {
+          "title": "Summer Music Celebration Begins!",
+          "link": "https://www.kcbx.org/podcast/a-conversation-with-the-reluctant-therapist/2026-06-16/summer-music-celebration-begins",
+          "publishedAt": "2026-06-16T22:15:29.000Z",
+          "durationSeconds": 3558,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/06/trt-06-16-26.mp3",
+          "summary": "Tune in for a conversation and a few tunes, with Singer/Songwriter Dan Curcio of San Luis Obispo bands Moonshiner Collective and Still Time to kick - off the summer concert series of backstage conversations at Live Oak Music Festival. Dan writes beautiful positive and introspective lyrics about…",
+          "host": "Elizabeth Barrett"
+        }
+      ]
+    },
+    {
+      "slug": "playing-with-food",
+      "title": "Playing With Food",
+      "shortTitle": "Playing With Food",
+      "link": "https://www.kcbx.org/podcast/playing-with-food",
+      "about": "Fr. Ian Delinger hosts this fun monthly segment of \"Issues & Ideas\" about unique ways of looking at and preparing everyday foods on the California Central Coast.",
+      "episodes": [
+        {
+          "title": "Chinese Hand-Pulled Noodles",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-09-28/chinese-hand-pulled-noodles",
+          "publishedAt": "2026-09-28T21:21:00.000Z",
+          "durationSeconds": 1180,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/09/kcbx-pwf-noodles-pulled.mp3",
+          "summary": "After years of searching on the Central Coast, it wasn’t until well after the pandemic that two Chinese restaurants in SLO offered hand-pulled noodles. The Playing With Food Team visited Shake Shake Fresh Noodle to learn how they are made.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Dragon Fruit",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-08-24/dragon-fruit",
+          "publishedAt": "2026-08-24T20:57:00.000Z",
+          "durationSeconds": 1250,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/08/kcbx-pwf-dragon-fruit-08242026.mp3",
+          "summary": "The dragon fruit is a cactus and succulent native to Central America – from Southern Mexico to El Salvador. They are now grown in places with similar climates, like Vietnam and Australia. And … you guessed it … right here on the Central Coast.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Glutton for gluten-free?",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-07-28/gluten-free",
+          "publishedAt": "2026-07-29T03:44:00.000Z",
+          "durationSeconds": 1253,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/kcbx-pwf-gluten-free-07272026.mp3",
+          "summary": "Do you think gluten-free baked goods taste horrible? That they are dry and crumbly, hard to swallow, and generally unpleasant? Well, there are people out there who – very much like the sourdough-crazed pandemic bakers – are feverishly working toward tasty gluten-free products.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Garlic",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-07-03/garlic",
+          "publishedAt": "2026-07-04T02:58:07.000Z",
+          "durationSeconds": 1194,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/07/pwf-garlic-06222026.mp3",
+          "summary": "Who doesn’t love garlic? It makes all food taste better, plus it’s got loads of health benefits: it can lower blood pressure and cholesterol, improve athletic performance and possibly even help you live longer! When we think of growing garlic, we think of Gilroy, the Garlic Capital of the World,…",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Bagels",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-05-25/bagels",
+          "publishedAt": "2026-05-25T20:57:00.000Z",
+          "durationSeconds": 1213,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/05/kcbx-pwf-bagels-05252026-mixdown-1.mp3",
+          "summary": "Bagels are much more than just a bread roll with a hole in the middle. It’s got a particular texture on the inside and a different texture on the outside. Bagels are popping up on the Central Coast, mostly in the craft bread bakeries. But there’s one guy in SLO making bagels the old-fashioned…",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Paleo",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-04-27/paleo",
+          "publishedAt": "2026-04-28T02:55:17.000Z",
+          "durationSeconds": 1221,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2026/04/kcbx-pwf-nosh-paleo.mp3",
+          "summary": "There is one diet that is as old as humankind! Literally! And that’s the Paleo Diet. Not knowing anything about the Paleo Diet, the PWF Team visited NOSH Paleo Café in Nipomo to get educated.A quick note about the following conversation… this is general information, not medical advice. KCBX is not…",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Picking Perfect Pears",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2026-03-25/picking-perfect-pears",
+          "publishedAt": "2026-03-25T14:16:05.000Z",
+          "durationSeconds": 1153,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/11/kcbx-pwf-pears-11242025.mp3",
+          "summary": "We all remember canned pears in our school lunches, but why would you eat those when you can just go pluck a fresh pear off a tree not very far away from you? All along the Central Coast, pears are in season from August to October. The Playing With Food Team picked a few perfect pears.",
+          "host": ""
+        },
+        {
+          "title": "Legumes with a surprise",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-10-27/legumes",
+          "publishedAt": "2025-10-27T21:14:00.000Z",
+          "durationSeconds": 1229,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/10/kcbx-pwf-legumes-10272025.mp3",
+          "summary": "Beans. They come in so many varieties, and they are absolutely delicious. One local farmer grows many varieties of beans: the kind that you pod and all, like green beans; the kind you have to soak overnight, like pinto beans, and another surprising variety!",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing with Permaculture",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-09-29/permaculture",
+          "publishedAt": "2025-09-29T21:14:00.000Z",
+          "durationSeconds": 1266,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/09/kcbx-pwf-permaculture-0252025-mixdown-1.mp3",
+          "summary": "Our Global Family Farm is a permaculture demonstration farm in a corner of SLO City Farm in San Luis Obispo, which is a “whole systems thinking” approach to horticulture and living.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Algae",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-07-28/spirulina",
+          "publishedAt": "2025-07-28T20:56:00.000Z",
+          "durationSeconds": 1478,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/07/kcbx-pwf-spirulina-07282025.mp3",
+          "summary": "Spirulina has been a food source for millennia. It’s been a popular supplement in the US for decades. And it's being produced right here on the Central Coast.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Tariffs",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-06-30/tariffs",
+          "publishedAt": "2025-06-30T20:58:00.000Z",
+          "durationSeconds": 1195,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/06/kcbx-pwf-tariffs-06302025.mp3",
+          "summary": "The on-again-off-again tariffs of 2025 have already had a local impact. The food and drinks industries on the Central Coast feel the pain, not just in the pocketbook, but also in operations.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Harvestly: Filling the Delivery Gaps",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-05-26/harvestly",
+          "publishedAt": "2025-05-26T20:58:00.000Z",
+          "durationSeconds": 1211,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/05/kcbx-pwf-harvestly-05262025.mp3",
+          "summary": "A local delivery service fills the gap between the farm boxes, supermarket and restaurants … ordered from one place and delivered to your doorstep.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "The Art of the Sausage",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-04-28/sausages",
+          "publishedAt": "2025-04-28T20:57:00.000Z",
+          "durationSeconds": 1145,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/04/kcbx-pwf-sausages-04282025.mp3",
+          "summary": "What's in a sausage? Dare one look? The owner of Lobo Butcher in Gudalupe shows Fr. Ian just how pure, local and fresh sausages can be.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Caramels in the Kitchen",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-03-31/caramels",
+          "publishedAt": "2025-03-31T21:01:00.000Z",
+          "durationSeconds": 1228,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/03/kcbx-caramels-03312025.mp3",
+          "summary": "Caramels - real caramels - are easy to make and delicious! One Central Coast nurse-wife-mother makes caramels in her kitchen, using honey produced by her bees.",
+          "host": ""
+        },
+        {
+          "title": "Playing With Wheat",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-02-24/wheat",
+          "publishedAt": "2025-02-24T21:47:00.000Z",
+          "durationSeconds": 1259,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/01/kcbx-pwf-wheat-to-school-02242025.mp3",
+          "summary": "We don't typically associate wheat crops with California, but they are here! And as a part of their Agriculture Enrichment Program, Shandon and San Miguel School Districts are growing wheat to teach kids about where their food comes from, supported by the Wheat-2-School program of the California…",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Making Wine in the Garage?",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2025-01-27/garagiste",
+          "publishedAt": "2025-01-27T21:49:00.000Z",
+          "durationSeconds": 1190,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2025/01/kcbx-pwf-garagiste-01272025.mp3",
+          "summary": "Are you making wine in your garage? Then you may be considered “garagsiste”. But instead of in being a pejorative term, the Garagiste Festival in North San Luis Obispo County celebrates wines from wineries that produce fewer than 1,500 cases annually. (And they aren’t really made in the garage!)",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "BBQ University",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2024-12-23/bbqu",
+          "publishedAt": "2024-12-23T21:58:00.000Z",
+          "durationSeconds": 3469,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2024/12/kcbx-pwf-bbq-u-3pt-12232024.mp3",
+          "summary": "Playing With Food is serving up a 3-course episode for you this holiday season! And it’s all about BBQ! BBQ hero Steven Raichlen hosted a PBS show called Barbecue University. And now BBQ U is now a real, live in-person event right here on the Central Coast. The first course is visit to a class of…",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Food Responsibly",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2024-11-25/talleycsr",
+          "publishedAt": "2024-11-25T21:54:00.000Z",
+          "durationSeconds": 1199,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2024/11/kcbx-pwf-talley-csr-11252024.mp3",
+          "summary": "What does Corporate Social Responsibility have to do with food, and what does food have to do with Corporate Social Responsibility (or CSR)? It has to do with food when a prominent farmer and wine producer in the region operates his businesses on this model…which is having a positive impact on the…",
+          "host": ""
+        },
+        {
+          "title": "Playing with California Coffee",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2024-10-28/california-coffee",
+          "publishedAt": "2024-10-28T20:57:00.000Z",
+          "durationSeconds": 1229,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2024/10/kcbx-pwf-coffee-10282024.mp3",
+          "summary": "Who would have thought that coffee could grow on the California Coast. The Playing With Food Team visited one of the first coffee plantations in California in Morro Bay, and the State's only coffee processing facility in Ventura.",
+          "host": "Fr. Ian Delinger"
+        },
+        {
+          "title": "Playing With Wine",
+          "link": "https://www.kcbx.org/podcast/playing-with-food/2024-09-30/playing-with-wine",
+          "publishedAt": "2024-09-30T20:53:00.000Z",
+          "durationSeconds": 1233,
+          "audioUrl": "https://cpa.ds.npr.org/s27/audio/2024/09/kcbx-wset-09292024.mp3",
+          "summary": "Wine. It’s all around us. And there’s so much to learn! There are classes at Broken Earth Winery in Paso Robles which include learning the basics and tasting the varietals, but also pairing food and wine!",
+          "host": "Fr. Ian Delinger"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "title": "The Island of Misfit Art: Holiday Art and Gifts from Local Artists",
+      "link": "https://www.kcbx.org/community-calendar/event/the-island-of-misfit-art-holiday-art-and-gifts-from-local-artists-12-10-2026-18-29-02",
+      "dateKey": "2026-12-03",
+      "dateLabel": "Dec 03",
+      "weekday": "Thursday",
+      "venue": "Cypress Gallery",
+      "price": "",
+      "when": "Every week through Nov 29, 2026. Sunday: 11:00 AM - 04:00 PM Thursday: 11:00 AM - 04:00 PM Friday: 11:00 AM - 04:00 PM Saturday: 11:00 AM - 04:00 PM",
+      "categories": [
+        "Art & Museum Exhibits",
+        "Kids & Family",
+        "Community Events"
+      ],
+      "summary": "Discover one-of-a-kind artwork and unique gifts created by local artists at The Island of Misfit Art, a special holiday show at Cypress Gallery in downtown Lompoc. From unexpected treasures to handmade gifts, this exhibition celebrates the creativity and individuality of our local art community.…"
+    },
+    {
+      "title": "Handcrafted for the Holidays 2026",
+      "link": "https://www.kcbx.org/community-calendar/event/handcrafted-for-the-holidays-2026-28-10-2026-15-25-59",
+      "dateKey": "2026-12-03",
+      "dateLabel": "Dec 03",
+      "weekday": "Thursday",
+      "venue": "Studios on the Park",
+      "price": "",
+      "when": "12:00 PM - 04:00 PM, every day through Dec 27, 2026.",
+      "categories": [
+        "Art & Museum Exhibits",
+        "Community Events"
+      ],
+      "summary": "Handcrafted for the Holidays is back! This annual showcase celebrates talented craftspeople and their one-of-a-kind creations. From returning artists to exciting new pieces, there’s something special for everyone, no matter your taste or budget."
+    },
+    {
+      "title": "Deck the Barn!",
+      "link": "https://www.kcbx.org/community-calendar/event/deck-the-barn-29-10-2026-18-24-57",
+      "dateKey": "2026-12-03",
+      "dateLabel": "Dec 03",
+      "weekday": "Thursday",
+      "venue": "Octagon Barn",
+      "price": "Free",
+      "when": "04:00 PM - 08:00 PM on Thu, 3 Dec 2026",
+      "categories": [
+        "Community Events"
+      ],
+      "summary": "Join The Land Conservancy of San Luis Obispo County for our annual Holiday Market and Barn Lighting. Kick off the season with an evening of twinkling lights and small-town cheer. Browse California-made hand goods for everyone on your list, grab dinner from local food trucks, enjoy a glass of wine…"
+    },
+    {
+      "title": "Art of Tea: History, Culture, Tasting and More",
+      "link": "https://www.kcbx.org/community-calendar/event/art-of-tea-history-culture-tasting-and-more-25-11-2026-01-31-22",
+      "dateKey": "2026-12-04",
+      "dateLabel": "Dec 04",
+      "weekday": "Friday",
+      "venue": "Cuesta College Community Programs",
+      "price": "$80",
+      "when": "09:00 AM - 12:00 PM on Fri, 4 Dec 2026",
+      "categories": [
+        "Classes/Workshops",
+        "Community Events",
+        "General"
+      ],
+      "summary": "Join us on an informative and illuminating journey to discover tea, the second most consumed beverage in the world after water. The world of tea is vaster and more beautiful than you can imagine…full of history, legend, culture, and mysticism. In this class you will dive into fascinating myths and…"
+    },
+    {
+      "title": "Nature Lights",
+      "link": "https://www.kcbx.org/community-calendar/event/nature-lights-27-10-2026-17-22-24",
+      "dateKey": "2026-12-04",
+      "dateLabel": "Dec 04",
+      "weekday": "Friday",
+      "venue": "San Luis Obispo Botanical Garden",
+      "price": "$28 Adult / $18 Youth / free age 5 and under",
+      "when": "05:00 PM - 08:00 PM on Fri, 4 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Fairs & Festivals",
+        "Kids & Family"
+      ],
+      "summary": "Nature Lights returns to the SLO Botanical Garden—bigger, bolder and brighter! Enjoy magical light displays plus live music on 2 stages, pop-ups from local chefs, artists’ marketplace, and more. Nature Nights opens to the public on Wednesday, November 25 and runs through December 27. 5 to 8 pm."
+    },
+    {
+      "title": "The Nutcracker: 30th Anniversary",
+      "link": "https://www.kcbx.org/community-calendar/event/the-nutcracker-30th-anniversary-22-10-2026-15-00-33",
+      "dateKey": "2026-12-04",
+      "dateLabel": "Dec 04",
+      "weekday": "Friday",
+      "venue": "Spanos Theatre",
+      "price": "$33–$73",
+      "when": "07:00 PM - 09:00 PM on Fri, 4 Dec 2026",
+      "categories": [
+        "Theater & Dance: Dance",
+        "Lectures/Literary",
+        "Community Events"
+      ],
+      "summary": "Celebrate 30 years of holiday magic with North County Dance Foundation’s beloved production of The Nutcracker. Follow Clara on an enchanting journey featuring dancing dolls, a thrilling battle, swirling snowflakes, the Land of Sweets, beautiful choreography, colorful characters, and generations of…"
+    },
+    {
+      "title": "Cal Poly Symphony Concert",
+      "link": "https://www.kcbx.org/community-calendar/event/cal-poly-symphony-concert-12-11-2026-11-06-04",
+      "dateKey": "2026-12-04",
+      "dateLabel": "Dec 04",
+      "weekday": "Friday",
+      "venue": "Performing Arts Center",
+      "price": "$17 and $22 general, $12 students",
+      "when": "07:30 PM - 09:30 PM on Fri, 4 Dec 2026",
+      "categories": [
+        "Live Music: All",
+        "Live Music: Classical"
+      ],
+      "summary": "The Cal Poly Symphony Soloist Showcase will feature winners of the symphony’s Solo Competition in November, and music by American composers George Walker and Aaron Copland."
+    },
+    {
+      "title": "23rd Annual Santa Margarita Holiday Craft Faire",
+      "link": "https://www.kcbx.org/community-calendar/event/23rd-annual-santa-margarita-holiday-craft-faire-09-11-2026-13-29-22",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Santa Margarita Community Hall",
+      "price": "",
+      "when": "09:00 AM - 02:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Fairs & Festivals",
+        "Community Events"
+      ],
+      "summary": "Join the Friends of the Santa Margarita Library at our 23rd annual Holiday Craft Faire on December 5 from 9 to 2. Shop for unique handmade goods from local makers at the Santa Margarita Community Hall, corner of Murphy and I Streets. We are also hosting a Vitalant Blood Drive, collecting items for…"
+    },
+    {
+      "title": "Heart to Home",
+      "link": "https://www.kcbx.org/community-calendar/event/heart-to-home-12-11-2026-15-15-14",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Santa Lucia School",
+      "price": "",
+      "when": "11:00 AM - 04:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Kids & Family",
+        "Charity & Outreach"
+      ],
+      "summary": "Heart to Home is a beautiful boutique of handmade artisan crafts, where children and families can shop for the holidays. All of Heart to Homes' profits will go directly to Santa Lucia School scholarship fund!"
+    },
+    {
+      "title": "C.A.R.E.4Paws' Howliday Donation Drive-Thru",
+      "link": "https://www.kcbx.org/community-calendar/event/c-a-r-e-4paws-howliday-donation-drive-thru-21-11-2026-15-05-17",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Edwards Barn",
+      "price": "",
+      "when": "11:00 AM - 02:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Charity & Outreach",
+        "Community Events",
+        "Kids & Family"
+      ],
+      "summary": "Help us fill their bowls! Our annual pet food donation drive-thru is Saturday, December 5, from 11 am to 2 pm at Adams Elementary School (2701 Las Positas Rd) in Santa Barbara and Edwards Barn (1095 Pomeroy Rd) in Nipomo. Donations of dry and canned cat and dog food are welcome, as well as monetary…"
+    },
+    {
+      "title": "Authors Showcase",
+      "link": "https://www.kcbx.org/community-calendar/event/authors-showcase-16-10-2026-17-41-08",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Sculpterra Winery",
+      "price": "",
+      "when": "11:00 AM - 04:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Book Readings",
+        "Art & Museum Exhibits"
+      ],
+      "summary": "Books, wine, art, music and community come together at Sculpterra Winery & Sculpture Garden for our 2nd Annual Authors Showcase! Join us for a special afternoon celebrating the talented writers of the Central Coast. Meet local authors, browse their books, chat with the people behind the stories,…"
+    },
+    {
+      "title": "Brushstrokes and Burros: Paint, Sip, and Support",
+      "link": "https://www.kcbx.org/community-calendar/event/brushstrokes-and-burros-paint-sip-and-support-20-10-2026-20-26-37",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Rancho Burro Donkey Sanctuary",
+      "price": "$99-125",
+      "when": "01:00 PM - 04:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Art & Museum Exhibits",
+        "General"
+      ],
+      "summary": "Uncork your holiday spirit at Brushstrokes & Burros: Paint, Sip, & Support! Join us at Rancho Burro Donkey Sanctuary for an afternoon of painting, sipping, festive treats, and sweet burro interactions. 100% of proceeds directly support the care and rehabilitation of our rescue donkeys and mules."
+    },
+    {
+      "title": "Winter Faire",
+      "link": "https://www.kcbx.org/community-calendar/event/winter-faire-19-11-2026-17-10-06",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Central Coast Waldorf",
+      "price": "$0-$20",
+      "when": "01:00 PM - 05:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Fairs & Festivals",
+        "Community Events",
+        "Kids & Family"
+      ],
+      "summary": "Looking for a little holiday magic the whole family will remember? Step into a world of wonder at Central Coast Waldorf School's Winter Faire! Experience the enchantment of the season with candle dipping, winter wand making, a magical Castle Quest, a charming Children's Market where little ones can…"
+    },
+    {
+      "title": "Handsprings and Aerials Clinic",
+      "link": "https://www.kcbx.org/community-calendar/event/handsprings-and-aerials-clinic-09-11-2026-22-50-13",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Performance Athletics Gymnastics",
+      "price": "$25/ 1 child, + $10/ additional sibling",
+      "when": "01:00 PM - 03:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Classes/Workshops",
+        "Kids & Family",
+        "Community Events"
+      ],
+      "summary": "Build your flipping finesse at our Handsprings & Aerials Clinic! We'll check out what you know, and give you tips for safe, successful improvement. The Target Skills are intermediate level, but even beginners can start working on the fundamentals. All levels welcome. Ages 5 to 17."
+    },
+    {
+      "title": "Explore Your Coast Speaker Series",
+      "link": "https://www.kcbx.org/community-calendar/event/explore-your-coast-speaker-series-09-11-2026-17-25-38",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Piedras Blancas Light Station",
+      "price": "",
+      "when": "02:00 PM - 03:30 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Lectures/Literary",
+        "Community Events",
+        "General"
+      ],
+      "summary": "Bethany Schulze, the lead for bat projects at the Western Ecological Research Center for U.S. Geological Survey, will be speaking about “Bats and Their Amazing Movements, from the California Coast to Offshore and Beyond!\" For questions, please contact mbnms.discoverycenter@noaa.gov or…"
+    },
+    {
+      "title": "Friends of the Fiscalini Ranch Preserve: Songs for the Season",
+      "link": "https://www.kcbx.org/community-calendar/event/friends-of-the-fiscalini-ranch-preserve-songs-for-the-season-04-11-2026-19-00-00",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "The Barn at Fog's End",
+      "price": "50.00",
+      "when": "02:00 PM - 04:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Charity & Outreach",
+        "Live Music: Rock/Pop"
+      ],
+      "summary": "Celebrate the holidays with Friends of the Fiscalini Ranch Preserve at Songs for the Season. Enjoy savory bites from local chefs, desserts from community bakers, and wine while California Americana band, Rough House plays. New this year is a wine pull where every entrant takes home a bottle (some…"
+    },
+    {
+      "title": "Central Coast Youth Chorus: Winter Greetings Concert",
+      "link": "https://www.kcbx.org/community-calendar/event/central-coast-youth-chorus-winter-greetings-concert-17-11-2026-00-56-28",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "First Presbyterian Church",
+      "price": "$20 general admission",
+      "when": "03:00 PM - 05:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Live Music: All",
+        "Kids & Family"
+      ],
+      "summary": "The singers of Central Coast Youth Chorus bring you pieces inspired by wintery scenes, familiar classics, a few holiday numbers, and songs we love to sing! Come join the singers from Aria, Cantate, and Grace Notes as they open their hearts to you in song and share the blessings of harmony and…"
+    },
+    {
+      "title": "\"Silver Screen Winter Dreams\"",
+      "link": "https://www.kcbx.org/community-calendar/event/silver-screen-winter-dreams-12-11-2026-16-27-45",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Templeton Performing Arts Center",
+      "price": "$0-$25",
+      "when": "03:00 PM - 05:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Live Music: Classical",
+        "Live Music: All"
+      ],
+      "summary": "Cuesta Concord Chorus and Orchestra presents: \"Silver Screen Winter Dreams\" featuring favorite holiday movie songs, Beethoven's \"Ode to Joy,\" and Tchaikovsky's \"Nutcracker Suite.\" Featuring soloists Kaitrin Cunningham, Jennifer Freye, Lorenzo Johnson, & Colin Toohey. Accompanied by Ryan Hartzell.…"
+    },
+    {
+      "title": "The Nutcracker: 30th Anniversary",
+      "link": "https://www.kcbx.org/community-calendar/event/the-nutcracker-30th-anniversary-22-10-2026-15-03-15",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Spanos Theatre",
+      "price": "$33–$73",
+      "when": "05:00 PM - 07:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Kids & Family",
+        "Theater & Dance: Dance",
+        "Community Events"
+      ],
+      "summary": "Celebrate 30 years of holiday magic with North County Dance Foundation’s beloved production of The Nutcracker. Follow Clara on an enchanting journey featuring dancing dolls, a thrilling battle, swirling snowflakes, the Land of Sweets, beautiful choreography, colorful characters, and generations of…"
+    },
+    {
+      "title": "Hanukkah Downtown: Community Celebration",
+      "link": "https://www.kcbx.org/community-calendar/event/hanukkah-downtown-community-celebration-30-10-2026-17-42-09",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Mission Plaza",
+      "price": "Free",
+      "when": "05:00 PM - 07:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Kids & Family",
+        "Charity & Outreach"
+      ],
+      "summary": "Light the menorah with your neighbors this Hanukkah! The JCC-Federation of San Luis Obispo invites everyone to Hanukkah Downtown, a free community celebration. Enjoy candle lighting, songs, and treats, with live music. Everyone is welcome. For details, visit jccslo.com/Hanukkah"
+    },
+    {
+      "title": "SLO Family Comedy Show and Toy Drive",
+      "link": "https://www.kcbx.org/community-calendar/event/slo-family-comedy-show-and-toy-drive-03-12-2026-13-05-20",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Humdinger Brewing SLO Taproom",
+      "price": "$15 online, $20 at the door",
+      "when": "06:30 PM - 08:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Kids & Family",
+        "Community Events",
+        "Stand-Up Comedy"
+      ],
+      "summary": "Laughs for the whole family! Clean comedy show and toy drive in San Luis Obispo. Enjoy food, drinks, and live stand-up comedy. Tickets $15 online, $20 at the door. OR bring a new, unwrapped toy to donate and get in free. One toy per entry."
+    },
+    {
+      "title": "\"My Favorite Things\"",
+      "link": "https://www.kcbx.org/community-calendar/event/my-favorite-things-17-11-2026-00-23-20",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "First Presbyterian Church",
+      "price": "25+",
+      "when": "07:30 PM - 09:00 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Live Music: All"
+      ],
+      "summary": "Inga Swearingen, Jeff Miley, and Dylan Johnson will play a collection of their favorite songs together spanning jazz and folk, classic and modern, standards and originals. Enjoy an evening of music while helping to support the Central Coast Youth Chorus."
+    },
+    {
+      "title": "The Second Annual Cuesta Holiday Extravaganza",
+      "link": "https://www.kcbx.org/community-calendar/event/the-second-annual-cuesta-holiday-extravaganza-12-11-2026-16-30-31",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Harold J. Miossi CPAC at Cuesta College",
+      "price": "$10-$30",
+      "when": "07:30 PM - 09:30 PM on Sat, 5 Dec 2026",
+      "categories": [
+        "Live Music: All",
+        "Live Music: Classical",
+        "Live Music: Jazz & Blues"
+      ],
+      "summary": "Join us for a festive evening of cheer & merriment at the Cuesta Holiday Extravaganza! This special concert features three Cuesta Music programs, presented by: John Knutson, Jennifer Martin, and Ron McCarley. Enjoy pieces performed by the Cuesta Wind Ensemble, Cuesta Chamber Singers, Cuesta Voce,…"
+    },
+    {
+      "title": "Cab Franc Masters",
+      "link": "https://www.kcbx.org/community-calendar/event/cab-franc-masters-30-07-2026-14-03-50",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "Cass Winery Event Center",
+      "price": "$85-$125",
+      "when": "10:00 AM - 03:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Wine Tastings"
+      ],
+      "summary": "The fourth annual Cab Franc Masters returns to Paso Robles with a full day of immersive educational seminars, guided tastings and culinary experiences dedicated to Cabernet Franc. The event concludes with a Grand Tasting featuring more than 25 Paso Robles wineries pouring Cabernet Franc alongside…"
+    },
+    {
+      "title": "Cuesta Inlet Community Celebration",
+      "link": "https://www.kcbx.org/community-calendar/event/cuesta-inlet-community-celebration-12-11-2026-16-13-57",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "Cuesta Inlet",
+      "price": "Free",
+      "when": "02:00 PM - 04:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Community Events",
+        "Kids & Family",
+        "Fairs & Festivals"
+      ],
+      "summary": "We're starting a new tradition, and we'd love for you to join us for our first annual Cuesta Inlet Community Celebration! Bring your family, invite your neighbors, and come enjoy an afternoon of birthday festivities, fun, and community spirit."
+    }
+  ]
+}

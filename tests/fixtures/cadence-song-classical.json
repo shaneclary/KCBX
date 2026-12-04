@@ -1,0 +1,39 @@
+{
+  "song": {
+    "title": "Nocturnal Songs",
+    "artist": [
+      "Helsinki Chamber Choir"
+    ],
+    "soloists": [],
+    "album": "I Am A River",
+    "composer": "Helena Tulve",
+    "conductor": [
+      "Nils Shweckendiek"
+    ],
+    "duration": 830000,
+    "ensemble": [],
+    "instruments": [],
+    "start": {
+      "utc": "2026-12-03T04:09:11Z",
+      "local": "2026-12-02T20:09:11-08:00",
+      "timezone": "America/Los_Angeles"
+    },
+    "end": {
+      "utc": "2026-12-03T04:23:01Z",
+      "local": "2026-12-02T20:23:01-08:00",
+      "timezone": "America/Los_Angeles"
+    }
+  },
+  "programName": "Classical Showcase",
+  "programLink": "https://www.kcbx.org/show/classical-showcase",
+  "start": {
+    "utc": "2026-12-03T04:09:11Z",
+    "local": "2026-12-02T20:09:11-08:00",
+    "timezone": "America/Los_Angeles"
+  },
+  "end": {
+    "utc": "2026-12-03T04:23:01Z",
+    "local": "2026-12-02T20:23:01-08:00",
+    "timezone": "America/Los_Angeles"
+  }
+}

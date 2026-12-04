@@ -1,0 +1,325 @@
+{
+  "nextCursor": "2019-07-05T00:00:00",
+  "previousCursor": "2019-07-03T22:58:45",
+  "windowStart": "2019-07-03T23:00:00",
+  "windowEnd": "2019-07-05T00:00:00",
+  "currentTrackTime": "2019-07-04T23:48:51",
+  "total": 9,
+  "songs": [
+    {
+      "song": {
+        "title": "I Got Rhythm",
+        "artist": [
+          "Tony Bennett & Diana Krall"
+        ],
+        "album": "Love Is Here to Stay",
+        "duration": 119893,
+        "releaseDate": "2018-09-14T07:00:00Z",
+        "trackNumber": "6",
+        "collectionId": "1417536790",
+        "start": {
+          "utc": "2019-07-04T05:58:45.901Z",
+          "local": "2019-07-03T22:58:45.901-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-04T06:00:45.794Z",
+          "local": "2019-07-03T23:00:45.794-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "The Cutting Edge",
+      "programLink": "https://www.kcbx.org/show/the-cutting-edge",
+      "start": {
+        "utc": "2019-07-04T05:58:45.901Z",
+        "local": "2019-07-03T22:58:45.901-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-04T06:00:45.794Z",
+        "local": "2019-07-03T23:00:45.794-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Duende (feat. The Spanish Heart Band)",
+        "artist": [
+          "Chick Corea"
+        ],
+        "album": "Antidote (feat. The Spanish Heart Band)",
+        "duration": 611255,
+        "releaseDate": "2019-06-28T07:00:00Z",
+        "trackNumber": "2",
+        "collectionId": "1462395640",
+        "start": {
+          "utc": "2019-07-04T06:01:45.794Z",
+          "local": "2019-07-03T23:01:45.794-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-04T06:11:57.049Z",
+          "local": "2019-07-03T23:11:57.049-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "The Cutting Edge",
+      "programLink": "https://www.kcbx.org/show/the-cutting-edge",
+      "start": {
+        "utc": "2019-07-04T06:01:45.794Z",
+        "local": "2019-07-03T23:01:45.794-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-04T06:11:57.049Z",
+        "local": "2019-07-03T23:11:57.049-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "The Peacocks",
+        "artist": [
+          "Cécile McLorin Salvant"
+        ],
+        "album": "The Window",
+        "duration": 574724,
+        "releaseDate": "2018-09-28T07:00:00Z",
+        "trackNumber": "17",
+        "collectionId": "1419855490",
+        "start": {
+          "utc": "2019-07-04T06:11:57.049Z",
+          "local": "2019-07-03T23:11:57.049-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-04T06:21:31.773Z",
+          "local": "2019-07-03T23:21:31.773-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "The Cutting Edge",
+      "programLink": "https://www.kcbx.org/show/the-cutting-edge",
+      "start": {
+        "utc": "2019-07-04T06:11:57.049Z",
+        "local": "2019-07-03T23:11:57.049-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-04T06:21:31.773Z",
+        "local": "2019-07-03T23:21:31.773-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Nadine (Is It You)",
+        "artist": [
+          "George Benson"
+        ],
+        "album": "Walking to New Orleans",
+        "duration": 233120,
+        "releaseDate": "2019-04-26T07:00:00Z",
+        "trackNumber": "1",
+        "collectionId": "1452826877",
+        "start": {
+          "utc": "2019-07-04T06:22:11.773Z",
+          "local": "2019-07-03T23:22:11.773-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-04T06:26:04.893Z",
+          "local": "2019-07-03T23:26:04.893-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "The Cutting Edge",
+      "programLink": "https://www.kcbx.org/show/the-cutting-edge",
+      "start": {
+        "utc": "2019-07-04T06:22:11.773Z",
+        "local": "2019-07-03T23:22:11.773-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-04T06:26:04.893Z",
+        "local": "2019-07-03T23:26:04.893-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Ain't That a Shame / Rockin' Chair",
+        "artist": [
+          "George Benson"
+        ],
+        "album": "Walking to New Orleans",
+        "duration": 369000,
+        "releaseDate": "2019-04-26T07:00:00Z",
+        "trackNumber": "2",
+        "collectionId": "1452826877",
+        "start": {
+          "utc": "2019-07-04T06:26:04.893Z",
+          "local": "2019-07-03T23:26:04.893-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-04T06:32:13.893Z",
+          "local": "2019-07-03T23:32:13.893-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "The Cutting Edge",
+      "programLink": "https://www.kcbx.org/show/the-cutting-edge",
+      "start": {
+        "utc": "2019-07-04T06:26:04.893Z",
+        "local": "2019-07-03T23:26:04.893-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-04T06:32:13.893Z",
+        "local": "2019-07-03T23:32:13.893-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Love for Sale (feat. Eric Alexander)",
+        "artist": [
+          "David Kikoski"
+        ],
+        "album": "Phoenix Rising",
+        "duration": 401200,
+        "releaseDate": "2019-05-24T07:00:00Z",
+        "trackNumber": "6",
+        "collectionId": "1461645215",
+        "start": {
+          "utc": "2019-07-05T06:28:04Z",
+          "local": "2019-07-04T23:28:04-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-05T06:34:45Z",
+          "local": "2019-07-04T23:34:45-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "Jazz Liner Notes",
+      "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+      "start": {
+        "utc": "2019-07-05T06:28:04Z",
+        "local": "2019-07-04T23:28:04-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-05T06:34:45Z",
+        "local": "2019-07-04T23:34:45-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Somewhere",
+        "artist": [
+          "Cécile McLorin Salvant"
+        ],
+        "album": "The Window",
+        "duration": 429840,
+        "releaseDate": "2018-09-28T07:00:00Z",
+        "trackNumber": "10",
+        "collectionId": "1419855490",
+        "start": {
+          "utc": "2019-07-05T06:34:45Z",
+          "local": "2019-07-04T23:34:45-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-05T06:41:54Z",
+          "local": "2019-07-04T23:41:54-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "Jazz Liner Notes",
+      "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+      "start": {
+        "utc": "2019-07-05T06:34:45Z",
+        "local": "2019-07-04T23:34:45-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-05T06:41:54Z",
+        "local": "2019-07-04T23:41:54-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Limbo Jazz",
+        "artist": [
+          "Duke Ellington & Coleman Hawkins"
+        ],
+        "album": "Duke Ellington Meets Coleman Hawkins",
+        "duration": 314893,
+        "releaseDate": "1963-01-01T08:00:00Z",
+        "trackNumber": "1",
+        "collectionId": "1444036475",
+        "start": {
+          "utc": "2019-07-05T06:41:54Z",
+          "local": "2019-07-04T23:41:54-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-05T06:47:08Z",
+          "local": "2019-07-04T23:47:08-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "Jazz Liner Notes",
+      "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+      "start": {
+        "utc": "2019-07-05T06:41:54Z",
+        "local": "2019-07-04T23:41:54-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-05T06:47:08Z",
+        "local": "2019-07-04T23:47:08-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    },
+    {
+      "song": {
+        "title": "Bayou Magic",
+        "artist": [
+          "Alvin Batiste"
+        ],
+        "album": "Bayou Magic",
+        "duration": 558000,
+        "releaseDate": "1988-01-01T08:00:00Z",
+        "trackNumber": "4",
+        "collectionId": "488044207",
+        "start": {
+          "utc": "2019-07-05T06:48:51Z",
+          "local": "2019-07-04T23:48:51-07:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2019-07-05T06:59:00Z",
+          "local": "2019-07-04T23:59:00-07:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programName": "Jazz Liner Notes",
+      "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+      "start": {
+        "utc": "2019-07-05T06:48:51Z",
+        "local": "2019-07-04T23:48:51-07:00",
+        "timezone": "America/Los_Angeles"
+      },
+      "end": {
+        "utc": "2019-07-05T06:59:00Z",
+        "local": "2019-07-04T23:59:00-07:00",
+        "timezone": "America/Los_Angeles"
+      }
+    }
+  ]
+}

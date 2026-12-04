@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>KCBX Top Regional Stories</title>
+    <link>https://www.kcbx.org/kcbx-top-regional-stories</link>
+    <item>
+      <title>New e-bike crash data could help with safety plans</title>
+      <link>https://www.kcbx.org/government-and-politics/2026-12-03/new-e-bike-crash-data-could-help-with-safety-plans</link>
+      <description>Initial data for e-bike collisions in SLO County is from January to August of this year.</description>
+      <pubDate>Fri, 04 Dec 2026 01:59:57 GMT</pubDate>
+      <guid>https://www.kcbx.org/government-and-politics/2026-12-03/new-e-bike-crash-data-could-help-with-safety-plans</guid>
+      <dc:creator>Myriam-Fernanda Alcala</dc:creator>
+      <media:thumbnail url="https://npr.brightspotcdn.com/example/thumb.jpg" />
+    </item>
+    <item>
+      <title>SLO County voters used drop boxes ‘more than any other election’</title>
+      <link>https://www.kcbx.org/government-and-politics/2026-12-03/slo-county-voters-used-drop-boxes-more-than-any-other-election</link>
+      <description>“Every single day that we were checking drop boxes, there were ballots — lots of ballots,” Clerk-Recorder Elaina Cano said.</description>
+      <pubDate>Fri, 04 Dec 2026 01:19:02 GMT</pubDate>
+      <guid>https://www.kcbx.org/government-and-politics/2026-12-03/slo-county-voters-used-drop-boxes-more-than-any-other-election</guid>
+      <dc:creator>Kendra Hanna</dc:creator>
+    </item>
+  </channel>
+</rss>

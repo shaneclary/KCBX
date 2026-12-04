@@ -1,0 +1,12 @@
+{
+  "name": "kcbx-on-air",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A radio-first concept site for KCBX 90.1 FM, Central Coast Public Radio. Static, no build step, no dependencies.",
+  "scripts": {
+    "test": "node --test",
+    "sync": "node scripts/sync-feeds.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

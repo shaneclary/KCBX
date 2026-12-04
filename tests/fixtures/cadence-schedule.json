@@ -1,0 +1,366 @@
+{
+  "total": 16,
+  "episodes": [
+    {
+      "episode": {
+        "episodeId": "c196b4d5-793b-5643-abb4-001b4063711a",
+        "programId": "76bf04d3-bbfc-42d9-af1c-896df0075655",
+        "airtimeId": "d43a3ab9-729f-4452-b9a3-e5eb88f5b858",
+        "programName": "Beyond the Fringe",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-02T06:00:00Z",
+          "local": "2026-12-01T22:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-02T09:00:00Z",
+          "local": "2026-12-02T01:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/beyond-the-fringe",
+      "programDescription": "Sal España hosts three hours of music that goes “Beyond the Fringe,” a name that expresses the exploratory nature of his playlist. He usually starts with something acoustic, then veers off into the night spinning progressive rock along with the latest ambient, electronic, modern classical, and world music hybrids."
+    },
+    {
+      "episode": {
+        "episodeId": "e080be79-07ae-5d1b-b077-ad3f9dfd8132",
+        "programId": "3df3da7f-f7ff-492f-80a4-14f30ef18ac1",
+        "airtimeId": "b69e2e1f-9bbc-4c78-861b-29647e3fe330",
+        "programName": "Jazz Overnight",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-02T09:00:00Z",
+          "local": "2026-12-02T01:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-02T11:00:00Z",
+          "local": "2026-12-02T03:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/jazz-overnight",
+      "programDescription": "Jazz Overnight features a selection of tunes hand-picked from the KCBX library by our music director, Neal Losey. New and old vocals and instrumentals, from the classics to the obscure, keep you grooving though the wee hours every night of the week."
+    },
+    {
+      "episode": {
+        "episodeId": "fa3ffcb2-d382-56a4-a663-290220648abb",
+        "programId": "3df3da7f-f7ff-492f-80a4-14f30ef18ac1",
+        "airtimeId": "66154205-40da-474a-b1b9-659019f11cd9",
+        "programName": "Jazz Overnight",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T08:00:00Z",
+          "local": "2026-12-03T00:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T11:00:00Z",
+          "local": "2026-12-03T03:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/jazz-overnight",
+      "programDescription": "Jazz Overnight features a selection of tunes hand-picked from the KCBX library by our music director, Neal Losey. New and old vocals and instrumentals, from the classics to the obscure, keep you grooving though the wee hours every night of the week."
+    },
+    {
+      "episode": {
+        "episodeId": "4844bc67-c731-5fd4-9647-7292760dd67a",
+        "programId": "99a724ba-b2ce-4594-a3cb-954a5cabb5c7",
+        "airtimeId": "48812379-79aa-411d-ba9c-4342175ff785",
+        "programName": "Morning Edition",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T11:00:00Z",
+          "local": "2026-12-03T03:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T17:00:00Z",
+          "local": "2026-12-03T09:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/morning-edition",
+      "programDescription": "Morning Edition prepares listeners for the day ahead with up-to-the-minute news, background analysis, and commentary. Every weekday it takes listeners around both the country and the world with multi-faceted stories and conversations."
+    },
+    {
+      "episode": {
+        "episodeId": "e2a4031e-edfe-5095-81c2-f8faab7f7a0c",
+        "programId": "d5d2b0cf-48f1-402d-8781-35e78c66fa29",
+        "airtimeId": "2e51c232-a0f8-4dac-94f4-b6cf1cdcebb4",
+        "programName": "The Morning Cup",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T17:00:00Z",
+          "local": "2026-12-03T09:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T20:00:00Z",
+          "local": "2026-12-03T12:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/morning-cup",
+      "programDescription": "The Morning Cup is a program about good music of all types. Join Neal Losey each weekday morning from 9:00 a.m. to noon as he plays alt rock, jazz, soul, blues, Americana, R&B and other forms of music from all around the world."
+    },
+    {
+      "episode": {
+        "episodeId": "dc71ddcd-8fc4-4c2a-9cd0-81818f750666",
+        "programId": "b3a38206-92bd-49e4-9697-ec411cf78637",
+        "airtimeId": "1f07305f-64f1-4817-9c59-c4c8dd120e54",
+        "programName": "Fresh Air",
+        "priority": 5,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T20:00:00Z",
+          "local": "2026-12-03T12:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T21:00:00Z",
+          "local": "2026-12-03T13:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/fresh-air",
+      "programDescription": "One of public radio’s most iconic programs, Fresh Air is nationally recognized for setting the standard for long-form interviews, featuring insightful conversations with a wide range of leading figures from the worlds of literature, film, television, music, and theater, with journalists covering the news and issues of the day."
+    },
+    {
+      "episode": {
+        "episodeId": "c05c32df-cfa6-501f-abbf-f49af9fdb2ea",
+        "programId": "70f5e0d2-77c3-4809-943c-f49420b48533",
+        "airtimeId": "e3bd1e21-50b0-44b1-a0d4-897baf3d15bf",
+        "programName": "Central Coast Voices",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T21:00:00Z",
+          "local": "2026-12-03T13:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T22:00:00Z",
+          "local": "2026-12-03T14:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/podcast/central-coast-voices",
+      "programDescription": "Central Coast Voices addresses the many ramifications of change and how today's choices will affect tomorrow's community. This program is committed to exploring ideas about how to improve the quality of life in San Luis Obispo County with individuals and groups that are making an effort to make the Central Coast a better place to live for all."
+    },
+    {
+      "episode": {
+        "episodeId": "930e00cc-ae5b-4b69-be5e-13a93f3606a2",
+        "programId": "847df31b-fe4c-44c3-ac5a-b73445c4464c",
+        "airtimeId": "2ccd17c0-ed51-43a6-aaf6-afd1b12352c0",
+        "programName": "The Daily",
+        "priority": 6,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T22:00:00Z",
+          "local": "2026-12-03T14:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T22:30:00Z",
+          "local": "2026-12-03T14:30:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "hosts": [
+        "Rachel Abrams",
+        "Michael Barbaro",
+        "Natalie Kitroeff"
+      ],
+      "programLink": "nytimes.com/thedaily",
+      "programDescription": "The Daily, from the New York Times, focuses on just one or two stories each weekday, offering listeners a 30-minute, deep, textured portrait of the characters and human stakes driving the news."
+    },
+    {
+      "episode": {
+        "episodeId": "36a44655-e5cf-4c3b-a92f-9ea535f21a29",
+        "programId": "dd8db4ea-e25b-4f36-abed-32c2bb942edf",
+        "airtimeId": "f59dabff-1548-4f95-b20c-67da34e2429c",
+        "programName": "Today Explained",
+        "priority": 2,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T22:30:00Z",
+          "local": "2026-12-03T14:30:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-03T23:00:00Z",
+          "local": "2026-12-03T15:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "hosts": [
+        "Sean Rameswaram",
+        "Noel King"
+      ],
+      "programLink": "https://www.kcbx.org/show/today-explained",
+      "programDescription": "Today, Explained is Vox’s award-winning daily news explainer show. Every weekday, hosts Noel King and Sean Rameswaram take on one essential news story that defines our moment, and bring listeners the context they need to understand it."
+    },
+    {
+      "episode": {
+        "episodeId": "68cf9889-f6a9-4ba0-a934-fd145f63bb17",
+        "programId": "1604afe2-3665-4940-8cbf-8699a1a836bb",
+        "airtimeId": "1c4f697c-ef4c-4cf4-84b2-da97e981cb30",
+        "programName": "All Things Considered",
+        "priority": 13,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-03T23:00:00Z",
+          "local": "2026-12-03T15:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T00:00:00Z",
+          "local": "2026-12-03T16:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/all-things-considered",
+      "programDescription": "NPR's flagship evening newsmagazine delivers in-depth reporting and transforms the way listeners understand current events and view the world."
+    },
+    {
+      "episode": {
+        "episodeId": "6c26473e-0537-5e04-9b92-a1d18637c04b",
+        "programId": "559dadb7-abc0-48d7-96aa-221fe99fea11",
+        "airtimeId": "06cb09d7-10ce-4aa6-ae47-873d79fca3ed",
+        "programName": "Marketplace",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-04T00:00:00Z",
+          "local": "2026-12-03T16:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T00:30:00Z",
+          "local": "2026-12-03T16:30:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/marketplace",
+      "programDescription": "Award-winning Marketplace is public radio's daily magazine on business and economics news \"for the rest of us.\""
+    },
+    {
+      "episode": {
+        "episodeId": "bc365c6f-bcf5-5bb7-8ae2-35fff473dbee",
+        "programId": "1604afe2-3665-4940-8cbf-8699a1a836bb",
+        "airtimeId": "975d54c1-7ef1-4d48-b273-c21a466f441f",
+        "programName": "All Things Considered",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-04T00:30:00Z",
+          "local": "2026-12-03T16:30:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T02:30:00Z",
+          "local": "2026-12-03T18:30:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/all-things-considered",
+      "programDescription": "NPR's flagship evening newsmagazine delivers in-depth reporting and transforms the way listeners understand current events and view the world."
+    },
+    {
+      "episode": {
+        "episodeId": "b7ca97ad-c557-513e-a52a-e98b6c8367fe",
+        "programId": "a434361e-1cdc-4c49-9736-3c8ebc0b7602",
+        "airtimeId": "8c410b4c-a6f8-4bbd-a54e-0acfd26ee45d",
+        "programName": "The Road Home",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-04T02:30:00Z",
+          "local": "2026-12-03T18:30:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T04:00:00Z",
+          "local": "2026-12-03T20:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "http://kcbx.org/programs/road-home",
+      "programDescription": "The Road Home is all about Americana music, its roots and branches."
+    },
+    {
+      "episode": {
+        "episodeId": "7c2529b4-89d4-508d-a230-54c9076f2ad0",
+        "programId": "992238bc-93a6-474e-90f3-7ed9cf2555ad",
+        "airtimeId": "79bb014f-3ead-4d5a-a11a-b7b40164d273",
+        "programName": "Across the Tracks",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-04T04:00:00Z",
+          "local": "2026-12-03T20:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T06:00:00Z",
+          "local": "2026-12-03T22:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/across-the-tracks",
+      "programDescription": "You'll hear country -- whether honky-tonk or outlaw -- Western Swing, rockabilly, bluegrass and whatever category Wayne Hancock, Shooter Jennings and Jamey Johnson might fall in. Ameripolitan, maybe?"
+    },
+    {
+      "episode": {
+        "episodeId": "e93c5b39-5ccf-5129-8852-4135f48be45b",
+        "programId": "d40a3526-561f-48b2-8ab0-ab1074228394",
+        "airtimeId": "9ed40a81-e4dd-44c6-b969-215c67a3d866",
+        "programName": "Jazz Liner Notes",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-04T06:00:00Z",
+          "local": "2026-12-03T22:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T07:59:00Z",
+          "local": "2026-12-03T23:59:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/jazz-liner-notes",
+      "programDescription": "Fred Friedman shares a wide variety of jazz from the '50s to the present, sprinkled with blues, R&B, pop and other styles."
+    },
+    {
+      "episode": {
+        "episodeId": "a77def78-f60c-52f0-af74-2624ce64d0e7",
+        "programId": "3df3da7f-f7ff-492f-80a4-14f30ef18ac1",
+        "airtimeId": "dd0a2ab2-9171-4860-b4e8-c92369afb94a",
+        "programName": "Jazz Overnight",
+        "priority": 0,
+        "songs": [],
+        "start": {
+          "utc": "2026-12-04T08:00:00Z",
+          "local": "2026-12-04T00:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        },
+        "end": {
+          "utc": "2026-12-04T11:00:00Z",
+          "local": "2026-12-04T03:00:00-08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      },
+      "programLink": "https://www.kcbx.org/show/jazz-overnight",
+      "programDescription": "Jazz Overnight features a selection of tunes hand-picked from the KCBX library by our music director, Neal Losey. New and old vocals and instrumentals, from the classics to the obscure, keep you grooving though the wee hours every night of the week."
+    }
+  ]
+}
