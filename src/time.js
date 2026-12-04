@@ -3,17 +3,26 @@ const STATION_TIME_ZONE = "America/Los_Angeles";
 
 const MS_PER_DAY = 86_400_000;
 
-const dateKeyFormat = new Intl.DateTimeFormat("en-CA", { timeZone: STATION_TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" });
-const clockFormat = new Intl.DateTimeFormat("en-US", { timeZone: STATION_TIME_ZONE, hour: "numeric", minute: "2-digit", hour12: true });
+/**
+ * A formatter takes a few milliseconds to build, which a phone notices when
+ * every one is built as the page starts. Each is built on first use and kept.
+ */
+function builtOnFirstUse(buildFormat) {
+  let format = null;
+  return () => (format ??= buildFormat());
+}
+
+const dateKeyFormat = builtOnFirstUse(() => new Intl.DateTimeFormat("en-CA", { timeZone: STATION_TIME_ZONE, year: "numeric", month: "2-digit", day: "2-digit" }));
+const clockFormat = builtOnFirstUse(() => new Intl.DateTimeFormat("en-US", { timeZone: STATION_TIME_ZONE, hour: "numeric", minute: "2-digit", hour12: true }));
 // Date keys are formatted in UTC because a key names a calendar day, not an instant.
-const shortDayFormat = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" });
-const otherYearDayFormat = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" });
-const longDayFormat = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "long", month: "long", day: "numeric", year: "numeric" });
-const weekdayNameFormat = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short" });
+const shortDayFormat = builtOnFirstUse(() => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short", month: "short", day: "numeric" }));
+const otherYearDayFormat = builtOnFirstUse(() => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" }));
+const longDayFormat = builtOnFirstUse(() => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "long", month: "long", day: "numeric", year: "numeric" }));
+const weekdayNameFormat = builtOnFirstUse(() => new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "short" }));
 
 /** "2026-12-03" for the calendar day at the station at this instant. */
 export function stationDateKey(instant) {
-  return dateKeyFormat.format(new Date(instant));
+  return dateKeyFormat().format(new Date(instant));
 }
 
 function dateKeyToUtcMs(dateKey) {
@@ -43,35 +52,38 @@ export function dateKeyYearsAgo(dateKey, yearCount) {
   return utcMsToDateKey(Date.UTC(targetYear, month - 1, Math.min(day, lastDayOfTargetMonth)));
 }
 
-const wallClockFormat = new Intl.DateTimeFormat("en-US", {
-  timeZone: STATION_TIME_ZONE,
-  hourCycle: "h23",
-  year: "numeric",
-  month: "2-digit",
-  day: "2-digit",
-  hour: "2-digit",
-  minute: "2-digit",
-  second: "2-digit",
-});
+const wallClockFormat = builtOnFirstUse(
+  () =>
+    new Intl.DateTimeFormat("en-US", {
+      timeZone: STATION_TIME_ZONE,
+      hourCycle: "h23",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+    }),
+);
 
 /** The instant at which the station's clock reads this date and time. */
 export function instantAtStationTime(dateKey, hour, minute) {
   const [year, month, day] = dateKey.split("-").map(Number);
   const asIfUtcMs = Date.UTC(year, month - 1, day, hour, minute);
   // Ask what the station clock shows at that instant; the difference is the zone offset.
-  const shown = Object.fromEntries(wallClockFormat.formatToParts(new Date(asIfUtcMs)).map((part) => [part.type, Number(part.value)]));
+  const shown = Object.fromEntries(wallClockFormat().formatToParts(new Date(asIfUtcMs)).map((part) => [part.type, Number(part.value)]));
   const shownAsUtcMs = Date.UTC(shown.year, shown.month - 1, shown.day, shown.hour, shown.minute, shown.second);
   return asIfUtcMs - (shownAsUtcMs - asIfUtcMs);
 }
 
 /** "2026-12-03T20:03:39": the station's wall-clock reading at an instant, with no zone suffix. */
 export function stationLocalIso(instant) {
-  const shown = Object.fromEntries(wallClockFormat.formatToParts(new Date(instant)).map((part) => [part.type, part.value]));
+  const shown = Object.fromEntries(wallClockFormat().formatToParts(new Date(instant)).map((part) => [part.type, part.value]));
   return `${shown.year}-${shown.month}-${shown.day}T${shown.hour}:${shown.minute}:${shown.second}`;
 }
 
 function clockParts(instant) {
-  const parts = Object.fromEntries(clockFormat.formatToParts(new Date(instant)).map((part) => [part.type, part.value]));
+  const parts = Object.fromEntries(clockFormat().formatToParts(new Date(instant)).map((part) => [part.type, part.value]));
   return { hour: parts.hour, minute: parts.minute, meridiem: parts.dayPeriod };
 }
 
@@ -104,16 +116,16 @@ export function formatDayLabel(dateKey, todayKey) {
   if (dateKey === shiftDateKey(todayKey, 1)) return "Tomorrow";
   if (dateKey === shiftDateKey(todayKey, -1)) return "Yesterday";
   const isThisYear = dateKey.slice(0, 4) === todayKey.slice(0, 4);
-  return (isThisYear ? shortDayFormat : otherYearDayFormat).format(dateKeyToUtcMs(dateKey));
+  return (isThisYear ? shortDayFormat : otherYearDayFormat)().format(dateKeyToUtcMs(dateKey));
 }
 
 export function formatLongDate(dateKey) {
-  return longDayFormat.format(dateKeyToUtcMs(dateKey));
+  return longDayFormat().format(dateKeyToUtcMs(dateKey));
 }
 
 /** "Thu" for a date key. */
 export function formatWeekdayName(dateKey) {
-  return weekdayNameFormat.format(dateKeyToUtcMs(dateKey));
+  return weekdayNameFormat().format(dateKeyToUtcMs(dateKey));
 }
 
 /** Day of the month for a date key, as a number. */
