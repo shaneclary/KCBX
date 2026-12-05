@@ -250,11 +250,15 @@ export function renderSongs(container, { query }) {
 
     let moreControls;
     if (isShowingAll) {
-      moreControls = [el("button", { class: "button-link", type: "button", onclick: () => (stopAsked = true) }, "Stop")];
+      moreControls = [el("span", { class: "results-buttons" }, el("button", { class: "button-link", type: "button", onclick: () => (stopAsked = true) }, "Stop"))];
     } else if (olderCursor) {
       moreControls = [
-        el("button", { class: "button-link is-strong", type: "button", onclick: showAll }, "Show all"),
-        el("button", { class: "button-link", type: "button", onclick: () => runSearch(searchText, { older: true }) }, "Show more"),
+        el(
+          "span",
+          { class: "results-buttons" },
+          el("button", { class: "button-link", type: "button", onclick: () => runSearch(searchText, { older: true }) }, "Show more"),
+          el("button", { class: "button-link is-strong", type: "button", onclick: showAll }, "Show all"),
+        ),
       ];
       if (endedBecause === "limit") moreControls.unshift(el("span", { class: "note note-quiet" }, `Showing the newest ${searchResults.length}. Show all again for older plays.`));
       if (endedBecause === "failed") moreControls.unshift(el("span", { class: "note note-quiet" }, "The log stopped answering. Try again to carry on from here."));
