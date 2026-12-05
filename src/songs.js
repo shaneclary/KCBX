@@ -80,3 +80,40 @@ export function groupByProgramRun(songs) {
   }
   return runs;
 }
+
+/**
+ * Adds one page of search answers to the plays already shown, newest first, leaving out any already there.
+ * The log gives a cursor for the next older page; a page that brings nothing new is treated as the end.
+ * @returns {{ plays: Array, addedCount: number, olderCursor: string|null }}
+ */
+export function addSearchPage(shownPlays, playlistPayload) {
+  const shownStarts = new Set(shownPlays.map((song) => song.startMs));
+  const added = normalizeSongs(playlistPayload)
+    .reverse()
+    .filter((song) => !shownStarts.has(song.startMs));
+  const olderCursor = added.length > 0 && typeof playlistPayload?.previousCursor === "string" ? playlistPayload.previousCursor : null;
+  return { plays: [...shownPlays, ...added], addedCount: added.length, olderCursor };
+}
+
+/**
+ * Asks for older pages one after another until the log runs out, `mostPages` have come back, `shouldStop()`
+ * says so, or the log stops answering. What was found is kept in every case, with the cursor to go on from.
+ * @returns {Promise<{ plays: Array, olderCursor: string|null, endedBecause: "end"|"limit"|"stopped"|"failed" }>}
+ */
+export async function gatherOlderPlays({ fetchOlder, plays, olderCursor, mostPages, shouldStop = () => false, onPage = () => {} }) {
+  let pagesAsked = 0;
+  while (olderCursor) {
+    if (shouldStop()) return { plays, olderCursor, endedBecause: "stopped" };
+    if (pagesAsked >= mostPages) return { plays, olderCursor, endedBecause: "limit" };
+    let playlistPayload;
+    try {
+      playlistPayload = await fetchOlder(olderCursor);
+    } catch {
+      return { plays, olderCursor, endedBecause: "failed" };
+    }
+    pagesAsked += 1;
+    ({ plays, olderCursor } = addSearchPage(plays, playlistPayload));
+    onPage(plays);
+  }
+  return { plays, olderCursor: null, endedBecause: "end" };
+}

@@ -34,7 +34,7 @@ No build step and no dependencies. Any static file server works.
 
 ```sh
 npm run serve        # python3 -m http.server 8080, then open http://localhost:8080
-npm test             # 114 tests in about a second, Node 22+
+npm test             # 120 tests in about a second, Node 22+
 npm run sync         # refresh data/feeds.json from kcbx.org
 ```
 
@@ -60,7 +60,7 @@ Read from kcbx.org on 3 December 2026.
 
 ## What was checked, and how
 
-- `npm test`: 114 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
+- `npm test`: 120 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
   stream, give up after three tries even when each try plays for a moment, episodes, seeking), schedule and
   song-log handling, sunrise and sunset times, lock-screen text, the feed and calendar readers, the fallback
   from fresh feeds to the snapshot, where a request goes and what its email says, the rules a note must pass,

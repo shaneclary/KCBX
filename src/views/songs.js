@@ -2,11 +2,14 @@
 import { el, icon, outboundLink, replaceChildren, announce } from "../dom.js";
 import { CHANNELS, PLAYLIST_LOG_BEGINS } from "../config.js";
 import { fetchSongsForDay, searchSongs } from "../cadence.js";
-import { normalizeSongs, songsOnDay, groupByProgramRun } from "../songs.js";
+import { normalizeSongs, songsOnDay, groupByProgramRun, addSearchPage, gatherOlderPlays } from "../songs.js";
 import { stationDateKey, shiftDateKey, dateKeyYearsAgo, formatLongDate, formatClockExact } from "../time.js";
 import { pageHeader, songRow, loadingNote, problemNote, note, siteFooter } from "../ui.js";
 
 const SHORTEST_SEARCH = 2;
+// "Show all" asks for up to this many more pages of 20 at once: 1,000 plays, about half a minute.
+// Some artists have more plays than that since 2013; "Look further back" carries on from there.
+const MOST_PAGES_AT_ONCE = 50;
 const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 export function renderSongs(container, { query }) {
@@ -17,6 +20,8 @@ export function renderSongs(container, { query }) {
   let searchText = (query.get("q") ?? "").trim();
   let searchResults = [];
   let olderCursor = null;
+  let isShowingAll = false;
+  let stopAsked = false;
   let requestNumber = 0; // answers to superseded requests are dropped
   let isGone = false;
 
@@ -162,6 +167,7 @@ export function renderSongs(container, { query }) {
   }
 
   async function runSearch(typed, { older = false } = {}) {
+    isShowingAll = false;
     searchText = typed;
     drawDayControls();
     rememberInAddress({ q: typed });
@@ -178,20 +184,57 @@ export function renderSongs(container, { query }) {
     try {
       const playlistPayload = await searchSongs(channel.channelId, typed, older ? olderCursor : null);
       if (isGone || thisRequest !== requestNumber) return;
-      const found = normalizeSongs(playlistPayload).reverse(); // newest first
-      const knownStarts = new Set(searchResults.map((song) => song.startMs));
-      const fresh = found.filter((song) => !knownStarts.has(song.startMs));
-      searchResults = [...searchResults, ...fresh];
-      // No older page, or a page that brought nothing new, means the end of the log.
-      olderCursor = fresh.length > 0 && typeof playlistPayload.previousCursor === "string" ? playlistPayload.previousCursor : null;
-      drawSearch(older ? fresh.length : null);
+      const page = addSearchPage(searchResults, playlistPayload);
+      searchResults = page.plays;
+      olderCursor = page.olderCursor;
+      drawSearch();
+      if (searchResults.length > 0) announce(older ? `${page.addedCount} older plays added.` : `${searchResults.length} plays found.`);
     } catch {
       if (isGone || thisRequest !== requestNumber) return;
       replaceChildren(results, problemNote("The playlist log can't be reached right now.", { retry: () => runSearch(typed, { older }) }));
     }
   }
 
-  function drawSearch(newlyAddedCount) {
+  async function showAll() {
+    const thisRequest = ++requestNumber;
+    isShowingAll = true;
+    stopAsked = false;
+    drawSearch();
+    focusMoreButton();
+    announce("Loading every play. This can take half a minute.");
+    const gathered = await gatherOlderPlays({
+      fetchOlder: (cursor) => searchSongs(channel.channelId, searchText, cursor),
+      plays: searchResults,
+      olderCursor,
+      mostPages: MOST_PAGES_AT_ONCE,
+      shouldStop: () => stopAsked || isGone || thisRequest !== requestNumber,
+      onPage: (plays) => {
+        if (thisRequest === requestNumber) resultsSummary.textContent = `${plays.length} plays so far, loading older ones…`;
+      },
+    });
+    if (isGone || thisRequest !== requestNumber) return;
+    isShowingAll = false;
+    searchResults = gathered.plays;
+    olderCursor = gathered.olderCursor;
+    drawSearch(gathered.endedBecause);
+    focusMoreButton();
+    announce(
+      {
+        end: `All ${searchResults.length} plays are showing.`,
+        limit: `Showing ${searchResults.length} plays. There are older ones.`,
+        stopped: `Stopped at ${searchResults.length} plays.`,
+        failed: `The log stopped answering at ${searchResults.length} plays.`,
+      }[gathered.endedBecause],
+    );
+  }
+
+  /** The list is redrawn when loading starts and ends; keep the keyboard on the button the listener pressed. */
+  function focusMoreButton() {
+    if (!results.contains(document.activeElement) && document.activeElement !== document.body) return;
+    results.querySelector(".results-more button")?.focus({ preventScroll: true });
+  }
+
+  function drawSearch(endedBecause = null) {
     const backToDay = el("button", { class: "text-button", type: "button", onclick: () => showDay(shownDayKey) }, "Back to browsing by day");
     if (searchResults.length === 0) {
       resultsSummary.textContent = "";
@@ -199,19 +242,30 @@ export function renderSongs(container, { query }) {
       announce("No matching plays.");
       return;
     }
-    resultsSummary.textContent = `${searchResults.length} plays so far, newest first.`;
-    announce(newlyAddedCount === null ? `${searchResults.length} plays found.` : `${newlyAddedCount} older plays added.`);
+    resultsSummary.textContent = isShowingAll
+      ? `${searchResults.length} plays so far, loading older ones…`
+      : olderCursor
+        ? `${searchResults.length} plays so far, newest first.`
+        : `All ${searchResults.length} plays, newest first.`;
+
+    let moreControls;
+    if (isShowingAll) {
+      moreControls = [el("button", { class: "button-link", type: "button", onclick: () => (stopAsked = true) }, "Stop")];
+    } else if (olderCursor) {
+      moreControls = [
+        el("button", { class: "button-link is-strong", type: "button", onclick: showAll }, "Show all"),
+        el("button", { class: "button-link", type: "button", onclick: () => runSearch(searchText, { older: true }) }, "Look further back"),
+      ];
+      if (endedBecause === "limit") moreControls.unshift(el("span", { class: "note note-quiet" }, `Showing the newest ${searchResults.length}. Show all again for older plays.`));
+      if (endedBecause === "failed") moreControls.unshift(el("span", { class: "note note-quiet" }, "The log stopped answering. Try again to carry on from here."));
+    } else {
+      moreControls = [el("span", { class: "note note-quiet" }, "That's as far back as the log goes for this search.")];
+    }
+
     replaceChildren(
       results,
       el("ol", { class: "plain-list song-list is-search" }, searchResults.map((song) => songRow(song, { showDate: true, todayKey }))),
-      el(
-        "p",
-        { class: "results-more" },
-        olderCursor
-          ? el("button", { class: "button-link", type: "button", onclick: () => runSearch(searchText, { older: true }) }, "Look further back")
-          : el("span", { class: "note note-quiet" }, "That's as far back as the log goes for this search."),
-        backToDay,
-      ),
+      el("p", { class: "results-more" }, moreControls, backToDay),
     );
   }
 
