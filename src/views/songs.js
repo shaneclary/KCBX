@@ -8,7 +8,7 @@ import { pageHeader, songRow, loadingNote, problemNote, note, siteFooter } from 
 
 const SHORTEST_SEARCH = 2;
 // "Show all" asks for up to this many more pages of 20 at once: 1,000 plays, about half a minute.
-// Some artists have more plays than that since 2013; "Look further back" carries on from there.
+// Some artists have more plays than that since 2013; "Show more" carries on from there.
 const MOST_PAGES_AT_ONCE = 50;
 const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -254,7 +254,7 @@ export function renderSongs(container, { query }) {
     } else if (olderCursor) {
       moreControls = [
         el("button", { class: "button-link is-strong", type: "button", onclick: showAll }, "Show all"),
-        el("button", { class: "button-link", type: "button", onclick: () => runSearch(searchText, { older: true }) }, "Look further back"),
+        el("button", { class: "button-link", type: "button", onclick: () => runSearch(searchText, { older: true }) }, "Show more"),
       ];
       if (endedBecause === "limit") moreControls.unshift(el("span", { class: "note note-quiet" }, `Showing the newest ${searchResults.length}. Show all again for older plays.`));
       if (endedBecause === "failed") moreControls.unshift(el("span", { class: "note note-quiet" }, "The log stopped answering. Try again to carry on from here."));
