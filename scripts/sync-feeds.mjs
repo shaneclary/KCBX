@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Refreshes data/feeds.json: local news headlines, the newest episodes of each
+// Refreshes data/feeds.json: local and NPR news headlines, the week's program highlights, the newest episodes of each
 // KCBX-made show, and upcoming community events.
 //
 // Why a snapshot: kcbx.org publishes these as RSS feeds and a web page, and
@@ -28,7 +28,7 @@ async function readPrevious() {
 }
 
 const syncedAt = new Date();
-const { news, shows, events, failures } = await gatherFeeds({
+const { news, npr, highlights, shows, events, failures } = await gatherFeeds({
   fetchText: createFetchText(REQUEST_TIMEOUT_MS),
   readOnDateKey: stationDateKey(syncedAt.getTime()),
   previous: await readPrevious(),
@@ -38,12 +38,16 @@ const snapshot = {
   about: "Snapshot of public kcbx.org feeds, written by scripts/sync-feeds.mjs. Do not edit by hand.",
   syncedAt: syncedAt.toISOString(),
   news,
+  npr,
+  highlights,
   shows,
   events,
 };
 await writeFile(OUTPUT_FILE, `${JSON.stringify(snapshot, null, 2)}\n`);
 
 console.log(`news stories:  ${news.length}`);
+console.log(`NPR stories:   ${npr.length}`);
+console.log(`highlight days: ${highlights.length}`);
 for (const show of shows) console.log(`episodes:      ${String(show.episodes.length).padStart(2)}  ${show.title}`);
 console.log(`events:        ${events.length}`);
 console.log(`written:       data/feeds.json at ${snapshot.syncedAt}`);

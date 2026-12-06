@@ -1,7 +1,10 @@
 // Starts the radio, the sky and the pages. The player and its dock live here,
 // outside the part of the page that changes, so moving around never stops the sound.
 import { CHANNELS, NOW_PLAYING_REFRESH_MS } from "./config.js";
-import { fetchNowPlaying } from "./cadence.js";
+import { fetchNowPlaying, fetchSchedule } from "./cadence.js";
+import { normalizeEpisodes } from "./schedule.js";
+import { programDirectory } from "./programs.js";
+import { stationDateKey, weekRangeFor } from "./time.js";
 import { RadioPlayer } from "./player.js";
 import { NowPlayingStore } from "./store.js";
 import { bindMediaSession } from "./mediasession.js";
@@ -21,16 +24,26 @@ import { renderRequests } from "./views/requests.js";
 import { renderHistory } from "./views/history.js";
 import { renderListen } from "./views/listen.js";
 import { renderAbout } from "./views/about.js";
+import { renderNews } from "./views/news.js";
+import { renderPrograms } from "./views/programs.js";
+import { renderSupport } from "./views/support.js";
+import { renderStation } from "./views/station.js";
+import { renderSearch } from "./views/search.js";
 
 const PAGES = {
   "/": { render: renderHome, title: "On the air" },
   "/schedule": { render: renderSchedule, title: "Schedule" },
   "/songs": { render: renderSongs, title: "What was that song?" },
+  "/programs": { render: renderPrograms, title: "Programs" },
   "/episodes": { render: renderEpisodes, title: "Local shows, on demand" },
+  "/news": { render: renderNews, title: "News" },
   "/community": { render: renderCommunity, title: "Community" },
   "/requests": { render: renderRequests, title: "Requests and notes" },
   "/history": { render: renderHistory, title: "On the air since 1975" },
   "/listen": { render: renderListen, title: "Ways to listen" },
+  "/support": { render: renderSupport, title: "Support KCBX" },
+  "/station": { render: renderStation, title: "The station" },
+  "/search": { render: renderSearch, title: "Search" },
   "/about": { render: renderAbout, title: "About this concept" },
 };
 const SITE_TITLE = "KCBX 90.1 FM (listener-made concept)";
@@ -66,6 +79,27 @@ function loadFeeds() {
   return feedsRequest;
 }
 
+// Every program on both channels this week, worked out from the schedule.
+// Shared by the Programs and Search pages; a failed read is tried again next time.
+let programsRequest = null;
+function loadPrograms() {
+  programsRequest ??= (async () => {
+    const week = weekRangeFor(stationDateKey(Date.now()));
+    const channels = await Promise.all(
+      Object.values(CHANNELS).map(async (channel) => ({
+        channelKey: channel.key,
+        channelName: channel.shortName,
+        airings: normalizeEpisodes(await fetchSchedule(channel.channelId, week.startKey, week.endKey)),
+      })),
+    );
+    return programDirectory(channels);
+  })().catch((error) => {
+    programsRequest = null;
+    throw error;
+  });
+  return programsRequest;
+}
+
 // ---- Pages ----
 let leavePage = null;
 let isFirstPage = true;
@@ -81,7 +115,7 @@ function showPage() {
 
   leavePage?.();
   view.replaceChildren();
-  leavePage = page.render(view, { player, nowPlaying, loadFeeds, query }) ?? null;
+  leavePage = page.render(view, { player, nowPlaying, loadFeeds, loadPrograms, query }) ?? null;
 
   document.title = path === "/" ? SITE_TITLE : `${page.title} | ${SITE_TITLE}`;
   for (const link of document.querySelectorAll("[data-route]")) {

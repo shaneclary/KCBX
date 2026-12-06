@@ -19,6 +19,17 @@ never turns up beside the real site.
   ten years, or search by artist or title.
 - **Local shows on demand.** The newest episodes of six KCBX productions, played in the same player, with
   skip-back, skip-forward and a seek bar.
+- **Programs.** Every program on KCBX and KCBX 2 and when it airs ("Weekdays 5 – 9 AM on KCBX"), worked
+  out from this week's schedule and searchable; the station's weekly program highlights, day by day; and the
+  podcast feed of every show made here.
+- **News.** Every headline in the newsroom's feed, and the top stories from the station's NPR feed. Each
+  story opens at kcbx.org.
+- **Search.** One box for programs, news, local episodes, events, the history and the station's own pages,
+  with a hand-off to the song log and to kcbx.org's search.
+- **Support KCBX and The station.** Every way to give on kcbx.org (membership, changing a monthly gift,
+  vehicles, legacy, the endowment, underwriting, testimonials), the Charity Navigator rating, and the
+  station's people, governance, FCC public files, EEO report, financial statements, jobs, privacy policy,
+  social accounts and program partners. All of it links to the station's own pages.
 - **Community.** Upcoming events from the station's community calendar, and the ways to take part.
 - **Requests and notes.** Under the radio, two buttons reach the station: an email that opens already saying
   what was on and when, and the phone. While a show whose own page invites listeners to write in is on the
@@ -34,7 +45,7 @@ No build step and no dependencies. Any static file server works.
 
 ```sh
 npm run serve        # python3 -m http.server 8080, then open http://localhost:8080
-npm test             # 120 tests in about a second, Node 22+
+npm test             # 131 tests in about a second, Node 22+
 npm run sync         # refresh data/feeds.json from kcbx.org
 ```
 
@@ -54,13 +65,16 @@ Read from kcbx.org on 3 December 2026.
 | Live audio | `kcbx-ice.streamguys1.com/kcbx-hi.mp3` and `/hd2.mp3` | The same streams kcbx.org's player uses. Plain `<audio>`. |
 | On now, schedule, song log | `cadence.nprstations.org/api/cadence/widget/…` | The station's NPR Cadence system, the one behind kcbx.org's own playlist widget. Public, allows any origin, caches 15 seconds. Called from the listener's browser; nothing is stored. |
 | News, episodes | kcbx.org RSS feeds | Not readable from a browser on another address. Where the host can run `api/feeds.js` (Vercel does), that reads them fresh and the answer is kept for 15 minutes, so the station sees at most one round of requests per quarter hour. Everywhere else, and for anything the fresh read misses, the page shows `data/feeds.json`, which `npm run sync` writes. Headlines, one-line summaries and links only. |
+| NPR headlines, program highlights | `kcbx.org/npr-top-news.rss` and kcbx.org/weekly-program-highlights | Read with the news, by the same two readers. The highlights page has no feed, so its paragraphs are parsed; if its markup changes, the last good copy is kept. |
+| Program directory | The station's NPR Cadence schedule | This week, both channels, read in the listener's browser and grouped by program. |
+| Ways to give, station records, social accounts | kcbx.org menus and pages, read 5 December 2026 | `WAYS_TO_GIVE`, `STATION_RECORDS`, `SOCIAL` and `PARTNERS` in `src/config.js`. |
 | Events | kcbx.org/community-calendar | No feed exists; the same two readers parse the page. If its markup changes they keep the last good copy (the sync also exits 1) rather than publish nonsense. Past events are hidden by the page itself. |
 | History | New Times, KCBX's own stories, Wikipedia | `data/history.json`, a source link on every entry. |
 | Where a request goes | kcbx.org's contact page and three show pages, read 4 December 2026 | `STATION` and `REQUEST_LINES` in `src/config.js`. The Morning Cup, Night Train and Central Coast Voices each invite calls or email on their own pages, so they get them while they are on; everything else goes to the general address. Plain `mailto:` and `tel:` links: the listener's own email and phone do the sending, and nothing passes through this site. |
 
 ## What was checked, and how
 
-- `npm test`: 120 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
+- `npm test`: 131 tests pass. They cover the player's states (tune in, pause, reconnect after a dropped
   stream, give up after three tries even when each try plays for a moment, episodes, seeking), schedule and
   song-log handling, sunrise and sunset times, lock-screen text, the feed and calendar readers, the fallback
   from fresh feeds to the snapshot, where a request goes and what its email says, the rules a note must pass,
@@ -117,6 +131,12 @@ Read from kcbx.org on 3 December 2026.
   to keep. A show goes by its page, so a repeat of one of the three would be treated as live.
 - **On wide screens the two columns of the front page do not start level.** The left one begins 26 px lower
   (measured at 1024 to 1920 px wide).
+- **News audio stays at kcbx.org.** The newsroom's feed carries no audio, so the clips on kcbx.org's home
+  page play on each story's own page, not in this site's player.
+- **The program directory covers this week.** A program off the air this week (a holiday special, a
+  pledge-drive break) is missing until it returns. kcbx.org's own A–Z, news-and-talk and music lists are linked.
+- **Search covers what this site holds**: the newest headlines and episodes, upcoming events, this week's
+  programs. Older stories are found through the link to kcbx.org's search.
 - **No offline mode**, and no listener accounts or comments. Those need a server and moderation.
 - **No licence chosen** for the code. Fonts are under the SIL Open Font License (see `fonts/`).
 
@@ -187,7 +207,7 @@ src/player.js         the one audio element and its states
 src/store.js          polls "what is on now"
 src/mediasession.js   lock screen and headphone buttons
 src/cadence.js        calls to the station's schedule service
-src/schedule.js, songs.js, nowplaying.js, feeds.js, requests.js, time.js, sun.js, format.js, net.js
+src/schedule.js, songs.js, nowplaying.js, feeds.js, requests.js, programs.js, search.js, time.js, sun.js, format.js, net.js
                       plain functions, all tested
 src/sky.js, dock.js, ui.js, dom.js, prefs.js, autostart.js
 src/views/            one file per page

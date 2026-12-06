@@ -112,3 +112,15 @@ test("readFeeds ignores an answer that is not a feeds object (a host that serves
   const readJson = async (path) => (path === "api/feeds" ? "<!doctype html>" : SNAPSHOT);
   assert.deepEqual(await readFeeds(readJson), SNAPSHOT);
 });
+
+test("withSnapshotFallback fills NPR headlines and program highlights from the snapshot when the live answer has none", () => {
+  const live = { syncedAt: "2026-12-05T20:00:00.000Z", news: [{ title: "Local" }], npr: [], highlights: [], shows: [], events: [{ title: "Market" }] };
+  const snapshot = { syncedAt: "2026-12-04T20:00:00.000Z", news: [], npr: [{ title: "National" }], highlights: [{ day: "Friday 12/4", items: [] }], shows: [], events: [] };
+  const merged = withSnapshotFallback(live, snapshot);
+  assert.deepEqual(merged.npr, snapshot.npr);
+  assert.deepEqual(merged.highlights, snapshot.highlights);
+  assert.deepEqual(merged.news, live.news, "what the live answer did read is kept");
+  assert.equal(merged.syncedAt, snapshot.syncedAt, "dated by its oldest part");
+  const olderSnapshot = { ...snapshot, npr: undefined, highlights: undefined };
+  assert.deepEqual(withSnapshotFallback({ ...live, npr: [{ title: "Fresh" }] }, olderSnapshot).npr ?? [{ title: "Fresh" }], [{ title: "Fresh" }]);
+});

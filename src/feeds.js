@@ -25,13 +25,16 @@ export function withSnapshotFallback(live, snapshot) {
   const liveShowBySlug = new Map(live.shows.map((show) => [show.slug, show]));
   const snapshotSlugs = new Set(snapshot.shows.map((show) => show.slug));
   const showsOnlyInSnapshot = snapshot.shows.filter((show) => !liveShowBySlug.has(show.slug));
-  const leansOnSnapshot = live.news.length === 0 || live.events.length === 0 || showsOnlyInSnapshot.length > 0;
+  const missing = (key) => (live[key] ?? []).length === 0 && (snapshot[key] ?? []).length > 0;
+  const leansOnSnapshot = live.news.length === 0 || live.events.length === 0 || showsOnlyInSnapshot.length > 0 || missing("npr") || missing("highlights");
   if (!leansOnSnapshot) return live;
 
   return {
     ...live,
     syncedAt: snapshot.syncedAt,
     news: live.news.length > 0 ? live.news : snapshot.news,
+    npr: missing("npr") ? snapshot.npr : (live.npr ?? []),
+    highlights: missing("highlights") ? snapshot.highlights : (live.highlights ?? []),
     // The snapshot's order is the station's own; a show the snapshot has never seen goes last.
     shows: [...snapshot.shows.map((show) => liveShowBySlug.get(show.slug) ?? show), ...live.shows.filter((show) => !snapshotSlugs.has(show.slug))],
     events: live.events.length > 0 ? live.events : snapshot.events,

@@ -1,11 +1,13 @@
 // Reads kcbx.org's public feeds and shapes them for the site. Shared by the
 // command-line sync (scripts/sync-feeds.mjs), which writes data/feeds.json, and
 // the hosted endpoint (api/feeds.js), which answers with the same thing fresh.
-import { parseRssChannel, parseRssItems, toEpisode, toStory, parseCalendarEvents } from "./parse.mjs";
+import { parseRssChannel, parseRssItems, toEpisode, toStory, parseCalendarEvents, parseProgramHighlights } from "./parse.mjs";
 import { firstSentence } from "../../src/format.js";
 
 const STATION_SITE = "https://www.kcbx.org";
 const NEWS_FEED = `${STATION_SITE}/kcbx-top-regional-stories.rss`;
+const NPR_FEED = `${STATION_SITE}/npr-top-news.rss`;
+const HIGHLIGHTS_PAGE = `${STATION_SITE}/weekly-program-highlights`;
 // The station's own productions that publish a podcast feed, with a short name for buttons.
 export const SHOWS = [
   { slug: "kcbx-news", shortTitle: "KCBX News" },
@@ -16,7 +18,7 @@ export const SHOWS = [
   { slug: "playing-with-food", shortTitle: "Playing With Food" },
 ];
 const CALENDAR_PAGE_COUNT = 3; // ten events a page
-const NOTHING_FROM_BEFORE = { news: [], shows: [], events: [] };
+const NOTHING_FROM_BEFORE = { news: [], npr: [], highlights: [], shows: [], events: [] };
 
 /** A reader for `gatherFeeds` that says who is asking and gives up after `timeLimitMs`. */
 export function createFetchText(timeLimitMs) {
@@ -32,6 +34,14 @@ export function createFetchText(timeLimitMs) {
 
 async function readNews(fetchText) {
   return parseRssItems(await fetchText(NEWS_FEED)).map(toStory).filter(Boolean);
+}
+
+async function readNprNews(fetchText) {
+  return parseRssItems(await fetchText(NPR_FEED)).map(toStory).filter(Boolean);
+}
+
+async function readHighlights(fetchText) {
+  return parseProgramHighlights(await fetchText(HIGHLIGHTS_PAGE));
 }
 
 async function readShow(fetchText, { slug, shortTitle }) {
@@ -60,9 +70,9 @@ async function readEvents(fetchText, readOnDateKey) {
  * readable, keeps what `previous` had for it and is named in `failures`.
  *
  * @param {{fetchText: (url: string) => Promise<string>, readOnDateKey: string,
- *   previous?: {news: object[], shows: object[], events: object[]}}} options
+ *   previous?: {news: object[], npr?: object[], highlights?: object[], shows: object[], events: object[]}}} options
  *   `readOnDateKey` is today at the station; the calendar prints dates without a year.
- * @returns {Promise<{news: object[], shows: object[], events: object[], failures: Array<{source: string, reason: string}>}>}
+ * @returns {Promise<{news: object[], npr: object[], highlights: object[], shows: object[], events: object[], failures: Array<{source: string, reason: string}>}>}
  */
 export async function gatherFeeds({ fetchText, readOnDateKey, previous = NOTHING_FROM_BEFORE }) {
   const failures = [];
@@ -80,15 +90,17 @@ export async function gatherFeeds({ fetchText, readOnDateKey, previous = NOTHING
   }
 
   const previousShowBySlug = new Map(previous.shows.map((show) => [show.slug, show]));
-  const [news, showsOrGaps, events] = await Promise.all([
+  const [news, npr, highlights, showsOrGaps, events] = await Promise.all([
     refreshed("news", previous.news, () => readNews(fetchText)),
+    refreshed("npr news", previous.npr ?? [], () => readNprNews(fetchText)),
+    refreshed("program highlights", previous.highlights ?? [], () => readHighlights(fetchText)),
     Promise.all(SHOWS.map((show) => refreshed(`show ${show.slug}`, previousShowBySlug.get(show.slug) ?? null, () => readShow(fetchText, show)))),
     refreshed("community calendar", previous.events, () => readEvents(fetchText, readOnDateKey)),
   ]);
 
   // Sources finish in any order; report them in the order they are listed above.
-  const listedOrder = ["news", ...SHOWS.map((show) => `show ${show.slug}`), "community calendar"];
+  const listedOrder = ["news", "npr news", "program highlights", ...SHOWS.map((show) => `show ${show.slug}`), "community calendar"];
   failures.sort((first, second) => listedOrder.indexOf(first.source) - listedOrder.indexOf(second.source));
 
-  return { news, shows: showsOrGaps.filter(Boolean), events, failures };
+  return { news, npr, highlights, shows: showsOrGaps.filter(Boolean), events, failures };
 }

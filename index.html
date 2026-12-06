@@ -75,8 +75,10 @@
     <link rel="modulepreload" href="src/nowplaying.js" />
     <link rel="modulepreload" href="src/player.js" />
     <link rel="modulepreload" href="src/prefs.js" />
+    <link rel="modulepreload" href="src/programs.js" />
     <link rel="modulepreload" href="src/requests.js" />
     <link rel="modulepreload" href="src/schedule.js" />
+    <link rel="modulepreload" href="src/search.js" />
     <link rel="modulepreload" href="src/sky.js" />
     <link rel="modulepreload" href="src/songs.js" />
     <link rel="modulepreload" href="src/store.js" />
@@ -89,9 +91,14 @@
     <link rel="modulepreload" href="src/views/history.js" />
     <link rel="modulepreload" href="src/views/home.js" />
     <link rel="modulepreload" href="src/views/listen.js" />
+    <link rel="modulepreload" href="src/views/news.js" />
+    <link rel="modulepreload" href="src/views/programs.js" />
     <link rel="modulepreload" href="src/views/requests.js" />
     <link rel="modulepreload" href="src/views/schedule.js" />
+    <link rel="modulepreload" href="src/views/search.js" />
     <link rel="modulepreload" href="src/views/songs.js" />
+    <link rel="modulepreload" href="src/views/station.js" />
+    <link rel="modulepreload" href="src/views/support.js" />
   </head>
   <body>
     <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -120,10 +127,14 @@
         <a href="#/" data-route="/">On air</a>
         <a href="#/schedule" data-route="/schedule">Schedule</a>
         <a href="#/songs" data-route="/songs">Songs</a>
+        <a href="#/programs" data-route="/programs">Programs</a>
         <a href="#/episodes" data-route="/episodes">Episodes</a>
+        <a href="#/news" data-route="/news">News</a>
         <a href="#/community" data-route="/community">Community</a>
-        <a href="#/history" data-route="/history">Since 1975</a>
       </nav>
+      <a class="icon-button search-link" href="#/search" data-route="/search" aria-label="Search the site">
+        <svg aria-hidden="true"><use href="#icon-search" /></svg>
+      </a>
       <a class="donate-link" href="https://www.kcbx.org/pledge-your-support" target="_blank" rel="noopener">Donate</a>
       <button class="icon-button menu-button" type="button" aria-label="Open menu" aria-haspopup="dialog" data-open-menu>
         <svg aria-hidden="true"><use href="#icon-menu" /></svg>
@@ -186,11 +197,16 @@
           <a href="#/">On air</a>
           <a href="#/schedule">Schedule</a>
           <a href="#/songs">Songs, back to 2013</a>
+          <a href="#/programs">Programs and highlights</a>
           <a href="#/episodes">Local shows, on demand</a>
+          <a href="#/news">News</a>
           <a href="#/community">Community</a>
           <a href="#/requests">Requests and notes</a>
           <a href="#/history">On the air since 1975</a>
           <a href="#/listen">Ways to listen</a>
+          <a href="#/support">Support KCBX</a>
+          <a href="#/station">The station</a>
+          <a href="#/search">Search</a>
           <a href="#/about">About this concept</a>
           <a href="https://www.kcbx.org/pledge-your-support" target="_blank" rel="noopener">Donate at kcbx.org</a>
         </nav>

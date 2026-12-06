@@ -4,7 +4,7 @@ import { createSkyScene } from "./sky.js";
 import { progressThrough } from "./schedule.js";
 import { firstSentence } from "./format.js";
 import { formatClock, formatClockExact, formatClockRange, formatDuration, formatDayLabel, stationDateKey } from "./time.js";
-import { STATION, LINKS } from "./config.js";
+import { STATION, LINKS, SOCIAL, CHARITY } from "./config.js";
 import { requestLineFor, requestEmailLink, phoneLink } from "./requests.js";
 
 const TEN_MINUTES_MS = 10 * 60_000;
@@ -172,6 +172,15 @@ export function eventRow(event) {
   );
 }
 
+/** Cards for ways to take part or places to go at kcbx.org: a heading, a line, a link. */
+export function linkCards(items) {
+  return el(
+    "ul",
+    { class: "plain-list part-list" },
+    items.map((item) => el("li", { class: "part-row" }, el("h3", {}, item.title), el("p", {}, item.text), el("p", {}, outboundLink(item.link, item.linkLabel ?? `${item.title} at kcbx.org`)))),
+  );
+}
+
 /** A newsroom story: headline, one line, who reported it. */
 export function storyRow(story, todayKey = stationDateKey(Date.now())) {
   const filedOn = formatDayLabel(stationDateKey(Date.parse(story.publishedAt)), todayKey);
@@ -257,9 +266,14 @@ export function siteFooter() {
       "p",
       { class: "footer-links" },
       outboundLink(STATION.donateUrl, "Donate"),
+      el("a", { href: "#/support" }, "Ways to give"),
+      el("a", { href: "#/station" }, "The station"),
       outboundLink(LINKS.contact, "Contact the station"),
       el("a", { href: "#/requests" }, "Requests and notes"),
+      el("a", { href: "#/search" }, "Search"),
       el("a", { href: "#/about" }, "About this concept"),
     ),
+    el("p", { class: "footer-links footer-social" }, el("span", {}, "Follow KCBX:"), SOCIAL.map((account) => outboundLink(account.link, account.name))),
+    el("p", { class: "footer-legal" }, `${STATION.name} is a registered nonprofit, 501(c)(3), tax ID ${CHARITY.taxId}.`),
   );
 }

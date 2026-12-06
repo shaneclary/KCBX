@@ -1,7 +1,14 @@
 {
   "about": "Snapshot of public kcbx.org feeds, written by scripts/sync-feeds.mjs. Do not edit by hand.",
-  "syncedAt": "2026-12-04T05:56:29.876Z",
+  "syncedAt": "2026-12-06T00:45:57.422Z",
   "news": [
+    {
+      "title": "Seabirds across the Central Coast are feeling the effects of winter storms",
+      "link": "https://www.kcbx.org/environment-and-energy/2026-12-04/seabirds-across-the-central-coast-are-feeling-the-effects-of-winter-storms",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "summary": "A Morro Bay wildlife rescue center has taken in 64 birds in November, high intake numbers have continued.",
+      "reporter": "Myriam-Fernanda Alcala"
+    },
     {
       "title": "New e-bike crash data could help with safety plans",
       "link": "https://www.kcbx.org/government-and-politics/2026-12-03/new-e-bike-crash-data-could-help-with-safety-plans",
@@ -64,13 +71,245 @@
       "publishedAt": "2026-11-25T15:48:38.000Z",
       "summary": "King tides could cause coastal flooding across California this week, and two natural cycles are contributing to higher-than-normal water levels, according to a professor at Cal Poly.",
       "reporter": "Kendra Hanna"
+    }
+  ],
+  "npr": [
+    {
+      "title": "Fort Hood shooter executed by army firing squad",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/fort-hood-shooter-executed-by-army-firing-squad",
+      "publishedAt": "2026-12-05T22:30:54.000Z",
+      "summary": "The U.S. Military has executed the Fort Hood shooter Nidal Hassan by firing squad. He killed 13 people and injured more than 30 others in a mass shooting in Fort Hood Texas in 2009.",
+      "reporter": "Eleanor Fitzgerald"
     },
     {
-      "title": "High tides force SLO Food Bank’s 5K to change plans",
-      "link": "https://www.kcbx.org/flood-watch/2026-11-25/high-tides-force-slo-food-banks-5k-to-change-plans",
-      "publishedAt": "2026-11-25T15:43:03.000Z",
-      "summary": "The change of plan encourages people to run the five kilometer race on their own time, wherever they are.",
-      "reporter": "Myriam-Fernanda Alcala"
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/what-you-need-to-know-about-new-white-house-press-secretary-mike-waltz",
+      "publishedAt": "2026-12-05T22:01:00.000Z",
+      "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+      "reporter": "Brian Mann"
+    },
+    {
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/i-am-certainly-not-a-hero-luigi-mangione-pens-apology-letter-ahead-of-sentencing",
+      "publishedAt": "2026-12-05T19:27:13.000Z",
+      "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "reporter": "Brian Mann"
+    },
+    {
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
+      "publishedAt": "2026-12-05T18:25:34.000Z",
+      "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "reporter": "Ava Berger"
+    },
+    {
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/a-zimbabwean-writer-won-a-prestigious-literary-award-then-came-the-ai-allegations",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+      "reporter": "Kate Bartlett"
+    },
+    {
+      "title": "It's not easy being Mr. Darcy",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/its-not-easy-being-mr-darcy",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "summary": "A convincing Pride and Prejudice adaptation comes down to a convincing Darcy. The new Netflix adaptation starring Emma Corrin as Lizzie and Jack Lowden as Darcy doesn't have enough spark.",
+      "reporter": "Linda Holmes"
+    },
+    {
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "publishedAt": "2026-12-05T10:43:08.000Z",
+      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "reporter": "The Associated Press"
+    },
+    {
+      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+      "publishedAt": "2026-12-05T10:02:00.000Z",
+      "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+      "reporter": "Marielle Segarra, Malaka Gharib"
+    },
+    {
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/this-is-an-emergency-cities-brace-for-medicaid-cuts-with-disaster-plans",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+      "reporter": "Selena Simmons-Duffin"
+    },
+    {
+      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+      "link": "https://www.kcbx.org/npr-top-news/2026-12-05/the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually-ended-up-in-africa",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+      "reporter": "Nate Perez"
+    }
+  ],
+  "highlights": [
+    {
+      "day": "Friday 12/4",
+      "items": [
+        {
+          "time": "NOON – 1:00 PM",
+          "show": "Fresh Air",
+          "text": "This week on Fresh Air, listen back to the show’s interviews with actor Michael Caine, who died this week. In one of his roles, he played a gangster, and he based the role’s menacing voice on the gangsters he heard in his neighborhood while growing up."
+        },
+        {
+          "time": "1:00 – 2:00 PM",
+          "show": "Science Friday",
+          "text": "This week on Science Friday, hear from some of the highest profile scientists in the country: TV meteorologists. Peek behind the green screen at how they work and their challenges in communicating climate science. Plus, how animals – from birds to jumping spiders – snooze."
+        },
+        {
+          "time": "2:30 – 3:00 PM",
+          "show": "Today, Explained",
+          "text": "This week on Today, Explained, take a look at the project permitting bill recently signed into law by President Trump. It is a massive bipartisan political win for development, but it has serious limitations in terms of regulating energy emissions and protecting natural resources."
+        },
+        {
+          "time": "3:00 – 4:00 PM and 4:30 – 6:30 PM",
+          "show": "All Things Considered",
+          "text": "Nvidia CEO Jensen Huang faced blistering questions at his first public congressional hearing, including about his affair with a woman who had contact with Chinese intelligence."
+        },
+        {
+          "time": "4:00 – 4:30 PM",
+          "show": "Marketplace",
+          "text": "The US is one of the top producers of soda ash, but the industry is struggling. Soda ash is in pretty much everything, from toothpaste and laundry detergent to windshields. Find out why soda ash is having a rough time in America."
+        },
+        {
+          "time": "6:30 – 7:30 PM",
+          "show": "The Club McKenzie",
+          "text": "Standard Time: In the music business, a “standard” originally meant a song with staying power or a best-seller in the publishers' catalogs. In jazz, however, it’s a tune every player is expected to know. One of the earliest songs to become a jazz standard is “Tiger Rag.” A few musicians claimed to write it, including cornetist Nick LaRocca. In 1918, he and the Original Dixieland Jazz Band made the first recording."
+        }
+      ]
+    },
+    {
+      "day": "Saturday 12/5",
+      "items": [
+        {
+          "time": "10:00 – 11:00 AM",
+          "show": "Wait, Wait Don't Tell Me!",
+          "text": "This week on Wait, Wait…Don’t Tell Me!, the panelists are Paula Poundstone, Josh Gondelman, and Shane Torres. And, tennis legend Billie Jean King talks about her upcoming documentary and then plays Not My Job."
+        },
+        {
+          "time": "11:00 – NOON",
+          "show": "Radiolab",
+          "text": "This week on Radiolab, explore three little words embedded in the Eighth Amendment of the U.S. Constitution: “cruel and unusual.” America has long wrestled with this concept in the context of our strongest punishment, the death penalty. A majority of “we the people” (61%, to be exact) are in favor of having it, but inside the Supreme Court, opinions have evolved over time in surprising ways."
+        },
+        {
+          "time": "3:00 – 5:00 PM",
+          "show": "American Routes",
+          "text": "This week on American Routes, hear music by June Carter and Johnny Cash, New Orleans’ jazzmen Kermit Ruffins and Danny Barker, Robert Johnson, and the Rolling Stones, then and now. Plus, travel the world in search of rare music on 78s as dug up by sonic researcher Jonathan Ward for his collection, Excavated Shellac: An Alternate History of the World’s Music."
+        }
+      ]
+    },
+    {
+      "day": "Sunday 12/6",
+      "items": [
+        {
+          "time": "10:00 – 11:00 AM",
+          "show": "Hidden Brain",
+          "text": "The story of modern American life is a story of stuff. Our houses are bigger than ever. We fill our garages and storage units with things we don't need, and we work endlessly in order to buy them. Where does this desire to acquire come from, and why is it seemingly so supercharged today? This week on Hidden Brain, hear the first of a two-part look at the thoughts and feelings about material goods in a conversation…"
+        },
+        {
+          "time": "11:00 – NOON",
+          "show": "This American Life",
+          "text": "This week on This American Life, hear the story of the boat known as \"Hitler's Yacht.\" It's a modern-day fable about what happens when the free market, the media, the World War II buffs, the Neo-Nazis, and the Jews all collide over a huge Nazi tourist trap. The boat arrived in America after World War II, and though there's no evidence that Hitler ever set foot on the decks, the name was attached to the vessel in the…"
+        },
+        {
+          "time": "1:00 – 2:00 PM",
+          "show": "SPECIAL: A Chanukah Celebration with Chicago a cappella",
+          "text": "From a neo-funk dreidel song to sweeping pleas for peace, explore the rich soundscape of Chanukah choral music. Chicago a cappella artistic director Jonathan Miller guides you through old and new holiday traditions featuring performances by the virtuoso vocal ensemble — plus liturgical and cultural insights behind every piece. Join us for this inspiring holiday special, right here on KCBX."
+        },
+        {
+          "time": "2:00 – 3:00 PM",
+          "show": "Wait, Wait Don't Tell Me!",
+          "text": "This week on Wait, Wait…Don’t Tell Me!, the panelists are Paula Poundstone, Josh Gondelman, and Shane Torres. And, tennis legend Billie Jean King talks about her upcoming documentary and then plays Not My Job."
+        },
+        {
+          "time": "3:00 – 4:00 PM",
+          "show": "Latino USA",
+          "text": "This week on Latino USA, host Maria Hinojosa sits down with Guitarricadelafuente, the star of the new Netflix film La Bola Negra. They talk about fascism, how his career as a singer helped him with his acting debut in the movie, and why he thinks many LGBTQ+ people are connecting with it. Then, take a look at why there’s much more to Mexican politeness than just cultural norms or etiquette. From being generous and…"
+        },
+        {
+          "time": "4:00 – 5:00 PM",
+          "show": "Reveal",
+          "text": "This week on Reveal, as the Iran war drags past the nine-month mark, President Trump says the US isn’t looking to make a peace deal. What does that mean for Iranians, who’ve borne the brunt of the fighting, and Americans, who disapprove of the war by a 2-to-1 margin? Explore the far-reaching impacts of US-Israeli strikes on Iran and why the war hasn’t brought about the regime change it initially promised. Plus,…"
+        },
+        {
+          "time": "6:00 – 7:00 PM",
+          "show": "SPECIAL: Hanukkah Lights",
+          "text": "Hanukkah Lights returns from NPR with stories that move us, make us laugh, and bring fresh meaning to the season. Hear a new story and treasured gems from the archive read by Murray Horwitz, Elissa Nadworny and actor Josh Stamberg as they carry on the tradition upheld for decades by his late mother, Susan Stamberg. Hear a classic performance from Susan, alongside works by Isaac Bashevis Singer, and I.L. Peretz. Join…"
+        }
+      ]
+    },
+    {
+      "day": "Monday 12/7",
+      "items": [
+        {
+          "time": "2:30 – 3:00 PM",
+          "show": "Today, Explained",
+          "text": "Take a look inside the safety of roller coasters. They are fun until they kill you, but theme parks could keep them safe if they tried harder."
+        }
+      ]
+    },
+    {
+      "day": "Tuesday 12/8",
+      "items": [
+        {
+          "time": "2:30 – 3:00 PM",
+          "show": "Today, Explained",
+          "text": "Gadi Eisenkot would be a very different kind of Israeli Prime Minister, but how much would be different for Palestinians and for the Iran war?"
+        }
+      ]
+    },
+    {
+      "day": "Wednesday 12/9",
+      "items": [
+        {
+          "time": "1:00 – 1:30 PM",
+          "show": "Bioneers",
+          "text": "This week on Bioneers, visit the intricate wonder of the mycorrhizal fungal networks that make life on Earth possible with biologists Toby Kiers and Merlin Sheldrake."
+        },
+        {
+          "time": "1:30 – 2:00 PM",
+          "show": "California Report Magazine",
+          "text": "Back in 1971, Republican First Lady Pat Nixon inaugurated a binational park at the California-Mexico border. This week on California Report Magazine, learn how Friendship Park has changed."
+        },
+        {
+          "time": "2:30 – 3:00 PM",
+          "show": "Today, Explained",
+          "text": "As major sports leagues look to juice franchise values, take a look at how they’re remaking the economics of America’s pastime."
+        },
+        {
+          "time": "6:30 – 8:00 PM",
+          "show": "KCBX in Concert",
+          "text": "This week on KCBX in Concert, host Lisa Nauful begins with Mozart’s suspenseful Don Giovanni “Overture,” followed by the sweeping grandeur of Brahms’ final symphony. Pianist Nelson Freire brings elegance to Gluck’s “Mélodie” from Orfeo ed Euridice, while mezzo-soprano Lorraine Hunt Lieberson lends her voice to Bach’s Ich habe genug. And, you'll hear a delightful bassoon showpiece by Nino Rota."
+        }
+      ]
+    },
+    {
+      "day": "Thursday 12/10",
+      "items": [
+        {
+          "time": "1:00 – 2:00 PM",
+          "show": "Central Coast Voices",
+          "text": "With one in five San Luis Obispo County residents experiencing food insecurity, how do local organizations ensure that healthy food is available and distributed during the holiday season and throughout the year? Host Bettina Swigger speaks with Molly Kern, CEO of the SLO Food Bank, about their multifaceted food distribution system. Also joining is Kayla Rutland, Executive Director of SLO City Farm, offering the…"
+        },
+        {
+          "time": "2:30 – 3:00 PM",
+          "show": "Today, Explained",
+          "text": "Explore why the strange and suspicious circumstances of the death of an 18 year old are raising uncomfortable questions about race and the narratives we see."
+        }
+      ]
+    },
+    {
+      "day": "Friday 12/11",
+      "items": [
+        {
+          "time": "6:30 – 7:30 PM",
+          "show": "The Club McKenzie",
+          "text": "Standard Time, Too: Hear the second episode about songs that have become music “standards,” which are tunes with staying power and best-sellers in the publishers' catalogs. In this episode, hear one prime example, “I Got Rhythm,” written by brothers George and Ira Gershwin. The overall feel of the number is familiar due to the chord progression that became standard. In the early jazz era, there was no formula for…"
+        }
+      ]
     }
   ],
   "shows": [
@@ -1202,115 +1441,6 @@
   ],
   "events": [
     {
-      "title": "Art of Tea: History, Culture, Tasting and More",
-      "link": "https://www.kcbx.org/community-calendar/event/art-of-tea-history-culture-tasting-and-more-25-11-2026-01-31-22",
-      "dateKey": "2026-12-04",
-      "dateLabel": "Dec 04",
-      "weekday": "Friday",
-      "venue": "Cuesta College Community Programs",
-      "price": "$80",
-      "when": "09:00 AM - 12:00 PM on Fri, 4 Dec 2026",
-      "categories": [
-        "Classes/Workshops",
-        "Community Events",
-        "General"
-      ],
-      "summary": "Join us on an informative and illuminating journey to discover tea, the second most consumed beverage in the world after water. The world of tea is vaster and more beautiful than you can imagine…full of history, legend, culture, and mysticism. In this class you will dive into fascinating myths and…"
-    },
-    {
-      "title": "The Island of Misfit Art: Holiday Art and Gifts from Local Artists",
-      "link": "https://www.kcbx.org/community-calendar/event/the-island-of-misfit-art-holiday-art-and-gifts-from-local-artists-12-10-2026-18-29-02",
-      "dateKey": "2026-12-04",
-      "dateLabel": "Dec 04",
-      "weekday": "Friday",
-      "venue": "Cypress Gallery",
-      "price": "",
-      "when": "Every week through Nov 29, 2026. Sunday: 11:00 AM - 04:00 PM Thursday: 11:00 AM - 04:00 PM Friday: 11:00 AM - 04:00 PM Saturday: 11:00 AM - 04:00 PM",
-      "categories": [
-        "Art & Museum Exhibits",
-        "Kids & Family",
-        "Community Events"
-      ],
-      "summary": "Discover one-of-a-kind artwork and unique gifts created by local artists at The Island of Misfit Art, a special holiday show at Cypress Gallery in downtown Lompoc. From unexpected treasures to handmade gifts, this exhibition celebrates the creativity and individuality of our local art community.…"
-    },
-    {
-      "title": "Handcrafted for the Holidays 2026",
-      "link": "https://www.kcbx.org/community-calendar/event/handcrafted-for-the-holidays-2026-28-10-2026-15-25-59",
-      "dateKey": "2026-12-04",
-      "dateLabel": "Dec 04",
-      "weekday": "Friday",
-      "venue": "Studios on the Park",
-      "price": "",
-      "when": "12:00 PM - 04:00 PM, every day through Dec 27, 2026.",
-      "categories": [
-        "Art & Museum Exhibits",
-        "Community Events"
-      ],
-      "summary": "Handcrafted for the Holidays is back! This annual showcase celebrates talented craftspeople and their one-of-a-kind creations. From returning artists to exciting new pieces, there’s something special for everyone, no matter your taste or budget."
-    },
-    {
-      "title": "Nature Lights",
-      "link": "https://www.kcbx.org/community-calendar/event/nature-lights-27-10-2026-17-22-24",
-      "dateKey": "2026-12-04",
-      "dateLabel": "Dec 04",
-      "weekday": "Friday",
-      "venue": "San Luis Obispo Botanical Garden",
-      "price": "$28 Adult / $18 Youth / free age 5 and under",
-      "when": "05:00 PM - 08:00 PM on Fri, 4 Dec 2026",
-      "categories": [
-        "Community Events",
-        "Fairs & Festivals",
-        "Kids & Family"
-      ],
-      "summary": "Nature Lights returns to the SLO Botanical Garden—bigger, bolder and brighter! Enjoy magical light displays plus live music on 2 stages, pop-ups from local chefs, artists’ marketplace, and more. Nature Nights opens to the public on Wednesday, November 25 and runs through December 27. 5 to 8 pm."
-    },
-    {
-      "title": "The Nutcracker: 30th Anniversary",
-      "link": "https://www.kcbx.org/community-calendar/event/the-nutcracker-30th-anniversary-22-10-2026-15-00-33",
-      "dateKey": "2026-12-04",
-      "dateLabel": "Dec 04",
-      "weekday": "Friday",
-      "venue": "Spanos Theatre",
-      "price": "$33–$73",
-      "when": "07:00 PM - 09:00 PM on Fri, 4 Dec 2026",
-      "categories": [
-        "Theater & Dance: Dance",
-        "Lectures/Literary",
-        "Community Events"
-      ],
-      "summary": "Celebrate 30 years of holiday magic with North County Dance Foundation’s beloved production of The Nutcracker. Follow Clara on an enchanting journey featuring dancing dolls, a thrilling battle, swirling snowflakes, the Land of Sweets, beautiful choreography, colorful characters, and generations of…"
-    },
-    {
-      "title": "Cal Poly Symphony Concert",
-      "link": "https://www.kcbx.org/community-calendar/event/cal-poly-symphony-concert-12-11-2026-11-06-04",
-      "dateKey": "2026-12-04",
-      "dateLabel": "Dec 04",
-      "weekday": "Friday",
-      "venue": "Performing Arts Center",
-      "price": "$17 and $22 general, $12 students",
-      "when": "07:30 PM - 09:30 PM on Fri, 4 Dec 2026",
-      "categories": [
-        "Live Music: All",
-        "Live Music: Classical"
-      ],
-      "summary": "The Cal Poly Symphony Soloist Showcase will feature winners of the symphony’s Solo Competition in November, and music by American composers George Walker and Aaron Copland."
-    },
-    {
-      "title": "23rd Annual Santa Margarita Holiday Craft Faire",
-      "link": "https://www.kcbx.org/community-calendar/event/23rd-annual-santa-margarita-holiday-craft-faire-09-11-2026-13-29-22",
-      "dateKey": "2026-12-05",
-      "dateLabel": "Dec 05",
-      "weekday": "Saturday",
-      "venue": "Santa Margarita Community Hall",
-      "price": "",
-      "when": "09:00 AM - 02:00 PM on Sat, 5 Dec 2026",
-      "categories": [
-        "Fairs & Festivals",
-        "Community Events"
-      ],
-      "summary": "Join the Friends of the Santa Margarita Library at our 23rd annual Holiday Craft Faire on December 5 from 9 to 2. Shop for unique handmade goods from local makers at the Santa Margarita Community Hall, corner of Murphy and I Streets. We are also hosting a Vitalant Blood Drive, collecting items for…"
-    },
-    {
       "title": "Heart to Home",
       "link": "https://www.kcbx.org/community-calendar/event/heart-to-home-12-11-2026-15-15-14",
       "dateKey": "2026-12-05",
@@ -1327,20 +1457,20 @@
       "summary": "Heart to Home is a beautiful boutique of handmade artisan crafts, where children and families can shop for the holidays. All of Heart to Homes' profits will go directly to Santa Lucia School scholarship fund!"
     },
     {
-      "title": "C.A.R.E.4Paws' Howliday Donation Drive-Thru",
-      "link": "https://www.kcbx.org/community-calendar/event/c-a-r-e-4paws-howliday-donation-drive-thru-21-11-2026-15-05-17",
+      "title": "The Island of Misfit Art: Holiday Art and Gifts from Local Artists",
+      "link": "https://www.kcbx.org/community-calendar/event/the-island-of-misfit-art-holiday-art-and-gifts-from-local-artists-12-10-2026-18-29-02",
       "dateKey": "2026-12-05",
       "dateLabel": "Dec 05",
       "weekday": "Saturday",
-      "venue": "Edwards Barn",
+      "venue": "Cypress Gallery",
       "price": "",
-      "when": "11:00 AM - 02:00 PM on Sat, 5 Dec 2026",
+      "when": "Every week through Nov 29, 2026. Sunday: 11:00 AM - 04:00 PM Thursday: 11:00 AM - 04:00 PM Friday: 11:00 AM - 04:00 PM Saturday: 11:00 AM - 04:00 PM",
       "categories": [
-        "Charity & Outreach",
-        "Community Events",
-        "Kids & Family"
+        "Art & Museum Exhibits",
+        "Kids & Family",
+        "Community Events"
       ],
-      "summary": "Help us fill their bowls! Our annual pet food donation drive-thru is Saturday, December 5, from 11 am to 2 pm at Adams Elementary School (2701 Las Positas Rd) in Santa Barbara and Edwards Barn (1095 Pomeroy Rd) in Nipomo. Donations of dry and canned cat and dog food are welcome, as well as monetary…"
+      "summary": "Discover one-of-a-kind artwork and unique gifts created by local artists at The Island of Misfit Art, a special holiday show at Cypress Gallery in downtown Lompoc. From unexpected treasures to handmade gifts, this exhibition celebrates the creativity and individuality of our local art community.…"
     },
     {
       "title": "Authors Showcase",
@@ -1357,6 +1487,21 @@
         "Art & Museum Exhibits"
       ],
       "summary": "Books, wine, art, music and community come together at Sculpterra Winery & Sculpture Garden for our 2nd Annual Authors Showcase! Join us for a special afternoon celebrating the talented writers of the Central Coast. Meet local authors, browse their books, chat with the people behind the stories,…"
+    },
+    {
+      "title": "Handcrafted for the Holidays 2026",
+      "link": "https://www.kcbx.org/community-calendar/event/handcrafted-for-the-holidays-2026-28-10-2026-15-25-59",
+      "dateKey": "2026-12-05",
+      "dateLabel": "Dec 05",
+      "weekday": "Saturday",
+      "venue": "Studios on the Park",
+      "price": "",
+      "when": "12:00 PM - 04:00 PM, every day through Dec 27, 2026.",
+      "categories": [
+        "Art & Museum Exhibits",
+        "Community Events"
+      ],
+      "summary": "Handcrafted for the Holidays is back! This annual showcase celebrates talented craftspeople and their one-of-a-kind creations. From returning artists to exciting new pieces, there’s something special for everyone, no matter your taste or budget."
     },
     {
       "title": "Brushstrokes and Burros: Paint, Sip, and Support",
@@ -1620,6 +1765,99 @@
         "Live Music: Classical"
       ],
       "summary": "Pusmo Partita is a trio of Central Coast Musicians, Susan Davies on piano, Jessica Hoffman on oboe and Grace Seng on violin. They perform trio sonatas, light classics and a few holiday favorites. They perform frequently with SLO Symphony and SLO Master Chorale and are active in local music…"
+    },
+    {
+      "title": "Cal Poly 'A Jazzy Holiday Concert'",
+      "link": "https://www.kcbx.org/community-calendar/event/cal-poly-a-jazzy-holiday-concert-12-11-2026-15-00-40",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "Performing Arts Center",
+      "price": "$17 and $22 general, $12 students and Jazz Federation members",
+      "when": "03:00 PM - 05:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Live Music: All",
+        "Live Music: Jazz & Blues"
+      ],
+      "summary": "“A Jazzy Holiday Concert” will feature timeless holiday classics in swinging jazz arrangements. Highlights from the University Jazz Band’s set will include a Vince Guaraldi medley, Gordon Goodwin’s arrangement of “Let It Snow!” and arrangements by Duke Ellington and Billy Strayhorn of movements…"
+    },
+    {
+      "title": "Central Coast Youth Chorus: Winter Greetings Concert",
+      "link": "https://www.kcbx.org/community-calendar/event/central-coast-youth-chorus-winter-greetings-concert-17-11-2026-01-02-16",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "First Presbyterian Church",
+      "price": "$20 general admission",
+      "when": "03:00 PM - 05:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Kids & Family",
+        "Live Music: All"
+      ],
+      "summary": "The singers of Central Coast Youth Chorus bring you pieces inspired by wintery scenes, familiar classics, a few holiday numbers, and songs we love to sing! Come join the singers from Aria, Cantate, and Grace Notes as they open their hearts to you in song and share the blessings of harmony and…"
+    },
+    {
+      "title": "Laurence Juber’s Airfoil",
+      "link": "https://www.kcbx.org/community-calendar/event/laurence-jubers-airfoil-13-10-2026-17-49-16",
+      "dateKey": "2026-12-06",
+      "dateLabel": "Dec 06",
+      "weekday": "Sunday",
+      "venue": "The Siren",
+      "price": "$38-55",
+      "when": "07:00 PM - 09:00 PM on Sun, 6 Dec 2026",
+      "categories": [
+        "Live Music: Rock/Pop",
+        "Charity & Outreach",
+        "Live Music: All"
+      ],
+      "summary": "Join us in Morro Bay on Sunday, December 6 for an unforgettable evening with Laurence Juber’s Airfoil: The Rockin’ Side of Wings. Grammy-winning guitarist Laurence Juber—former lead guitarist for Paul McCartney & Wings—returns with an all-star lineup of legendary musicians performing classic rock…"
+    },
+    {
+      "title": "Gentle Chair Yoga",
+      "link": "https://www.kcbx.org/community-calendar/event/gentle-chair-yoga-02-10-2026-15-46-36",
+      "dateKey": "2026-12-07",
+      "dateLabel": "Dec 07",
+      "weekday": "Monday",
+      "venue": "White Heron Sangha Meditation Center",
+      "price": "",
+      "when": "Every week through Dec 30, 2026. Monday: 10:00 AM - 11:15 AM",
+      "categories": [
+        "Charity & Outreach",
+        "Classes/Workshops",
+        "Community Events"
+      ],
+      "summary": "Tune in to tone up this holiday season with Gentle Chair Yoga at the White Heron Sangha Meditation Center. If you are looking for less stress and fewer aches and pains, this is the perfect mindful movement class for you. Starting October 26th, join certified yoga instructor Jill Falcone every…"
+    },
+    {
+      "title": "Traditional Irish Session",
+      "link": "https://www.kcbx.org/community-calendar/event/traditional-irish-session-06-07-2026-15-08-05",
+      "dateKey": "2026-12-07",
+      "dateLabel": "Dec 07",
+      "weekday": "Monday",
+      "venue": "Benny's Pizza Palace and Social Club",
+      "price": "",
+      "when": "05:00 PM - 08:00 PM, every month on Monday through Apr 20, 2027.",
+      "categories": [
+        "Live Music: Folk",
+        "Community Events"
+      ],
+      "summary": "Come down to Benny's Pizza every first and third Monday of the month for good craic (Irish for a good time!!), great pizza and cold beer! The Central Coast Irish Session will play from 6 to 8 pm with a beginner's session from 5 to 6 pm lead by Daniel Cimo."
+    },
+    {
+      "title": "Board Service 101",
+      "link": "https://www.kcbx.org/community-calendar/event/board-service-101-19-10-2026-14-25-43",
+      "dateKey": "2026-12-08",
+      "dateLabel": "Dec 08",
+      "weekday": "Tuesday",
+      "venue": "Online Event",
+      "price": "",
+      "when": "11:00 AM - 11:45 AM on Tue, 8 Dec 2026",
+      "categories": [
+        "Charity & Outreach",
+        "Classes/Workshops",
+        "Community Events"
+      ],
+      "summary": "Over 1,500! That's how many charitable nonprofit organizations there are in San Luis Obispo County. And each of them must, by law, be governed by a board of directors. Serving as a director on a nonprofit board offers valuable benefits to both you and your community. You’ll develop leadership…"
     }
   ]
 }

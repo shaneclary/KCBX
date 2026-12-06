@@ -28,17 +28,19 @@ export default {
     if (new URL(request.url).search !== "") return refusal(400, "This address takes no query string.");
 
     const readAt = new Date();
-    const { news, shows, events, failures } = await gatherFeeds({
+    const { news, npr, highlights, shows, events, failures } = await gatherFeeds({
       fetchText: createFetchText(STATION_TIME_LIMIT_MS),
       readOnDateKey: stationDateKey(readAt.getTime()),
     });
-    const nothingCameBack = news.length === 0 && shows.length === 0 && events.length === 0;
+    const nothingCameBack = news.length === 0 && npr.length === 0 && shows.length === 0 && events.length === 0;
 
     return Response.json(
       {
         about: "Public kcbx.org feeds, read by api/feeds.js. Anything named in `failed` could not be read this time.",
         syncedAt: readAt.toISOString(),
         news,
+        npr,
+        highlights,
         shows,
         events,
         failed: failures.map((failure) => failure.source),

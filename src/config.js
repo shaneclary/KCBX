@@ -62,7 +62,101 @@ export const LINKS = {
   iosApp: "https://apps.apple.com/us/app/kcbx-public-radio/id6760686264",
   androidApp: "https://play.google.com/store/apps/details?id=com.publicmediaapps.kcbx",
   waysToListen: "https://www.kcbx.org/streaming-kcbx",
+  nprNews: "https://www.kcbx.org/npr-top-news",
+  highlights: "https://www.kcbx.org/weekly-program-highlights",
+  newsTalkPrograms: "https://www.kcbx.org/programs-newsandtalk",
+  musicPrograms: "https://www.kcbx.org/programs-music",
+  podcasts: "https://www.kcbx.org/programs-podcasts",
+  podcastsAndRss: "https://www.kcbx.org/podcasts-and-rss-links",
+  stationSearch: "https://www.kcbx.org/search",
 };
+
+/** A KCBX-made show's podcast feed, for any podcast app. */
+export function podcastFeedUrl(slug) {
+  return `https://www.kcbx.org/podcast/${encodeURIComponent(slug)}/rss.xml`;
+}
+
+/**
+ * Every way to give that kcbx.org offers, read from its Support menu and the
+ * pages it links to on 5 Dec 2026. Each one is done on the station's own pages.
+ */
+export const WAYS_TO_GIVE = [
+  {
+    title: "Become a member",
+    text: "Give once, or every month as a sustaining member. Members' gifts pay for most of what you hear.",
+    link: "https://www.kcbx.org/pledge-your-support",
+    linkLabel: "Donate at kcbx.org",
+  },
+  {
+    title: "Change your monthly gift",
+    text: "Already a sustaining member? Update your card or the amount you give.",
+    link: "https://afg.secureallegiance.com/kcbx/WebModule/Donate.aspx?P=SUSTUPDATE&PAGETYPE=PLG&CHECK=VDBfMHiGnW44k2hH3sJuGL1YhDw50SikSh2nq0qouhg%3D",
+    linkLabel: "Update your sustaining gift",
+  },
+  {
+    title: "Donate a vehicle",
+    text: "Cars, trucks, boats, RVs and motorcycles, running or not. It's towed for free, the gift is tax-deductible, and it makes you a member.",
+    link: "https://www.kcbx.org/vehicle-donations",
+    linkLabel: "Vehicle donations",
+  },
+  {
+    title: "Leave a legacy",
+    text: "Gifts in a will or estate plan, and the other ways to give that outlast a pledge drive.",
+    link: "https://kcbxlegacy.org/",
+    linkLabel: "kcbxlegacy.org",
+  },
+  {
+    title: "The endowment fund",
+    text: "A fund that keeps the station on the air as government support for public radio rises and falls.",
+    link: "https://www.kcbx.org/endowment-fund",
+    linkLabel: "About the endowment",
+  },
+  {
+    title: "Sponsor the programs",
+    text: "Local businesses and foundations underwrite the programs on the air. See who does, and how your business can.",
+    link: "https://www.kcbx.org/business-sponsors-and-foundation-support",
+    linkLabel: "Sponsors and underwriting",
+  },
+  {
+    title: "Tell others why you listen",
+    text: "Record a testimonial by phone or in the studio. The station uses them on the air, in print and online.",
+    link: "https://www.kcbx.org/inspire-others-with-a-testimonial",
+    linkLabel: "Leave a testimonial",
+  },
+];
+
+/** The station's own record of itself: who runs it, the files the FCC requires, jobs. From kcbx.org on 5 Dec 2026. */
+export const STATION_RECORDS = [
+  { title: "People at KCBX", text: "Staff, hosts and producers.", link: "https://www.kcbx.org/people-at-kcbx" },
+  { title: "Contact the station", text: "Phone, email and the studio's address.", link: "https://www.kcbx.org/how-to-communicate-with-us" },
+  { title: "Governance", text: "The mission, the board of directors, the community advisory council, and when they meet in public.", link: "https://www.kcbx.org/governance" },
+  { title: "Public files", text: "The FCC public inspection files for KCBX and KNBX.", link: "https://www.kcbx.org/governance" },
+  { title: "EEO report", text: "The station's equal employment opportunity program.", link: "https://www.kcbx.org/governance#eeo-program" },
+  { title: "Financial statements", text: "Yearly financial statements and the Form 990.", link: "https://www.kcbx.org/governance" },
+  { title: "Jobs and internships", text: "Open positions at the station, and internships for students.", link: "https://www.kcbx.org/employment-opportunities" },
+  { title: "Privacy policy", text: "How kcbx.org handles what it collects.", link: "https://www.kcbx.org/privacy-policy" },
+];
+
+export const CHARITY = {
+  rating: "Four stars from Charity Navigator",
+  link: "https://www.charitynavigator.org/ein/237292203",
+  taxId: "23-7292203",
+};
+
+/** The station's accounts. kcbx.org's own YouTube and LinkedIn links are malformed; these are the intended addresses. */
+export const SOCIAL = [
+  { name: "Instagram", link: "https://www.instagram.com/kcbxfm/" },
+  { name: "Facebook", link: "https://www.facebook.com/KCBXFM" },
+  { name: "YouTube", link: "https://www.youtube.com/@kcbxfm" },
+  { name: "LinkedIn", link: "https://www.linkedin.com/company/kcbxfm/" },
+];
+
+/** Where the national programs come from. */
+export const PARTNERS = [
+  { name: "NPR", link: "https://www.npr.org/" },
+  { name: "PRX", link: "https://prx.org/" },
+  { name: "American Public Media", link: "https://www.americanpublicmedia.org/" },
+];
 
 /**
  * Shows whose own page on kcbx.org invites listeners to call or write in while

@@ -110,3 +110,19 @@ test("parseRssChannel reads the feed's own title, link and description", () => {
     about: "Conversations with people who make the Central Coast work.",
   });
 });
+
+test("the weekly program highlights page becomes days of shows, each with its time and a line", async () => {
+  const { parseProgramHighlights } = await import("../scripts/lib/parse.mjs");
+  const { readFileSync } = await import("node:fs");
+  const html = readFileSync(new URL("./fixtures/highlights-page.html", import.meta.url), "utf8");
+  const days = parseProgramHighlights(html);
+  assert.deepEqual(days.map((day) => day.day), ["Friday 12/4", "Saturday 12/5"]);
+  const first = days[0].items[0];
+  assert.equal(first.time, "NOON – 1:00 PM");
+  assert.equal(first.show, "Fresh Air", "the trailing ellipsis is dropped");
+  assert.match(first.text, /^This week on Fresh Air, listen back/);
+  assert.equal(days[1].items.length, 2);
+  assert.match(days[1].items[0].text, /Don’t Tell Me!, the panelists/, "italic titles leave no stray space before punctuation");
+  assert.ok(days.flatMap((day) => day.items).every((item) => item.show && item.time && !item.text.includes("<")));
+  assert.deepEqual(parseProgramHighlights("<html><body>A redesigned page</body></html>"), [], "an unreadable page gives nothing, not nonsense");
+});

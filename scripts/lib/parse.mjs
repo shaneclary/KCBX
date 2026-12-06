@@ -175,3 +175,38 @@ export function parseCalendarEvents(html, readOnDateKey = new Date().toISOString
   }
   return events;
 }
+
+const HIGHLIGHT_TEXT_LIMIT = 420;
+const WEEKDAY_HEADING = /^(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day\b/;
+
+/**
+ * The station's Weekly Program Highlights page: a run of paragraphs, a day name
+ * on its own ("Friday 12/4"), then one paragraph per show ("NOON – 1:00 PM<br>
+ * <b>Fresh Air… </b>This week…"). Returns the days that have at least one show.
+ * If the page's markup changes, this returns [] and the previous copy is kept.
+ */
+export function parseProgramHighlights(html) {
+  const body = html.match(/class="OneOffPage-mainContent"[\s\S]*?<div class="RichTextModule-items[^"]*">([\s\S]*?)<\/div>/);
+  if (!body) return [];
+  const days = [];
+  for (const [, paragraphHtml] of body[1].matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)) {
+    const wholeText = plainText(paragraphHtml);
+    if (!wholeText) continue;
+    const [timeHtml, ...restHtml] = paragraphHtml.split(/<br\s*\/?>/i);
+    if (restHtml.length === 0) {
+      if (WEEKDAY_HEADING.test(wholeText)) days.push({ day: wholeText, items: [] });
+      continue;
+    }
+    const current = days.at(-1);
+    if (!current) continue;
+    const afterTime = restHtml.join(" ");
+    const boldShow = afterTime.match(/<b>([\s\S]*?)<\/b>/);
+    const show = plainText(boldShow ? boldShow[1] : "").replace(/(…|\.\.\.)\s*$/, "").trim();
+    // Italics mark titles mid-sentence; dropping them as spaces would leave "Show! , the".
+    const inlineTags = /<\/?(?:i|em|strong|span|a)\b[^>]*>/g;
+    const text = plainText((boldShow ? afterTime.replace(boldShow[0], " ") : afterTime).replace(inlineTags, ""));
+    if (!show) continue;
+    current.items.push({ time: plainText(timeHtml), show, text: capLength(text, HIGHLIGHT_TEXT_LIMIT) });
+  }
+  return days.filter((day) => day.items.length > 0);
+}

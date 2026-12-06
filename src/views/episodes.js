@@ -1,7 +1,7 @@
 // Local shows on demand: the newest episodes of each KCBX production, playable
 // in the same player as the live radio.
 import { el, outboundLink, replaceChildren } from "../dom.js";
-import { LINKS } from "../config.js";
+import { LINKS, podcastFeedUrl } from "../config.js";
 import { stationDateKey, formatDayLabel } from "../time.js";
 import { pageHeader, episodeRow, redrawEpisodeRows, loadingNote, problemNote, siteFooter } from "../ui.js";
 import { newestEpisodes } from "../feeds.js";
@@ -53,7 +53,7 @@ export function renderEpisodes(container, { player, loadFeeds, query }) {
       showAbout,
       el("h2", { class: "show-heading" }, show ? show.title : "Newest from every show"),
       show && el("p", { class: "show-about-text" }, show.about),
-      show?.link && el("p", { class: "aside-link" }, outboundLink(show.link, `Every ${show.title} episode at kcbx.org`)),
+      show?.link && el("p", { class: "aside-link" }, outboundLink(show.link, `Every ${show.title} episode at kcbx.org`), " · ", outboundLink(podcastFeedUrl(show.slug), "Subscribe: podcast feed (RSS)", { "aria-label": `Subscribe: podcast feed (RSS) for ${show.title}` })),
     );
   }
 
